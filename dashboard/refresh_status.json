@@ -1,50 +1,50 @@
 {
   "version": 1,
-  "generated_at": "2026-11-09T03:52:44.098513+00:00",
+  "generated_at": "2026-11-16T04:02:16.797207+00:00",
   "state": "ok",
-  "duration_seconds": 42.75,
+  "duration_seconds": 42.38,
   "targets": {
     "chat": {
       "ok": true,
       "steps": [
         {
           "step": "fetch",
-          "at": "2026-11-09T03:52:02.551162+00:00",
+          "at": "2026-11-16T04:01:35.696950+00:00",
           "exit_code": 0,
           "snapshot": true
         },
         {
           "step": "weekly_picks",
-          "at": "2026-11-09T03:52:02.576480+00:00",
+          "at": "2026-11-16T04:01:35.715940+00:00",
           "summary": {
             "intelligence": "locked",
             "coding": "locked",
             "agentic": "locked"
           },
-          "week": "2026-11-09_2026-11-15"
+          "week": "2026-11-16_2026-11-22"
         },
         {
           "step": "build",
-          "at": "2026-11-09T03:52:02.643951+00:00",
+          "at": "2026-11-16T04:01:35.784150+00:00",
           "exit_code": 0
         }
       ],
-      "started_at": "2026-11-09T03:52:01.379600+00:00",
+      "started_at": "2026-11-16T04:01:34.438375+00:00",
       "dashboard": "/home/runner/work/llm-analysis/llm-analysis/dashboard/price_performance_final.html",
       "weekly": {
-        "week_key": "2026-11-09_2026-11-15",
-        "week_label": "Mon 9 Nov - Sun 15 Nov 2026",
-        "iso_week": "2026-W46",
+        "week_key": "2026-11-16_2026-11-22",
+        "week_label": "Mon 16 Nov - Sun 22 Nov 2026",
+        "iso_week": "2026-W47",
         "metrics": {
           "intelligence": "locked",
           "coding": "locked",
           "agentic": "locked"
         }
       },
-      "retrieved_at": "2026-11-09T03:52:01.479237+00:00",
-      "model_count": 461,
-      "duration_seconds": 1.31,
-      "finished_at": "2026-11-09T03:52:02.643973+00:00",
+      "retrieved_at": "2026-11-16T04:01:34.526873+00:00",
+      "model_count": 468,
+      "duration_seconds": 1.38,
+      "finished_at": "2026-11-16T04:01:35.784172+00:00",
       "target": "chat",
       "state": "ok"
     },
@@ -54,34 +54,34 @@
       "steps": [
         {
           "step": "fetch",
-          "at": "2026-11-09T03:52:38.370426+00:00",
+          "at": "2026-11-16T04:02:11.265651+00:00",
           "exit_code": 0,
           "snapshot": true
         },
         {
           "step": "weekly_pick",
-          "at": "2026-11-09T03:52:38.385313+00:00",
+          "at": "2026-11-16T04:02:11.277632+00:00",
           "state": "locked",
-          "week": "2026-11-09_2026-11-15"
+          "week": "2026-11-16_2026-11-22"
         },
         {
           "step": "build",
-          "at": "2026-11-09T03:52:38.441303+00:00",
+          "at": "2026-11-16T04:02:11.322033+00:00",
           "exit_code": 0
         },
         {
           "step": "status",
-          "at": "2026-11-09T03:52:38.441662+00:00",
+          "at": "2026-11-16T04:02:11.322403+00:00",
           "path": "/home/runner/work/llm-analysis/llm-analysis/dashboard/media_status.json"
         }
       ],
-      "started_at": "2026-11-09T03:52:02.684722+00:00",
+      "started_at": "2026-11-16T04:01:35.815512+00:00",
       "dashboard": "/home/runner/work/llm-analysis/llm-analysis/dashboard/image_model_analysis.html",
-      "retrieved_at": "2026-11-09T03:52:02.784045+00:00",
-      "model_count": 63,
+      "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+      "model_count": 68,
       "status_path": "/home/runner/work/llm-analysis/llm-analysis/dashboard/media_status.json",
-      "duration_seconds": 35.8,
-      "finished_at": "2026-11-09T03:52:38.441681+00:00",
+      "duration_seconds": 35.54,
+      "finished_at": "2026-11-16T04:02:11.322420+00:00",
       "state": "ok"
     },
     "video": {
@@ -90,34 +90,34 @@
       "steps": [
         {
           "step": "fetch",
-          "at": "2026-11-09T03:52:44.033792+00:00",
+          "at": "2026-11-16T04:02:16.748542+00:00",
           "exit_code": 0,
           "snapshot": true
         },
         {
           "step": "weekly_pick",
-          "at": "2026-11-09T03:52:44.041045+00:00",
+          "at": "2026-11-16T04:02:16.754224+00:00",
           "state": "locked",
-          "week": "2026-11-09_2026-11-15"
+          "week": "2026-11-16_2026-11-22"
         },
         {
           "step": "build",
-          "at": "2026-11-09T03:52:44.086849+00:00",
+          "at": "2026-11-16T04:02:16.789620+00:00",
           "exit_code": 0
         },
         {
           "step": "status",
-          "at": "2026-11-09T03:52:44.090208+00:00",
+          "at": "2026-11-16T04:02:16.789968+00:00",
           "path": "/home/runner/work/llm-analysis/llm-analysis/dashboard/video_status.json"
         }
       ],
-      "started_at": "2026-11-09T03:52:38.481184+00:00",
+      "started_at": "2026-11-16T04:02:11.355384+00:00",
       "dashboard": "/home/runner/work/llm-analysis/llm-analysis/dashboard/video_model_analysis.html",
-      "retrieved_at": "2026-11-09T03:52:38.584519+00:00",
-      "model_count": 33,
+      "retrieved_at": "2026-11-16T04:02:11.433703+00:00",
+      "model_count": 32,
       "status_path": "/home/runner/work/llm-analysis/llm-analysis/dashboard/video_status.json",
-      "duration_seconds": 5.65,
-      "finished_at": "2026-11-09T03:52:44.090219+00:00",
+      "duration_seconds": 5.47,
+      "finished_at": "2026-11-16T04:02:16.789978+00:00",
       "state": "ok"
     }
   }

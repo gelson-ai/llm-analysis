@@ -1,15 +1,15 @@
 {
-  "retrieved_at": "2026-11-09T03:52:02.784045+00:00",
+  "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
   "model_inventory": {
     "image": {
-      "total_models": 63,
-      "models_with_resolved_price": 62,
+      "total_models": 68,
+      "models_with_resolved_price": 67,
       "models_without_resolved_price": 1,
-      "price_resolution_rate": 98.41,
-      "models_with_any_price_data": 62,
+      "price_resolution_rate": 98.53,
+      "models_with_any_price_data": 67,
       "models_with_price_data_but_no_comparable_rate": 0,
       "models_with_design_arena": 13,
-      "models_without_design_arena": 50,
+      "models_without_design_arena": 55,
       "unit_families_present": [],
       "comparable_price_units_used": [
         "usd_per_image",
@@ -25,19 +25,19 @@
       "comparable_price_range": {
         "min": 1.6e-06,
         "max": 0.3,
-        "count": 62
+        "count": 67
       },
-      "provider_count": 12
+      "provider_count": 13
     },
     "video": {
-      "total_models": 33,
+      "total_models": 32,
       "models_with_resolved_price": 27,
-      "models_without_resolved_price": 6,
-      "price_resolution_rate": 81.82,
-      "models_with_any_price_data": 33,
-      "models_with_price_data_but_no_comparable_rate": 6,
+      "models_without_resolved_price": 5,
+      "price_resolution_rate": 84.38,
+      "models_with_any_price_data": 32,
+      "models_with_price_data_but_no_comparable_rate": 5,
       "models_with_design_arena": 0,
-      "models_without_design_arena": 33,
+      "models_without_design_arena": 32,
       "unit_families_present": [
         "cents_per_generation",
         "cents_per_image",
@@ -64,31 +64,32 @@
       },
       "provider_count": 10
     },
-    "total_models": 96,
-    "total_with_resolved_price": 89,
+    "total_models": 100,
+    "total_with_resolved_price": 94,
     "total_with_design_arena": 13
   },
   "image_endpoint_pricing": {
     "enabled": true,
-    "requested": 63,
-    "succeeded": 63,
+    "requested": 68,
+    "succeeded": 68,
     "failed": 0,
     "failed_model_ids": [],
-    "models_with_any_price_from_endpoints": 62,
+    "models_with_any_price_from_endpoints": 67,
     "models_with_no_price_from_endpoints": [
       "meta/muse-image"
     ],
     "delay_seconds_between_requests": 0.25
   },
   "image_inventory_cross_check": {
-    "dedicated_image_catalog": 63,
-    "filtered_generic_catalog": 66,
-    "in_both": 63,
+    "dedicated_image_catalog": 68,
+    "filtered_generic_catalog": 72,
+    "in_both": 68,
     "only_in_dedicated_catalog": [],
     "only_in_filtered_catalog": [
       "openrouter/auto",
       "openrouter/auto-beta",
-      "openrouter/auto-code"
+      "openrouter/auto-code",
+      "recraft/recraft-v4.1-flash-v2:free"
     ]
   },
   "benchmark_coverage": [
@@ -97,28 +98,28 @@
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 12,
-      "percentage_of_media_inventory": 12.5
+      "percentage_of_media_inventory": 12.0
     },
     {
       "benchmark_name": "Design Arena: models/image",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 12,
-      "percentage_of_media_inventory": 12.5
+      "percentage_of_media_inventory": 12.0
     },
     {
       "benchmark_name": "Design Arena: models/logo",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 12,
-      "percentage_of_media_inventory": 12.5
+      "percentage_of_media_inventory": 12.0
     },
     {
       "benchmark_name": "Design Arena: models/imageediting",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 8,
-      "percentage_of_media_inventory": 8.33
+      "percentage_of_media_inventory": 8.0
     }
   ],
   "prompt_benchmark_coverage": {
@@ -130,7 +131,7 @@
       {
         "page": "/benchmarks/media/images/portraits",
         "reason": "no_judged_checks",
-        "row_blocks": 236
+        "row_blocks": 248
       }
     ],
     "pages_skipped_count": 1,
@@ -166,9 +167,10 @@
       "continuous-shot": 27
     },
     "distinct_models_in_benchmarks": 83,
-    "models_matched_to_inventory": 81,
-    "models_unmatched": 2,
+    "models_matched_to_inventory": 80,
+    "models_unmatched": 3,
     "unmatched_model_slugs": [
+      "bytedance/seedance-1-5-pro-20260320",
       "openai/sora-2-pro-20260320",
       "x-ai/grok-imagine-image-quality-20260512"
     ],
@@ -223,6 +225,10 @@
       "long_duration_seconds_2k",
       "long_duration_seconds_480p",
       "long_duration_seconds_768p",
+      "long_reference_duration_seconds_1080p",
+      "long_reference_duration_seconds_2k",
+      "long_reference_duration_seconds_480p",
+      "long_reference_duration_seconds_768p",
       "reference_duration_seconds_1080p",
       "reference_duration_seconds_2k",
       "reference_duration_seconds_480p",

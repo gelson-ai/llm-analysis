@@ -1,14 +1,14 @@
 {
-  "retrieved_at": "2026-11-09T03:52:38.584519+00:00",
+  "retrieved_at": "2026-11-16T04:02:11.433703+00:00",
   "model_inventory": {
-    "total_models": 33,
+    "total_models": 32,
     "provider_count": 10,
     "models_with_resolved_price": 27,
-    "models_without_resolved_price": 6,
-    "price_resolution_rate": 81.82,
-    "models_with_any_price_data": 33,
-    "models_with_price_data_but_no_comparable_rate": 6,
-    "models_with_benchmark_rows": 26,
+    "models_without_resolved_price": 5,
+    "price_resolution_rate": 84.38,
+    "models_with_any_price_data": 32,
+    "models_with_price_data_but_no_comparable_rate": 5,
+    "models_with_benchmark_rows": 25,
     "unit_families_present": [
       "cents_per_generation",
       "cents_per_image",
@@ -48,10 +48,9 @@
     "note": "Catalogue models with no judged benchmark row. They are listed as unrated rather than scored zero: no evidence is not the same as bad evidence."
   },
   "priced_without_rate": {
-    "count": 6,
+    "count": 5,
     "model_ids": [
       "black-forest-labs/flux-video-upscale",
-      "bytedance/seedance-1-5-pro",
       "bytedance/seedance-2.0",
       "bytedance/seedance-2.0-fast",
       "bytedance/seedance-2.0-mini",
@@ -62,8 +61,8 @@
   "evidence_gate": {
     "min_prompts": 8,
     "min_checks": 40,
-    "models_measured": 26,
-    "models_passing": 26,
+    "models_measured": 25,
+    "models_passing": 25,
     "models_failing": []
   },
   "prompt_benchmark_coverage": {
@@ -90,9 +89,10 @@
       "continuous-shot": 27
     },
     "distinct_models_in_benchmarks": 27,
-    "models_matched_to_inventory": 26,
-    "models_unmatched": 1,
+    "models_matched_to_inventory": 25,
+    "models_unmatched": 2,
     "unmatched_model_slugs": [
+      "bytedance/seedance-1-5-pro-20260320",
       "openai/sora-2-pro-20260320"
     ],
     "rows_missing_cost": 0,
@@ -140,11 +140,15 @@
       "reference_duration_seconds_480p": "0.07",
       "reference_duration_seconds_768p": "0.1",
       "reference_duration_seconds_1080p": "0.18",
+      "long_reference_duration_seconds_2k": "0.18",
+      "long_reference_duration_seconds_480p": "0.07",
+      "long_reference_duration_seconds_768p": "0.1",
+      "long_reference_duration_seconds_1080p": "0.18",
       "duration_seconds": "0.1",
       "duration_seconds_720p": "0.0988",
-      "video_tokens": "0.0000024",
-      "video_tokens_without_audio": "0.0000012",
-      "video_tokens_with_video_input": "0.0000043",
+      "video_tokens": "0.0000042",
+      "video_tokens_without_audio": "0.0000042",
+      "video_tokens_with_video_input": "0.000002475",
       "reference_images": "0.04",
       "text_to_video_duration_seconds_480p": "0.04",
       "text_to_video_duration_seconds_720p": "0.08",
