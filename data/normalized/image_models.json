@@ -1,5 +1,553 @@
 [
   {
+    "model_id": "microsoft/mai-image-2.7-flash",
+    "canonical_slug": null,
+    "model_name": "Microsoft AI: MAI-Image-2.7 Flash",
+    "provider": "microsoft",
+    "model_type": "image",
+    "description": "MAI-Image-2.7 Flash is the lower-latency, lower-cost member of the [MAI-Image-2.7](/microsoft/mai-image-2.7) family from Microsoft AI, built for latency-sensitive, high-throughput image generation and editing at comparable quality to the precision tier. It...",
+    "created": 1794938265,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ],
+      "synthesized": false
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "supported_parameters": {
+      "aspect_ratio": {
+        "type": "enum",
+        "values": [
+          "1:1",
+          "4:3",
+          "3:4",
+          "16:9",
+          "9:16",
+          "3:2",
+          "2:3",
+          "auto"
+        ]
+      },
+      "background": {
+        "type": "enum",
+        "values": [
+          "opaque",
+          "transparent"
+        ]
+      },
+      "n": {
+        "type": "range",
+        "min": 1,
+        "max": 1
+      },
+      "input_references": {
+        "type": "range",
+        "min": 0,
+        "max": 5
+      }
+    },
+    "supports_streaming": false,
+    "endpoints_url": "/api/v1/images/models/microsoft/mai-image-2.7-flash/endpoints",
+    "supported_resolutions": null,
+    "supported_aspect_ratios": null,
+    "supported_sizes": null,
+    "supported_durations": null,
+    "supported_frame_images": null,
+    "generate_audio": null,
+    "seed": null,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": null,
+    "has_any_price": true,
+    "has_valid_pricing": true,
+    "pricing_unit": "usd_per_token",
+    "comparable_price": 1e-05,
+    "comparable_price_basis": "plain_output_token_rate",
+    "pricing": {
+      "skus": [],
+      "raw_pricing_skus": null,
+      "sku_count": 0,
+      "resolved_sku_count": 0,
+      "unresolved_sku_keys": [],
+      "has_any_price": false,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [],
+      "unit_conversions_applied": [],
+      "currency_assumptions": []
+    },
+    "endpoint_pricing": {
+      "model_id": "microsoft/mai-image-2.7-flash",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Azure",
+          "provider_slug": "azure",
+          "provider_tag": "azure",
+          "supports_streaming": false,
+          "allowed_passthrough_parameters": [
+            "web_grounding"
+          ],
+          "pricing_lines": [
+            {
+              "billable": "input_text",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 1.75e-06,
+              "usd_amount": 1.75e-06,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 2.5e-06,
+              "usd_amount": 2.5e-06,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 1e-05,
+              "usd_amount": 1e-05,
+              "is_negative": false,
+              "is_parseable": true
+            }
+          ],
+          "has_any_price": true
+        }
+      ],
+      "pricing_line_count": 3,
+      "resolved_pricing_line_count": 3,
+      "unparseable_pricing_line_count": 0,
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": "usd_per_token",
+        "usd": 1e-05,
+        "basis": "plain_output_token_rate",
+        "basis_sku": "output_image/token"
+      },
+      "usd_per_image_by_variant": {},
+      "usd_per_megapixel_by_variant": {},
+      "usd_per_token_by_variant": {
+        "default": 1e-05
+      },
+      "providers_without_pricing": [],
+      "raw_endpoints_payload": {
+        "id": "microsoft/mai-image-2.7-flash",
+        "endpoints": [
+          {
+            "provider_name": "Azure",
+            "provider_slug": "azure",
+            "provider_tag": "azure",
+            "supported_parameters": {
+              "aspect_ratio": {
+                "type": "enum",
+                "values": [
+                  "1:1",
+                  "4:3",
+                  "3:4",
+                  "16:9",
+                  "9:16",
+                  "3:2",
+                  "2:3",
+                  "auto"
+                ]
+              },
+              "background": {
+                "type": "enum",
+                "values": [
+                  "opaque",
+                  "transparent"
+                ]
+              },
+              "n": {
+                "type": "range",
+                "min": 1,
+                "max": 1
+              },
+              "input_references": {
+                "type": "range",
+                "min": 0,
+                "max": 5
+              }
+            },
+            "allowed_passthrough_parameters": [
+              "web_grounding"
+            ],
+            "supports_streaming": false,
+            "pricing": [
+              {
+                "billable": "input_text",
+                "unit": "token",
+                "cost_usd": 1.75e-06
+              },
+              {
+                "billable": "input_image",
+                "unit": "token",
+                "cost_usd": 2.5e-06
+              },
+              {
+                "billable": "output_image",
+                "unit": "token",
+                "cost_usd": 1e-05
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_source": "openrouter:/api/v1/images/models",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "raw": {
+      "id": "microsoft/mai-image-2.7-flash",
+      "name": "Microsoft AI: MAI-Image-2.7 Flash",
+      "description": "MAI-Image-2.7 Flash is the lower-latency, lower-cost member of the [MAI-Image-2.7](/microsoft/mai-image-2.7) family from Microsoft AI, built for latency-sensitive, high-throughput image generation and editing at comparable quality to the precision tier. It...",
+      "created": 1794938265,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "4:3",
+            "3:4",
+            "16:9",
+            "9:16",
+            "3:2",
+            "2:3",
+            "auto"
+          ]
+        },
+        "background": {
+          "type": "enum",
+          "values": [
+            "opaque",
+            "transparent"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 5
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7-flash/endpoints"
+    }
+  },
+  {
+    "model_id": "microsoft/mai-image-2.7",
+    "canonical_slug": null,
+    "model_name": "Microsoft AI: MAI-Image-2.7",
+    "provider": "microsoft",
+    "model_type": "image",
+    "description": "MAI-Image-2.7 is an image generation and editing model from Microsoft AI, the precision tier of the MAI-Image-2.7 family alongside the faster [MAI-Image-2.7 Flash](/microsoft/mai-image-2.7-flash). It is suited for design-ready visuals and...",
+    "created": 1794938261,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ],
+      "synthesized": false
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "supported_parameters": {
+      "aspect_ratio": {
+        "type": "enum",
+        "values": [
+          "1:1",
+          "4:3",
+          "3:4",
+          "16:9",
+          "9:16",
+          "3:2",
+          "2:3",
+          "auto"
+        ]
+      },
+      "background": {
+        "type": "enum",
+        "values": [
+          "opaque",
+          "transparent"
+        ]
+      },
+      "n": {
+        "type": "range",
+        "min": 1,
+        "max": 1
+      },
+      "input_references": {
+        "type": "range",
+        "min": 0,
+        "max": 5
+      }
+    },
+    "supports_streaming": false,
+    "endpoints_url": "/api/v1/images/models/microsoft/mai-image-2.7/endpoints",
+    "supported_resolutions": null,
+    "supported_aspect_ratios": null,
+    "supported_sizes": null,
+    "supported_durations": null,
+    "supported_frame_images": null,
+    "generate_audio": null,
+    "seed": null,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": null,
+    "has_any_price": true,
+    "has_valid_pricing": true,
+    "pricing_unit": "usd_per_token",
+    "comparable_price": 3.4e-05,
+    "comparable_price_basis": "plain_output_token_rate",
+    "pricing": {
+      "skus": [],
+      "raw_pricing_skus": null,
+      "sku_count": 0,
+      "resolved_sku_count": 0,
+      "unresolved_sku_keys": [],
+      "has_any_price": false,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [],
+      "unit_conversions_applied": [],
+      "currency_assumptions": []
+    },
+    "endpoint_pricing": {
+      "model_id": "microsoft/mai-image-2.7",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Azure",
+          "provider_slug": "azure",
+          "provider_tag": "azure",
+          "supports_streaming": false,
+          "allowed_passthrough_parameters": [
+            "web_grounding"
+          ],
+          "pricing_lines": [
+            {
+              "billable": "input_text",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 5e-06,
+              "usd_amount": 5e-06,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "input_image",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 8e-06,
+              "usd_amount": 8e-06,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "unit_family": "usd_per_token",
+              "variant": null,
+              "raw_cost_usd": 3.4e-05,
+              "usd_amount": 3.4e-05,
+              "is_negative": false,
+              "is_parseable": true
+            }
+          ],
+          "has_any_price": true
+        }
+      ],
+      "pricing_line_count": 3,
+      "resolved_pricing_line_count": 3,
+      "unparseable_pricing_line_count": 0,
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": "usd_per_token",
+        "usd": 3.4e-05,
+        "basis": "plain_output_token_rate",
+        "basis_sku": "output_image/token"
+      },
+      "usd_per_image_by_variant": {},
+      "usd_per_megapixel_by_variant": {},
+      "usd_per_token_by_variant": {
+        "default": 3.4e-05
+      },
+      "providers_without_pricing": [],
+      "raw_endpoints_payload": {
+        "id": "microsoft/mai-image-2.7",
+        "endpoints": [
+          {
+            "provider_name": "Azure",
+            "provider_slug": "azure",
+            "provider_tag": "azure",
+            "supported_parameters": {
+              "aspect_ratio": {
+                "type": "enum",
+                "values": [
+                  "1:1",
+                  "4:3",
+                  "3:4",
+                  "16:9",
+                  "9:16",
+                  "3:2",
+                  "2:3",
+                  "auto"
+                ]
+              },
+              "background": {
+                "type": "enum",
+                "values": [
+                  "opaque",
+                  "transparent"
+                ]
+              },
+              "n": {
+                "type": "range",
+                "min": 1,
+                "max": 1
+              },
+              "input_references": {
+                "type": "range",
+                "min": 0,
+                "max": 5
+              }
+            },
+            "allowed_passthrough_parameters": [
+              "web_grounding"
+            ],
+            "supports_streaming": false,
+            "pricing": [
+              {
+                "billable": "input_text",
+                "unit": "token",
+                "cost_usd": 5e-06
+              },
+              {
+                "billable": "input_image",
+                "unit": "token",
+                "cost_usd": 8e-06
+              },
+              {
+                "billable": "output_image",
+                "unit": "token",
+                "cost_usd": 3.4e-05
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_source": "openrouter:/api/v1/images/models",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "raw": {
+      "id": "microsoft/mai-image-2.7",
+      "name": "Microsoft AI: MAI-Image-2.7",
+      "description": "MAI-Image-2.7 is an image generation and editing model from Microsoft AI, the precision tier of the MAI-Image-2.7 family alongside the faster [MAI-Image-2.7 Flash](/microsoft/mai-image-2.7-flash). It is suited for design-ready visuals and...",
+      "created": 1794938261,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "4:3",
+            "3:4",
+            "16:9",
+            "9:16",
+            "3:2",
+            "2:3",
+            "auto"
+          ]
+        },
+        "background": {
+          "type": "enum",
+          "values": [
+            "opaque",
+            "transparent"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 5
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7/endpoints"
+    }
+  },
+  {
     "model_id": "recraft/recraft-v4.1-flash-v2",
     "canonical_slug": null,
     "model_name": "Recraft: Recraft V4.1 Flash V2",
@@ -29,8 +577,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -133,8 +687,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -162,7 +722,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-flash-v2",
       "name": "Recraft: Recraft V4.1 Flash V2",
@@ -181,8 +741,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -196,6 +762,223 @@
       },
       "supports_streaming": false,
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2/endpoints"
+    }
+  },
+  {
+    "model_id": "recraft/recraft-v4.1-flash-v2:free",
+    "canonical_slug": null,
+    "model_name": "Recraft: Recraft V4.1 Flash V2 (free)",
+    "provider": "recraft",
+    "model_type": "image",
+    "description": "Recraft V4.1 Flash V2 is a text-to-image model from Recraft, an updated version of [Recraft V4.1 Flash](/recraft/recraft-v4.1-flash) in the speed tier of the V4.1 family. It is suited for rapid...",
+    "created": 1794608385,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "image"
+      ],
+      "synthesized": false
+    },
+    "input_modalities": [
+      "text"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "supported_parameters": {
+      "aspect_ratio": {
+        "type": "enum",
+        "values": [
+          "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
+          "4:3",
+          "3:4",
+          "5:4",
+          "4:5",
+          "16:9",
+          "9:16",
+          "auto"
+        ]
+      },
+      "n": {
+        "type": "range",
+        "min": 1,
+        "max": 6
+      }
+    },
+    "supports_streaming": false,
+    "endpoints_url": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2:free/endpoints",
+    "supported_resolutions": null,
+    "supported_aspect_ratios": null,
+    "supported_sizes": null,
+    "supported_durations": null,
+    "supported_frame_images": null,
+    "generate_audio": null,
+    "seed": null,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": null,
+    "has_any_price": true,
+    "has_valid_pricing": true,
+    "pricing_unit": "usd_per_image",
+    "comparable_price": 0.0,
+    "comparable_price_basis": "plain_output_image_rate",
+    "pricing": {
+      "skus": [],
+      "raw_pricing_skus": null,
+      "sku_count": 0,
+      "resolved_sku_count": 0,
+      "unresolved_sku_keys": [],
+      "has_any_price": false,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [],
+      "unit_conversions_applied": [],
+      "currency_assumptions": []
+    },
+    "endpoint_pricing": {
+      "model_id": "recraft/recraft-v4.1-flash-v2:free",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Recraft",
+          "provider_slug": "recraft",
+          "provider_tag": "recraft",
+          "supports_streaming": false,
+          "allowed_passthrough_parameters": [
+            "controls"
+          ],
+          "pricing_lines": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": null,
+              "raw_cost_usd": 0,
+              "usd_amount": 0.0,
+              "is_negative": false,
+              "is_parseable": true
+            }
+          ],
+          "has_any_price": true
+        }
+      ],
+      "pricing_line_count": 1,
+      "resolved_pricing_line_count": 1,
+      "unparseable_pricing_line_count": 0,
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": "usd_per_image",
+        "usd": 0.0,
+        "basis": "plain_output_image_rate",
+        "basis_sku": "output_image/image"
+      },
+      "usd_per_image_by_variant": {
+        "default": 0.0
+      },
+      "usd_per_megapixel_by_variant": {},
+      "usd_per_token_by_variant": {},
+      "providers_without_pricing": [],
+      "raw_endpoints_payload": {
+        "id": "recraft/recraft-v4.1-flash-v2:free",
+        "endpoints": [
+          {
+            "provider_name": "Recraft",
+            "provider_slug": "recraft",
+            "provider_tag": "recraft",
+            "supported_parameters": {
+              "aspect_ratio": {
+                "type": "enum",
+                "values": [
+                  "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
+                  "4:3",
+                  "3:4",
+                  "5:4",
+                  "4:5",
+                  "16:9",
+                  "9:16",
+                  "auto"
+                ]
+              },
+              "n": {
+                "type": "range",
+                "min": 1,
+                "max": 6
+              }
+            },
+            "allowed_passthrough_parameters": [
+              "controls"
+            ],
+            "supports_streaming": false,
+            "pricing": [
+              {
+                "billable": "output_image",
+                "unit": "image",
+                "cost_usd": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_source": "openrouter:/api/v1/images/models",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "raw": {
+      "id": "recraft/recraft-v4.1-flash-v2:free",
+      "name": "Recraft: Recraft V4.1 Flash V2 (free)",
+      "description": "Recraft V4.1 Flash V2 is a text-to-image model from Recraft, an updated version of [Recraft V4.1 Flash](/recraft/recraft-v4.1-flash) in the speed tier of the V4.1 family. It is suited for rapid...",
+      "created": 1794608385,
+      "architecture": {
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
+            "4:3",
+            "3:4",
+            "5:4",
+            "4:5",
+            "16:9",
+            "9:16",
+            "auto"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2:free/endpoints"
     }
   },
   {
@@ -335,7 +1118,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "tencent/hy-world-2.1-panorama",
       "name": "Tencent: HY-World 2.1 Panorama",
@@ -645,7 +1428,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-5",
       "name": "ByteDance Seed: Seedream 5.5",
@@ -1004,7 +1787,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "minimax/minimax-h3-image-highspeed",
       "name": "MiniMax: MiniMax H3 Image Highspeed",
@@ -1362,7 +2145,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "minimax/minimax-h3-image",
       "name": "MiniMax: MiniMax H3 Image",
@@ -1480,7 +2263,13 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4",
+          "2:1",
+          "1:2",
+          "3:1",
+          "1:3"
         ]
       },
       "output_format": {
@@ -1646,7 +2435,13 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4",
+                  "2:1",
+                  "1:2",
+                  "3:1",
+                  "1:3"
                 ]
               },
               "output_format": {
@@ -1720,7 +2515,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-2.6-sunburst",
       "name": "OpenAI: GPT Image 2.6 Sunburst",
@@ -1747,7 +2542,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -1837,7 +2638,13 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4",
+          "2:1",
+          "1:2",
+          "3:1",
+          "1:3"
         ]
       },
       "output_format": {
@@ -2003,7 +2810,13 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4",
+                  "2:1",
+                  "1:2",
+                  "3:1",
+                  "1:3"
                 ]
               },
               "output_format": {
@@ -2077,7 +2890,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-2.6-flare",
       "name": "OpenAI: GPT Image 2.6 Flare",
@@ -2104,7 +2917,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -2428,7 +3247,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.6-pro",
       "name": "Sourceful: Riverflow V2.6 Pro",
@@ -2552,7 +3371,9 @@
           "4:5",
           "5:4",
           "9:16",
-          "16:9"
+          "16:9",
+          "21:9",
+          "9:21"
         ]
       },
       "n": {
@@ -2563,7 +3384,7 @@
       "input_references": {
         "type": "range",
         "min": 0,
-        "max": 4
+        "max": 10
       },
       "seed": {
         "type": "boolean"
@@ -2697,7 +3518,9 @@
                   "4:5",
                   "5:4",
                   "9:16",
-                  "16:9"
+                  "16:9",
+                  "21:9",
+                  "9:21"
                 ]
               },
               "n": {
@@ -2708,7 +3531,7 @@
               "input_references": {
                 "type": "range",
                 "min": 0,
-                "max": 4
+                "max": 10
               },
               "seed": {
                 "type": "boolean"
@@ -2740,7 +3563,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "qwen/qwen-image-2.1-turbo",
       "name": "Qwen: Qwen Image 2.1 Turbo",
@@ -2778,7 +3601,9 @@
             "4:5",
             "5:4",
             "9:16",
-            "16:9"
+            "16:9",
+            "21:9",
+            "9:21"
           ]
         },
         "n": {
@@ -2789,7 +3614,7 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 4
+          "max": 10
         },
         "seed": {
           "type": "boolean"
@@ -2849,7 +3674,9 @@
           "4:5",
           "5:4",
           "9:16",
-          "16:9"
+          "16:9",
+          "21:9",
+          "9:21"
         ]
       },
       "n": {
@@ -2860,7 +3687,7 @@
       "input_references": {
         "type": "range",
         "min": 0,
-        "max": 4
+        "max": 10
       },
       "seed": {
         "type": "boolean"
@@ -2994,7 +3821,9 @@
                   "4:5",
                   "5:4",
                   "9:16",
-                  "16:9"
+                  "16:9",
+                  "21:9",
+                  "9:21"
                 ]
               },
               "n": {
@@ -3005,7 +3834,7 @@
               "input_references": {
                 "type": "range",
                 "min": 0,
-                "max": 4
+                "max": 10
               },
               "seed": {
                 "type": "boolean"
@@ -3037,7 +3866,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "qwen/qwen-image-2.1-pro",
       "name": "Qwen: Qwen Image 2.1 Pro",
@@ -3075,7 +3904,9 @@
             "4:5",
             "5:4",
             "9:16",
-            "16:9"
+            "16:9",
+            "21:9",
+            "9:21"
           ]
         },
         "n": {
@@ -3086,7 +3917,7 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 4
+          "max": 10
         },
         "seed": {
           "type": "boolean"
@@ -3351,7 +4182,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "krea/k3-edit",
       "name": "Krea: K3 Edit",
@@ -3705,7 +4536,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-image-klein",
       "name": "Black Forest Labs: FLUX 3 Image Klein",
@@ -4059,7 +4890,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-nano-banana-2.1",
       "name": "Google: Nano Banana 2.1",
@@ -4333,7 +5164,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "tencent/hy-image-v3.5-preview",
       "name": "Tencent: Hy Image 3.5 Preview",
@@ -4429,6 +5260,7 @@
         "type": "enum",
         "values": [
           "1K",
+          "1.5K",
           "2K"
         ]
       },
@@ -4583,6 +5415,7 @@
                 "type": "enum",
                 "values": [
                   "1K",
+                  "1.5K",
                   "2K"
                 ]
               },
@@ -4657,7 +5490,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-flash",
       "name": "ByteDance Seed: Seedream 5.0 Flash",
@@ -4677,6 +5510,7 @@
           "type": "enum",
           "values": [
             "1K",
+            "1.5K",
             "2K"
           ]
         },
@@ -5024,7 +5858,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-image",
       "name": "Black Forest Labs: FLUX 3 Image",
@@ -5116,8 +5950,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -5220,8 +6060,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -5249,7 +6095,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-flash",
       "name": "Recraft: Recraft V4.1 Flash",
@@ -5268,8 +6114,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -5324,7 +6176,13 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4",
+          "2:1",
+          "1:2",
+          "3:1",
+          "1:3"
         ]
       },
       "output_format": {
@@ -5488,7 +6346,13 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4",
+                  "2:1",
+                  "1:2",
+                  "3:1",
+                  "1:3"
                 ]
               },
               "output_format": {
@@ -5560,7 +6424,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-2.5-sunburst",
       "name": "OpenAI: GPT Image 2.5 Sunburst",
@@ -5587,7 +6451,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -5676,7 +6546,13 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4",
+          "2:1",
+          "1:2",
+          "3:1",
+          "1:3"
         ]
       },
       "output_format": {
@@ -5840,7 +6716,13 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4",
+                  "2:1",
+                  "1:2",
+                  "3:1",
+                  "1:3"
                 ]
               },
               "output_format": {
@@ -5912,7 +6794,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-2.5-flare",
       "name": "OpenAI: GPT Image 2.5 Flare",
@@ -5939,7 +6821,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -6198,7 +7086,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.6",
       "name": "Microsoft AI: MAI-Image-2.6",
@@ -6451,7 +7339,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.6-flash",
       "name": "Microsoft AI: MAI-Image-2.6 Flash",
@@ -6583,7 +7471,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "meta/muse-image",
       "name": "Meta: Muse Image",
@@ -6811,7 +7699,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-pro",
       "name": "Recraft: Recraft V4 Styles Pro",
@@ -7079,7 +7967,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-vector",
       "name": "Recraft: Recraft V4 Styles Vector",
@@ -7353,7 +8241,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-pro-vector",
       "name": "Recraft: Recraft V4 Styles Pro Vector",
@@ -7615,7 +8503,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles",
       "name": "Recraft: Recraft V4 Styles",
@@ -7907,7 +8795,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-lite",
       "name": "ByteDance Seed: Seedream 5.0 Lite",
@@ -8010,6 +8898,7 @@
         "type": "enum",
         "values": [
           "1K",
+          "1.5K",
           "2K"
         ]
       },
@@ -8175,6 +9064,7 @@
                 "type": "enum",
                 "values": [
                   "1K",
+                  "1.5K",
                   "2K"
                 ]
               },
@@ -8255,7 +9145,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-pro",
       "name": "ByteDance Seed: Seedream 5.0 Pro",
@@ -8275,6 +9165,7 @@
           "type": "enum",
           "values": [
             "1K",
+            "1.5K",
             "2K"
           ]
         },
@@ -8385,25 +9276,28 @@
           "20:9",
           "1:2",
           "2:1",
-          "auto"
+          "auto",
+          "21:9",
+          "5:2"
         ]
       },
       "quality": {
         "type": "enum",
         "values": [
           "low",
-          "medium"
+          "medium",
+          "auto"
         ]
       },
       "n": {
         "type": "range",
         "min": 1,
-        "max": 1
+        "max": 10
       },
       "input_references": {
         "type": "range",
         "min": 0,
-        "max": 3
+        "max": 5
       }
     },
     "supports_streaming": false,
@@ -8557,25 +9451,28 @@
                   "20:9",
                   "1:2",
                   "2:1",
-                  "auto"
+                  "auto",
+                  "21:9",
+                  "5:2"
                 ]
               },
               "quality": {
                 "type": "enum",
                 "values": [
                   "low",
-                  "medium"
+                  "medium",
+                  "auto"
                 ]
               },
               "n": {
                 "type": "range",
                 "min": 1,
-                "max": 1
+                "max": 10
               },
               "input_references": {
                 "type": "range",
                 "min": 0,
-                "max": 3
+                "max": 5
               }
             },
             "allowed_passthrough_parameters": [],
@@ -8616,7 +9513,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "x-ai/grok-imagine-image-2.0",
       "name": "xAI: Grok Imagine Image 2.0",
@@ -8655,25 +9552,28 @@
             "20:9",
             "1:2",
             "2:1",
-            "auto"
+            "auto",
+            "21:9",
+            "5:2"
           ]
         },
         "quality": {
           "type": "enum",
           "values": [
             "low",
-            "medium"
+            "medium",
+            "auto"
           ]
         },
         "n": {
           "type": "range",
           "min": 1,
-          "max": 1
+          "max": 10
         },
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 3
+          "max": 5
         }
       },
       "supports_streaming": false,
@@ -8918,7 +9818,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "qwen/qwen-image-3-pro",
       "name": "Qwen: Qwen Image 3 Pro",
@@ -9215,7 +10115,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "qwen/qwen-image-3",
       "name": "Qwen: Qwen Image 3",
@@ -9479,7 +10379,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.5-pro",
       "name": "Microsoft AI: MAI-Image-2.5 Pro",
@@ -9564,7 +10464,9 @@
           "4:3",
           "3:2",
           "16:9",
+          "2.35:1",
           "4:5",
+          "3:4",
           "2:3",
           "9:16"
         ]
@@ -9707,7 +10609,9 @@
                   "4:3",
                   "3:2",
                   "16:9",
+                  "2.35:1",
                   "4:5",
+                  "3:4",
                   "2:3",
                   "9:16"
                 ]
@@ -9756,7 +10660,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "krea/krea-2-large",
       "name": "Krea: Krea 2 Large",
@@ -9785,7 +10689,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -9844,7 +10750,9 @@
           "4:3",
           "3:2",
           "16:9",
+          "2.35:1",
           "4:5",
+          "3:4",
           "2:3",
           "9:16"
         ]
@@ -9987,7 +10895,9 @@
                   "4:3",
                   "3:2",
                   "16:9",
+                  "2.35:1",
                   "4:5",
+                  "3:4",
                   "2:3",
                   "9:16"
                 ]
@@ -10036,7 +10946,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "krea/krea-2-medium",
       "name": "Krea: Krea 2 Medium",
@@ -10065,7 +10975,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -10124,7 +11036,9 @@
           "4:3",
           "3:2",
           "16:9",
+          "2.35:1",
           "4:5",
+          "3:4",
           "2:3",
           "9:16"
         ]
@@ -10267,7 +11181,9 @@
                   "4:3",
                   "3:2",
                   "16:9",
+                  "2.35:1",
                   "4:5",
+                  "3:4",
                   "2:3",
                   "9:16"
                 ]
@@ -10316,7 +11232,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "krea/krea-2-medium-turbo",
       "name": "Krea: Krea 2 Medium Turbo",
@@ -10345,7 +11261,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -10643,7 +11561,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-lite-image",
       "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
@@ -10739,7 +11657,13 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4",
+          "2:1",
+          "1:2",
+          "3:1",
+          "1:3"
         ]
       },
       "output_format": {
@@ -10900,7 +11824,13 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4",
+                  "2:1",
+                  "1:2",
+                  "3:1",
+                  "1:3"
                 ]
               },
               "output_format": {
@@ -10969,7 +11899,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-2",
       "name": "OpenAI: GPT Image 2",
@@ -10996,7 +11926,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -11304,7 +12240,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-1-mini",
       "name": "OpenAI: GPT Image 1 Mini",
@@ -11619,7 +12555,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-image-1",
       "name": "OpenAI: GPT Image 1",
@@ -12048,7 +12984,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-image",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
@@ -12361,7 +13297,8 @@
                 "type": "enum",
                 "values": [
                   "1K",
-                  "2K"
+                  "2K",
+                  "4K"
                 ]
               },
               "aspect_ratio": {
@@ -12411,7 +13348,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-3-pro-image",
       "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
@@ -12729,7 +13666,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.5-pro",
       "name": "Sourceful: Riverflow V2.5 Pro",
@@ -13038,7 +13975,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.5-fast",
       "name": "Sourceful: Riverflow V2.5 Fast",
@@ -13309,7 +14246,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.5",
       "name": "Microsoft AI: MAI-Image-2.5",
@@ -13385,8 +14322,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -13502,8 +14445,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -13544,7 +14493,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-pro-vector",
       "name": "Recraft: Recraft V4.1 Pro Vector",
@@ -13564,8 +14513,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -13624,8 +14579,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -13741,8 +14702,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -13783,7 +14750,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-vector",
       "name": "Recraft: Recraft V4.1 Vector",
@@ -13803,8 +14770,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -13863,8 +14836,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -13974,8 +14953,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -14010,7 +14995,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-utility-pro",
       "name": "Recraft: Recraft V4.1 Utility Pro",
@@ -14030,8 +15015,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -14084,8 +15075,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -14195,8 +15192,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -14231,7 +15234,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-utility",
       "name": "Recraft: Recraft V4.1 Utility",
@@ -14251,8 +15254,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -14305,8 +15314,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -14416,8 +15431,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -14452,7 +15473,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-pro",
       "name": "Recraft: Recraft V4.1 Pro",
@@ -14472,8 +15493,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -14526,8 +15553,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -14637,8 +15670,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -14673,7 +15712,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1",
       "name": "Recraft: Recraft V4.1",
@@ -14693,8 +15732,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -14747,8 +15792,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -14864,8 +15915,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -14906,7 +15963,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-pro-vector",
       "name": "Recraft: Recraft V4 Pro Vector",
@@ -14926,8 +15983,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -14986,8 +16049,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -15103,8 +16172,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -15145,7 +16220,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-vector",
       "name": "Recraft: Recraft V4 Vector",
@@ -15165,8 +16240,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -15225,8 +16306,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -15336,8 +16423,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -15372,7 +16465,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4-pro",
       "name": "Recraft: Recraft V4 Pro",
@@ -15392,8 +16485,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -15446,8 +16545,14 @@
         "type": "enum",
         "values": [
           "1:1",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
           "4:3",
           "3:4",
+          "5:4",
+          "4:5",
           "16:9",
           "9:16",
           "auto"
@@ -15557,8 +16662,14 @@
                 "type": "enum",
                 "values": [
                   "1:1",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
                   "4:3",
                   "3:4",
+                  "5:4",
+                  "4:5",
                   "16:9",
                   "9:16",
                   "auto"
@@ -15593,7 +16704,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v4",
       "name": "Recraft: Recraft V4",
@@ -15613,8 +16724,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -15671,6 +16788,12 @@
           "3:4",
           "16:9",
           "9:16",
+          "2:1",
+          "1:2",
+          "3:2",
+          "2:3",
+          "5:4",
+          "4:5",
           "auto"
         ]
       },
@@ -15782,6 +16905,12 @@
                   "3:4",
                   "16:9",
                   "9:16",
+                  "2:1",
+                  "1:2",
+                  "3:2",
+                  "2:3",
+                  "5:4",
+                  "4:5",
                   "auto"
                 ]
               },
@@ -15814,7 +16943,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "recraft/recraft-v3",
       "name": "Recraft: Recraft V3",
@@ -15838,6 +16967,12 @@
             "3:4",
             "16:9",
             "9:16",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
+            "5:4",
+            "4:5",
             "auto"
           ]
         },
@@ -15899,7 +17034,9 @@
           "16:9",
           "9:16",
           "21:9",
-          "auto"
+          "auto",
+          "4:5",
+          "5:4"
         ]
       },
       "output_format": {
@@ -16050,7 +17187,9 @@
                   "16:9",
                   "9:16",
                   "21:9",
-                  "auto"
+                  "auto",
+                  "4:5",
+                  "5:4"
                 ]
               },
               "output_format": {
@@ -16114,7 +17253,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-5.4-image-2",
       "name": "OpenAI: GPT-5.4 Image 2",
@@ -16143,7 +17282,9 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4"
           ]
         },
         "output_format": {
@@ -16401,7 +17542,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-image-preview",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
@@ -16722,7 +17863,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2-pro",
       "name": "Sourceful: Riverflow V2 Pro",
@@ -17019,7 +18160,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2-fast",
       "name": "Sourceful: Riverflow V2 Fast",
@@ -17277,7 +18418,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-klein-4b",
       "name": "Black Forest Labs: FLUX.2 Klein 4B",
@@ -17564,7 +18705,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-4.5",
       "name": "ByteDance Seed: Seedream 4.5",
@@ -17836,7 +18977,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-max",
       "name": "Black Forest Labs: FLUX.2 Max",
@@ -18113,7 +19254,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-flex",
       "name": "Black Forest Labs: FLUX.2 Flex",
@@ -18202,6 +19343,7 @@
           "1:1",
           "4:3",
           "3:4",
+          "4:5",
           "3:2",
           "2:3",
           "16:9",
@@ -18327,6 +19469,7 @@
                   "1:1",
                   "4:3",
                   "3:4",
+                  "4:5",
                   "3:2",
                   "2:3",
                   "16:9",
@@ -18375,7 +19518,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-pro",
       "name": "Black Forest Labs: FLUX.2 Pro",
@@ -18397,6 +19540,7 @@
             "1:1",
             "4:3",
             "3:4",
+            "4:5",
             "3:2",
             "2:3",
             "16:9",
@@ -18734,7 +19878,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-3-pro-image-preview",
       "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
@@ -19039,7 +20183,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-5-image-mini",
       "name": "OpenAI: GPT-5 Image Mini",
@@ -19345,7 +20489,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "openai/gpt-5-image",
       "name": "OpenAI: GPT-5 Image",
@@ -19609,7 +20753,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-11-16T04:01:35.889045+00:00",
+    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
     "raw": {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",

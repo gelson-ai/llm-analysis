@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-16T04:02:11.433703+00:00",
+  "retrieved_at": "2026-11-23T04:58:18.650375+00:00",
   "rows": [
     {
       "raw_model_slug": "alibaba/happyhorse-1.1-20260624",
@@ -6598,63 +6598,63 @@
   ],
   "page_fingerprints": {
     "/benchmarks/media/videos/traffic-light": {
-      "sha256": "9d4a7ee3472f95eb5756628c4140167da9921e52c5e9803834c8b74976987404",
-      "bytes": 576304,
+      "sha256": "f6ee06bc33ce93b517bde4f15511435c1c73b0f9b4c7c680a3ef008f086c304e",
+      "bytes": 598552,
       "attempts": 1
     },
     "/benchmarks/media/videos/five-candles": {
-      "sha256": "00e8f124e862611d8a4841e2785cf4087f33c45cba50d05e23968441c61c5af8",
-      "bytes": 576188,
+      "sha256": "d46cb065d70fa469aa8156b13118fccf144cae3c6920aeed1c8954727a62a547",
+      "bytes": 598436,
       "attempts": 1
     },
     "/benchmarks/media/videos/wrong-way-escalator": {
-      "sha256": "daac61cb6795ae5177d5d46868ea3a9d4eefda5108275918f78b9e00cb6471d5",
-      "bytes": 577007,
+      "sha256": "19f82861b2a6e50b86810eeb253ae2b8e6e1e20af2ced273994de2da5e8ab775",
+      "bytes": 599255,
       "attempts": 1
     },
     "/benchmarks/media/videos/frozen-crowd": {
-      "sha256": "c2809cfbb2844ee90a184aead3db7c362910953fa9548922fc66c5916f31351f",
-      "bytes": 574724,
+      "sha256": "ee068d45fe2d81bb0a8dd7e5e921b7317c8fb719bbdadeef6dff0d6033988a41",
+      "bytes": 596972,
       "attempts": 1
     },
     "/benchmarks/media/videos/sign-stays-readable": {
-      "sha256": "3d8eaf4e8c1ce83fee972a39c475c39b1bf756a28c70f32c39580098abf83dd5",
-      "bytes": 576112,
+      "sha256": "75fcf14f5e43254dbc974248d93caf8873b4495062436616f6b0c244c6c59d55",
+      "bytes": 598360,
       "attempts": 1
     },
     "/benchmarks/media/videos/glass-of-water": {
-      "sha256": "da0f7a15e3b9a8c07d9f9c0c918033f5a6d6290b6cbd9ca7b81a92a4d448b4e0",
-      "bytes": 576076,
+      "sha256": "140c08f1771c470d9e93378ca2e0fba259bad78a4b9037939f33f703379c8053",
+      "bytes": 598321,
       "attempts": 1
     },
     "/benchmarks/media/videos/domino-run": {
-      "sha256": "bc7b685f38636a6b62e2fb41ef62d171c856e0162e1c25696c3eac922d992849",
-      "bytes": 575856,
+      "sha256": "708fe61f27c10ef1585bd237ba1ee355abf87d0d71e76b228b00d7c2c62b2a4a",
+      "bytes": 598104,
       "attempts": 1
     },
     "/benchmarks/media/videos/mirror-walk": {
-      "sha256": "cb9492e01d92b4ec4e481bb7548770d51e133ce901cdfaaa7eace41d21a61fe4",
-      "bytes": 575110,
+      "sha256": "fd4d72451dfc2e3cac32dddb8a48a751c39016fad807cd9629a8cc622ee061b1",
+      "bytes": 582153,
       "attempts": 1
     },
     "/benchmarks/media/videos/behind-the-pillar": {
-      "sha256": "bdee558fc7f0fa07e01867eab3c165c751b5cbfe645bc1eaad08cd77eabaa75a",
-      "bytes": 576561,
+      "sha256": "bfa1cf8c3613892c732cc24efcb083b39204370d89147d58b83184cec8d5b568",
+      "bytes": 598809,
       "attempts": 1
     },
     "/benchmarks/media/videos/steaming-mug": {
-      "sha256": "ad4347970c50939cfe414f34e217a8c8a039b8c3b7d333e1e7fe9c7f6a2f455c",
-      "bytes": 582811,
+      "sha256": "656590a776dd724b3eaa47a6f8b114af0c2dd899861af4c40498d1a3edb65dc2",
+      "bytes": 605027,
       "attempts": 1
     },
     "/benchmarks/media/videos/walk-out": {
-      "sha256": "94d90829d14c5fe439520d830e041a63f5f788346c0dfc2363139d87fd2ce78a",
-      "bytes": 467141,
+      "sha256": "270965700e7aef1f6f5d6fd108b4988ac88d7e000bcb783cda8d26d80989947e",
+      "bytes": 474352,
       "attempts": 1
     },
     "/benchmarks/media/videos/continuous-shot": {
-      "sha256": "7d3e281e3ff7ec2792b39db546d8485c8c9f6c3aa188f32fe0e6daad66b5341d",
-      "bytes": 576974,
+      "sha256": "631fe8d10f30ec1cacc97efd7ada01d863dd5f8212de4807750306a74990b472",
+      "bytes": 584017,
       "attempts": 1
     }
   },

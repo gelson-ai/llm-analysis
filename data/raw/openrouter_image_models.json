@@ -1,6 +1,104 @@
 {
   "data": [
     {
+      "id": "microsoft/mai-image-2.7-flash",
+      "name": "Microsoft AI: MAI-Image-2.7 Flash",
+      "description": "MAI-Image-2.7 Flash is the lower-latency, lower-cost member of the [MAI-Image-2.7](/microsoft/mai-image-2.7) family from Microsoft AI, built for latency-sensitive, high-throughput image generation and editing at comparable quality to the precision tier. It...",
+      "created": 1794938265,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "4:3",
+            "3:4",
+            "16:9",
+            "9:16",
+            "3:2",
+            "2:3",
+            "auto"
+          ]
+        },
+        "background": {
+          "type": "enum",
+          "values": [
+            "opaque",
+            "transparent"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 5
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7-flash/endpoints"
+    },
+    {
+      "id": "microsoft/mai-image-2.7",
+      "name": "Microsoft AI: MAI-Image-2.7",
+      "description": "MAI-Image-2.7 is an image generation and editing model from Microsoft AI, the precision tier of the MAI-Image-2.7 family alongside the faster [MAI-Image-2.7 Flash](/microsoft/mai-image-2.7-flash). It is suited for design-ready visuals and...",
+      "created": 1794938261,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "4:3",
+            "3:4",
+            "16:9",
+            "9:16",
+            "3:2",
+            "2:3",
+            "auto"
+          ]
+        },
+        "background": {
+          "type": "enum",
+          "values": [
+            "opaque",
+            "transparent"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 5
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7/endpoints"
+    },
+    {
       "id": "recraft/recraft-v4.1-flash-v2",
       "name": "Recraft: Recraft V4.1 Flash V2",
       "description": "Recraft V4.1 Flash V2 is a text-to-image model from Recraft, an updated version of [Recraft V4.1 Flash](/recraft/recraft-v4.1-flash) in the speed tier of the V4.1 family. It is suited for rapid...",
@@ -18,8 +116,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -33,6 +137,46 @@
       },
       "supports_streaming": false,
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2/endpoints"
+    },
+    {
+      "id": "recraft/recraft-v4.1-flash-v2:free",
+      "name": "Recraft: Recraft V4.1 Flash V2 (free)",
+      "description": "Recraft V4.1 Flash V2 is a text-to-image model from Recraft, an updated version of [Recraft V4.1 Flash](/recraft/recraft-v4.1-flash) in the speed tier of the V4.1 family. It is suited for rapid...",
+      "created": 1794608385,
+      "architecture": {
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
+            "4:3",
+            "3:4",
+            "5:4",
+            "4:5",
+            "16:9",
+            "9:16",
+            "auto"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "supports_streaming": false,
+      "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2:free/endpoints"
     },
     {
       "id": "tencent/hy-world-2.1-panorama",
@@ -315,7 +459,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -391,7 +541,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -550,7 +706,9 @@
             "4:5",
             "5:4",
             "9:16",
-            "16:9"
+            "16:9",
+            "21:9",
+            "9:21"
           ]
         },
         "n": {
@@ -561,7 +719,7 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 4
+          "max": 10
         },
         "seed": {
           "type": "boolean"
@@ -607,7 +765,9 @@
             "4:5",
             "5:4",
             "9:16",
-            "16:9"
+            "16:9",
+            "21:9",
+            "9:21"
           ]
         },
         "n": {
@@ -618,7 +778,7 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 4
+          "max": 10
         },
         "seed": {
           "type": "boolean"
@@ -881,6 +1041,7 @@
           "type": "enum",
           "values": [
             "1K",
+            "1.5K",
             "2K"
           ]
         },
@@ -1017,8 +1178,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -1059,7 +1226,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -1134,7 +1307,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -1569,6 +1748,7 @@
           "type": "enum",
           "values": [
             "1K",
+            "1.5K",
             "2K"
           ]
         },
@@ -1665,25 +1845,28 @@
             "20:9",
             "1:2",
             "2:1",
-            "auto"
+            "auto",
+            "21:9",
+            "5:2"
           ]
         },
         "quality": {
           "type": "enum",
           "values": [
             "low",
-            "medium"
+            "medium",
+            "auto"
           ]
         },
         "n": {
           "type": "range",
           "min": 1,
-          "max": 1
+          "max": 10
         },
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 3
+          "max": 5
         }
       },
       "supports_streaming": false,
@@ -1873,7 +2056,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -1918,7 +2103,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -1963,7 +2150,9 @@
             "4:3",
             "3:2",
             "16:9",
+            "2.35:1",
             "4:5",
+            "3:4",
             "2:3",
             "9:16"
           ]
@@ -2061,7 +2250,13 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4",
+            "2:1",
+            "1:2",
+            "3:1",
+            "1:3"
           ]
         },
         "output_format": {
@@ -2538,8 +2733,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2584,8 +2785,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2630,8 +2837,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2670,8 +2883,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2710,8 +2929,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2750,8 +2975,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2790,8 +3021,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2836,8 +3073,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2882,8 +3125,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2922,8 +3171,14 @@
           "type": "enum",
           "values": [
             "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
             "4:3",
             "3:4",
+            "5:4",
+            "4:5",
             "16:9",
             "9:16",
             "auto"
@@ -2966,6 +3221,12 @@
             "3:4",
             "16:9",
             "9:16",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
+            "5:4",
+            "4:5",
             "auto"
           ]
         },
@@ -3011,7 +3272,9 @@
             "16:9",
             "9:16",
             "21:9",
-            "auto"
+            "auto",
+            "4:5",
+            "5:4"
           ]
         },
         "output_format": {
@@ -3460,6 +3723,7 @@
             "1:1",
             "4:3",
             "3:4",
+            "4:5",
             "3:2",
             "2:3",
             "16:9",
