@@ -1,14 +1,14 @@
 OpenRouter Model Evaluation Data Collection
 ============================================
 Retrieved:
-  Models: 477
-  Models with pricing: 469
-  Models with benchmarks: 231
+  Models: 474
+  Models with pricing: 465
+  Models with benchmarks: 230
 
 Priority benchmark coverage:
   AA Intelligence Index
-    Models: 106
-    Coverage: 22.22%
+    Models: 108
+    Coverage: 22.78%
   AA Coding Index
     Models: 0
     Coverage: 0.0%
@@ -17,6 +17,6 @@ Priority benchmark coverage:
     Coverage: 0.0%
 
 Potential ranking candidates: 0
-Missing benchmark data: 246
+Missing benchmark data: 244
 
 Data quality: 0 error(s), 0 warning(s), 2 info item(s).

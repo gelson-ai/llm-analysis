@@ -7,6 +7,6 @@
   {
     "model_id": "name-contains:solar pro 4",
     "status": "present",
-    "note": "matched: ['upstage/solar-pro4']"
+    "note": "matched: ['upstage/solar-pro-4-contributor', 'upstage/solar-pro4']"
   }
 ]

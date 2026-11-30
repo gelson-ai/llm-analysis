@@ -110,7 +110,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "heygen/heygen-avatar-6-turbo",
       "canonical_slug": "heygen/heygen-avatar-6-turbo-20261117",
@@ -250,7 +250,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "heygen/heygen-avatar-6",
       "canonical_slug": "heygen/heygen-avatar-6-20261117",
@@ -460,7 +460,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "bytedance/seedance-2.5-flash",
       "canonical_slug": "bytedance/seedance-2.5-flash-20261115",
@@ -721,7 +721,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "google/gemini-omni-1.2-flash",
       "canonical_slug": "google/gemini-omni-1.2-flash-20261105",
@@ -955,7 +955,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "google/gemini-omni-1.1-flash",
       "canonical_slug": "google/gemini-omni-1.1-flash-20260911",
@@ -1131,7 +1131,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "tbc/mischief-1",
       "canonical_slug": "tbc/mischief-1-20261023",
@@ -1346,7 +1346,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "x-ai/grok-imagine-video-1.5-lite",
       "canonical_slug": "x-ai/grok-imagine-video-1.5-lite-20261001",
@@ -1841,7 +1841,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "heygen/heygen-video-1",
       "canonical_slug": "heygen/heygen-video-1-20260930",
@@ -2011,7 +2011,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "black-forest-labs/flux-video-edit",
       "canonical_slug": "black-forest-labs/flux-video-edit-20260910",
@@ -2189,7 +2189,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "minimax/hailuo-3-max",
       "canonical_slug": "minimax/hailuo-3-max-20260901",
@@ -2411,7 +2411,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "alibaba/wan-3.0-prime",
       "canonical_slug": "alibaba/wan-3.0-prime-20260827",
@@ -2650,7 +2650,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "alibaba/wan-3.0",
       "canonical_slug": "alibaba/wan-3.0-20260824",
@@ -2822,7 +2822,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "heygen/avatar-iv",
       "canonical_slug": "heygen/avatar-iv-20260625",
@@ -2973,7 +2973,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "black-forest-labs/flux-video-upscale",
       "canonical_slug": "black-forest-labs/flux-video-upscale-20260819",
@@ -3172,7 +3172,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "bytedance/seedance-2.0-mini",
       "canonical_slug": "bytedance/seedance-2.0-mini-20260811",
@@ -3468,7 +3468,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "bytedance/seedance-2.5",
       "canonical_slug": "bytedance/seedance-2.5-20260807",
@@ -3841,7 +3841,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-video",
       "canonical_slug": "black-forest-labs/flux-3-video-20260804",
@@ -4042,7 +4042,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "minimax/hailuo-3",
       "canonical_slug": "minimax/hailuo-03-20260730",
@@ -4210,7 +4210,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "runway/aleph-2",
       "canonical_slug": "runway/aleph-2-20260729",
@@ -4354,7 +4354,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "runway/gen-4.5",
       "canonical_slug": "runway/gen-4.5-20260729",
@@ -4458,7 +4458,8 @@
       15
     ],
     "supported_frame_images": [
-      "first_frame"
+      "first_frame",
+      "last_frame"
     ],
     "generate_audio": true,
     "seed": null,
@@ -4577,7 +4578,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "x-ai/grok-imagine-video-1.5",
       "canonical_slug": "x-ai/grok-imagine-video-1.5-20260719",
@@ -4620,7 +4621,8 @@
         15
       ],
       "supported_frame_images": [
-        "first_frame"
+        "first_frame",
+        "last_frame"
       ],
       "upscale_factor": null,
       "creativity": null,
@@ -4783,7 +4785,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "alibaba/happyhorse-1.1",
       "canonical_slug": "alibaba/happyhorse-1.1-20260624",
@@ -4997,7 +4999,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "alibaba/happyhorse-1.0",
       "canonical_slug": "alibaba/happyhorse-1.0-20260624",
@@ -5233,7 +5235,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "x-ai/grok-imagine-video",
       "canonical_slug": "x-ai/grok-imagine-video-20260512",
@@ -5300,586 +5302,6 @@
         "cents_per_video_output_second_720p": "7"
       },
       "allowed_passthrough_parameters": []
-    }
-  },
-  {
-    "model_id": "kwaivgi/kling-v3.0-pro",
-    "canonical_slug": "kwaivgi/kling-v3.0-pro-20260429",
-    "model_name": "Kling: Video v3.0 Pro",
-    "provider": "kwaivgi",
-    "model_type": "video",
-    "description": "Kling v3.0 Pro is Kuaishou's premium video generation model, offering higher visual quality than the Standard tier. It supports text-to-video and image-to-video workflows, with first-frame and last-frame control for precise...",
-    "created": 1777496206,
-    "hugging_face_id": null,
-    "architecture": {
-      "modality": null,
-      "input_modalities": null,
-      "output_modalities": [
-        "video"
-      ],
-      "synthesized": true
-    },
-    "input_modalities": null,
-    "output_modalities": [
-      "video"
-    ],
-    "supported_parameters": null,
-    "supports_streaming": null,
-    "endpoints_url": null,
-    "supported_resolutions": [
-      "720p"
-    ],
-    "supported_aspect_ratios": [
-      "16:9",
-      "9:16",
-      "1:1"
-    ],
-    "supported_sizes": [
-      "1280x720",
-      "720x1280",
-      "720x720"
-    ],
-    "supported_durations": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-    ],
-    "supported_frame_images": [
-      "first_frame",
-      "last_frame"
-    ],
-    "generate_audio": true,
-    "seed": false,
-    "upscale_factor": null,
-    "creativity": null,
-    "allowed_passthrough_parameters": [
-      "negative_prompt",
-      "cfg_scale"
-    ],
-    "has_any_price": true,
-    "has_valid_pricing": true,
-    "pricing_unit": "usd_per_second",
-    "comparable_price": 0.112,
-    "comparable_price_basis": "plain_rate",
-    "pricing": {
-      "skus": [
-        {
-          "sku": "duration_seconds",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": null,
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "duration_seconds_with_audio",
-          "raw_value": "0.168",
-          "amount": 0.168,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.168,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": "with_audio",
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_480p",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "480p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_720p",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "720p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "image_to_video_duration_seconds_720p",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "image",
-          "unit_family": "usd_per_image",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "720p",
-          "audio_variant": null,
-          "operation": "image_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_1080p",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "1080p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "image_to_video_duration_seconds_1080p",
-          "raw_value": "0.112",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "image",
-          "unit_family": "usd_per_image",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "1080p",
-          "audio_variant": null,
-          "operation": "image_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        }
-      ],
-      "raw_pricing_skus": {
-        "duration_seconds": "0.112",
-        "duration_seconds_with_audio": "0.168",
-        "text_to_video_duration_seconds_480p": "0.112",
-        "text_to_video_duration_seconds_720p": "0.112",
-        "image_to_video_duration_seconds_720p": "0.112",
-        "text_to_video_duration_seconds_1080p": "0.112",
-        "image_to_video_duration_seconds_1080p": "0.112"
-      },
-      "sku_count": 7,
-      "resolved_sku_count": 7,
-      "unresolved_sku_keys": [],
-      "has_any_price": true,
-      "comparable_price": {
-        "unit": "usd_per_second",
-        "usd": 0.112,
-        "basis": "plain_rate",
-        "basis_sku": "duration_seconds"
-      },
-      "usd_per_second_by_resolution": {
-        "default": 0.112
-      },
-      "usd_per_image_by_resolution": {},
-      "unit_families": [
-        "usd_per_image",
-        "usd_per_second"
-      ],
-      "unit_conversions_applied": [],
-      "currency_assumptions": [
-        "duration_seconds",
-        "duration_seconds_with_audio",
-        "image_to_video_duration_seconds_1080p",
-        "image_to_video_duration_seconds_720p",
-        "text_to_video_duration_seconds_1080p",
-        "text_to_video_duration_seconds_480p",
-        "text_to_video_duration_seconds_720p"
-      ]
-    },
-    "endpoint_pricing": null,
-    "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
-    "raw": {
-      "id": "kwaivgi/kling-v3.0-pro",
-      "canonical_slug": "kwaivgi/kling-v3.0-pro-20260429",
-      "hugging_face_id": null,
-      "name": "Kling: Video v3.0 Pro",
-      "created": 1777496206,
-      "description": "Kling v3.0 Pro is Kuaishou's premium video generation model, offering higher visual quality than the Standard tier. It supports text-to-video and image-to-video workflows, with first-frame and last-frame control for precise...",
-      "supported_resolutions": [
-        "720p"
-      ],
-      "supported_aspect_ratios": [
-        "16:9",
-        "9:16",
-        "1:1"
-      ],
-      "supported_sizes": [
-        "1280x720",
-        "720x1280",
-        "720x720"
-      ],
-      "supported_durations": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "supported_frame_images": [
-        "first_frame",
-        "last_frame"
-      ],
-      "upscale_factor": null,
-      "creativity": null,
-      "generate_audio": true,
-      "seed": false,
-      "pricing_skus": {
-        "duration_seconds": "0.112",
-        "duration_seconds_with_audio": "0.168",
-        "text_to_video_duration_seconds_480p": "0.112",
-        "text_to_video_duration_seconds_720p": "0.112",
-        "image_to_video_duration_seconds_720p": "0.112",
-        "text_to_video_duration_seconds_1080p": "0.112",
-        "image_to_video_duration_seconds_1080p": "0.112"
-      },
-      "allowed_passthrough_parameters": [
-        "negative_prompt",
-        "cfg_scale"
-      ]
-    }
-  },
-  {
-    "model_id": "kwaivgi/kling-v3.0-std",
-    "canonical_slug": "kwaivgi/kling-v3.0-std-20260429",
-    "model_name": "Kling: Video v3.0 Standard",
-    "provider": "kwaivgi",
-    "model_type": "video",
-    "description": "Kling v3.0 Standard is a video generation model from Kuaishou. It supports text-to-video and image-to-video workflows, with first-frame and last-frame control for guided scene composition. Clips range from 3 to...",
-    "created": 1777496205,
-    "hugging_face_id": null,
-    "architecture": {
-      "modality": null,
-      "input_modalities": null,
-      "output_modalities": [
-        "video"
-      ],
-      "synthesized": true
-    },
-    "input_modalities": null,
-    "output_modalities": [
-      "video"
-    ],
-    "supported_parameters": null,
-    "supports_streaming": null,
-    "endpoints_url": null,
-    "supported_resolutions": [
-      "720p"
-    ],
-    "supported_aspect_ratios": [
-      "16:9",
-      "9:16",
-      "1:1"
-    ],
-    "supported_sizes": [
-      "1280x720",
-      "720x1280",
-      "720x720"
-    ],
-    "supported_durations": [
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-    ],
-    "supported_frame_images": [
-      "first_frame",
-      "last_frame"
-    ],
-    "generate_audio": true,
-    "seed": false,
-    "upscale_factor": null,
-    "creativity": null,
-    "allowed_passthrough_parameters": [
-      "negative_prompt",
-      "cfg_scale"
-    ],
-    "has_any_price": true,
-    "has_valid_pricing": true,
-    "pricing_unit": "usd_per_second",
-    "comparable_price": 0.084,
-    "comparable_price_basis": "plain_rate",
-    "pricing": {
-      "skus": [
-        {
-          "sku": "duration_seconds",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": null,
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "duration_seconds_with_audio",
-          "raw_value": "0.126",
-          "amount": 0.126,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.126,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": "with_audio",
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_480p",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "480p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_720p",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "720p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "image_to_video_duration_seconds_720p",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "image",
-          "unit_family": "usd_per_image",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "720p",
-          "audio_variant": null,
-          "operation": "image_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "text_to_video_duration_seconds_1080p",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "1080p",
-          "audio_variant": null,
-          "operation": "text_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "image_to_video_duration_seconds_1080p",
-          "raw_value": "0.084",
-          "amount": 0.084,
-          "currency": "usd",
-          "quantity": "image",
-          "unit_family": "usd_per_image",
-          "usd_amount": 0.084,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": "1080p",
-          "audio_variant": null,
-          "operation": "image_to_video",
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        }
-      ],
-      "raw_pricing_skus": {
-        "duration_seconds": "0.084",
-        "duration_seconds_with_audio": "0.126",
-        "text_to_video_duration_seconds_480p": "0.084",
-        "text_to_video_duration_seconds_720p": "0.084",
-        "image_to_video_duration_seconds_720p": "0.084",
-        "text_to_video_duration_seconds_1080p": "0.084",
-        "image_to_video_duration_seconds_1080p": "0.084"
-      },
-      "sku_count": 7,
-      "resolved_sku_count": 7,
-      "unresolved_sku_keys": [],
-      "has_any_price": true,
-      "comparable_price": {
-        "unit": "usd_per_second",
-        "usd": 0.084,
-        "basis": "plain_rate",
-        "basis_sku": "duration_seconds"
-      },
-      "usd_per_second_by_resolution": {
-        "default": 0.084
-      },
-      "usd_per_image_by_resolution": {},
-      "unit_families": [
-        "usd_per_image",
-        "usd_per_second"
-      ],
-      "unit_conversions_applied": [],
-      "currency_assumptions": [
-        "duration_seconds",
-        "duration_seconds_with_audio",
-        "image_to_video_duration_seconds_1080p",
-        "image_to_video_duration_seconds_720p",
-        "text_to_video_duration_seconds_1080p",
-        "text_to_video_duration_seconds_480p",
-        "text_to_video_duration_seconds_720p"
-      ]
-    },
-    "endpoint_pricing": null,
-    "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
-    "raw": {
-      "id": "kwaivgi/kling-v3.0-std",
-      "canonical_slug": "kwaivgi/kling-v3.0-std-20260429",
-      "hugging_face_id": null,
-      "name": "Kling: Video v3.0 Standard",
-      "created": 1777496205,
-      "description": "Kling v3.0 Standard is a video generation model from Kuaishou. It supports text-to-video and image-to-video workflows, with first-frame and last-frame control for guided scene composition. Clips range from 3 to...",
-      "supported_resolutions": [
-        "720p"
-      ],
-      "supported_aspect_ratios": [
-        "16:9",
-        "9:16",
-        "1:1"
-      ],
-      "supported_sizes": [
-        "1280x720",
-        "720x1280",
-        "720x720"
-      ],
-      "supported_durations": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "supported_frame_images": [
-        "first_frame",
-        "last_frame"
-      ],
-      "upscale_factor": null,
-      "creativity": null,
-      "generate_audio": true,
-      "seed": false,
-      "pricing_skus": {
-        "duration_seconds": "0.084",
-        "duration_seconds_with_audio": "0.126",
-        "text_to_video_duration_seconds_480p": "0.084",
-        "text_to_video_duration_seconds_720p": "0.084",
-        "image_to_video_duration_seconds_720p": "0.084",
-        "text_to_video_duration_seconds_1080p": "0.084",
-        "image_to_video_duration_seconds_1080p": "0.084"
-      },
-      "allowed_passthrough_parameters": [
-        "negative_prompt",
-        "cfg_scale"
-      ]
     }
   },
   {
@@ -6088,7 +5510,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "google/veo-3.1-fast",
       "canonical_slug": "google/veo-3.1-fast-20260320",
@@ -6308,7 +5730,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "google/veo-3.1-lite",
       "canonical_slug": "google/veo-3.1-lite-20260331",
@@ -6355,151 +5777,6 @@
         "negativePrompt",
         "conditioningScale",
         "enhancePrompt"
-      ]
-    }
-  },
-  {
-    "model_id": "kwaivgi/kling-video-o1",
-    "canonical_slug": "kwaivgi/kling-video-o1-20260420",
-    "model_name": "Kling: Video O1",
-    "provider": "kwaivgi",
-    "model_type": "video",
-    "description": "Kling Video O1 is a video generation model from Kuaishou. It supports text and image inputs with video output, enabling text-to-video and image-to-video workflows. It is suited for cinematic content...",
-    "created": 1776704777,
-    "hugging_face_id": null,
-    "architecture": {
-      "modality": null,
-      "input_modalities": null,
-      "output_modalities": [
-        "video"
-      ],
-      "synthesized": true
-    },
-    "input_modalities": null,
-    "output_modalities": [
-      "video"
-    ],
-    "supported_parameters": null,
-    "supports_streaming": null,
-    "endpoints_url": null,
-    "supported_resolutions": [
-      "720p"
-    ],
-    "supported_aspect_ratios": [
-      "16:9",
-      "9:16",
-      "1:1"
-    ],
-    "supported_sizes": [
-      "1280x720",
-      "720x1280",
-      "720x720"
-    ],
-    "supported_durations": [
-      5,
-      10
-    ],
-    "supported_frame_images": [
-      "first_frame",
-      "last_frame"
-    ],
-    "generate_audio": true,
-    "seed": false,
-    "upscale_factor": null,
-    "creativity": null,
-    "allowed_passthrough_parameters": [
-      "negative_prompt"
-    ],
-    "has_any_price": true,
-    "has_valid_pricing": true,
-    "pricing_unit": "usd_per_second",
-    "comparable_price": 0.112,
-    "comparable_price_basis": "plain_rate",
-    "pricing": {
-      "skus": [
-        {
-          "sku": "duration_seconds",
-          "raw_value": "0.1120",
-          "amount": 0.112,
-          "currency": "usd",
-          "quantity": "second",
-          "unit_family": "usd_per_second",
-          "usd_amount": 0.112,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": null,
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        }
-      ],
-      "raw_pricing_skus": {
-        "duration_seconds": "0.1120"
-      },
-      "sku_count": 1,
-      "resolved_sku_count": 1,
-      "unresolved_sku_keys": [],
-      "has_any_price": true,
-      "comparable_price": {
-        "unit": "usd_per_second",
-        "usd": 0.112,
-        "basis": "plain_rate",
-        "basis_sku": "duration_seconds"
-      },
-      "usd_per_second_by_resolution": {
-        "default": 0.112
-      },
-      "usd_per_image_by_resolution": {},
-      "unit_families": [
-        "usd_per_second"
-      ],
-      "unit_conversions_applied": [],
-      "currency_assumptions": [
-        "duration_seconds"
-      ]
-    },
-    "endpoint_pricing": null,
-    "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
-    "raw": {
-      "id": "kwaivgi/kling-video-o1",
-      "canonical_slug": "kwaivgi/kling-video-o1-20260420",
-      "hugging_face_id": null,
-      "name": "Kling: Video O1",
-      "created": 1776704777,
-      "description": "Kling Video O1 is a video generation model from Kuaishou. It supports text and image inputs with video output, enabling text-to-video and image-to-video workflows. It is suited for cinematic content...",
-      "supported_resolutions": [
-        "720p"
-      ],
-      "supported_aspect_ratios": [
-        "16:9",
-        "9:16",
-        "1:1"
-      ],
-      "supported_sizes": [
-        "1280x720",
-        "720x1280",
-        "720x720"
-      ],
-      "supported_durations": [
-        5,
-        10
-      ],
-      "supported_frame_images": [
-        "first_frame",
-        "last_frame"
-      ],
-      "upscale_factor": null,
-      "creativity": null,
-      "generate_audio": true,
-      "seed": false,
-      "pricing_skus": {
-        "duration_seconds": "0.1120"
-      },
-      "allowed_passthrough_parameters": [
-        "negative_prompt"
       ]
     }
   },
@@ -6603,7 +5880,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "minimax/hailuo-2.3",
       "canonical_slug": "minimax/hailuo-2.3-20260420",
@@ -6637,6 +5914,241 @@
       "allowed_passthrough_parameters": [
         "prompt_optimizer",
         "fast_pretreatment"
+      ]
+    }
+  },
+  {
+    "model_id": "bytedance/seedance-2.0-fast",
+    "canonical_slug": "bytedance/seedance-2.0-fast-20260414",
+    "model_name": "ByteDance: Seedance 2.0 Fast",
+    "provider": "bytedance",
+    "model_type": "video",
+    "description": "Seedance 2.0 Fast is a video generation model from ByteDance. It supports text-to-video, image-to-video with first and last frame control, and multimodal reference-to-video. It prioritizes generation speed and lower cost...",
+    "created": 1776211362,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": null,
+      "output_modalities": [
+        "video"
+      ],
+      "synthesized": true
+    },
+    "input_modalities": null,
+    "output_modalities": [
+      "video"
+    ],
+    "supported_parameters": null,
+    "supports_streaming": null,
+    "endpoints_url": null,
+    "supported_resolutions": [
+      "480p",
+      "720p"
+    ],
+    "supported_aspect_ratios": [
+      "1:1",
+      "3:4",
+      "9:16",
+      "4:3",
+      "16:9",
+      "21:9",
+      "9:21"
+    ],
+    "supported_sizes": [
+      "480x480",
+      "480x640",
+      "480x854",
+      "640x480",
+      "854x480",
+      "1120x480",
+      "720x720",
+      "720x960",
+      "720x1280",
+      "720x1680",
+      "960x720",
+      "1280x720",
+      "1680x720"
+    ],
+    "supported_durations": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "supported_frame_images": [
+      "first_frame",
+      "last_frame"
+    ],
+    "generate_audio": true,
+    "seed": true,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": [
+      "watermark",
+      "req_key"
+    ],
+    "has_any_price": true,
+    "has_valid_pricing": false,
+    "pricing_unit": null,
+    "comparable_price": null,
+    "comparable_price_basis": null,
+    "pricing": {
+      "skus": [
+        {
+          "sku": "video_tokens",
+          "raw_value": "0.0000056",
+          "amount": 5.6e-06,
+          "currency": "usd",
+          "quantity": "video_token",
+          "unit_family": "usd_per_video_token",
+          "usd_amount": 5.6e-06,
+          "conversion_applied": false,
+          "currency_assumed": true,
+          "resolution_variant": null,
+          "audio_variant": null,
+          "operation": null,
+          "is_minimum": false,
+          "is_negative": false,
+          "is_parseable": true
+        },
+        {
+          "sku": "video_tokens_without_audio",
+          "raw_value": "0.0000056",
+          "amount": 5.6e-06,
+          "currency": "usd",
+          "quantity": "video_token",
+          "unit_family": "usd_per_video_token",
+          "usd_amount": 5.6e-06,
+          "conversion_applied": false,
+          "currency_assumed": true,
+          "resolution_variant": null,
+          "audio_variant": "without_audio",
+          "operation": null,
+          "is_minimum": false,
+          "is_negative": false,
+          "is_parseable": true
+        },
+        {
+          "sku": "video_tokens_with_video_input",
+          "raw_value": "0.0000033",
+          "amount": 3.3e-06,
+          "currency": "usd",
+          "quantity": "video_token",
+          "unit_family": "usd_per_video_token",
+          "usd_amount": 3.3e-06,
+          "conversion_applied": false,
+          "currency_assumed": true,
+          "resolution_variant": null,
+          "audio_variant": null,
+          "operation": null,
+          "is_minimum": false,
+          "is_negative": false,
+          "is_parseable": true
+        }
+      ],
+      "raw_pricing_skus": {
+        "video_tokens": "0.0000056",
+        "video_tokens_without_audio": "0.0000056",
+        "video_tokens_with_video_input": "0.0000033"
+      },
+      "sku_count": 3,
+      "resolved_sku_count": 3,
+      "unresolved_sku_keys": [],
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [
+        "usd_per_video_token"
+      ],
+      "unit_conversions_applied": [],
+      "currency_assumptions": [
+        "video_tokens",
+        "video_tokens_with_video_input",
+        "video_tokens_without_audio"
+      ]
+    },
+    "endpoint_pricing": null,
+    "raw_source": "openrouter:/api/v1/videos/models",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
+    "raw": {
+      "id": "bytedance/seedance-2.0-fast",
+      "canonical_slug": "bytedance/seedance-2.0-fast-20260414",
+      "hugging_face_id": null,
+      "name": "ByteDance: Seedance 2.0 Fast",
+      "created": 1776211362,
+      "description": "Seedance 2.0 Fast is a video generation model from ByteDance. It supports text-to-video, image-to-video with first and last frame control, and multimodal reference-to-video. It prioritizes generation speed and lower cost...",
+      "supported_resolutions": [
+        "480p",
+        "720p"
+      ],
+      "supported_aspect_ratios": [
+        "1:1",
+        "3:4",
+        "9:16",
+        "4:3",
+        "16:9",
+        "21:9",
+        "9:21"
+      ],
+      "supported_sizes": [
+        "480x480",
+        "480x640",
+        "480x854",
+        "640x480",
+        "854x480",
+        "1120x480",
+        "720x720",
+        "720x960",
+        "720x1280",
+        "720x1680",
+        "960x720",
+        "1280x720",
+        "1680x720"
+      ],
+      "supported_durations": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "supported_frame_images": [
+        "first_frame",
+        "last_frame"
+      ],
+      "upscale_factor": null,
+      "creativity": null,
+      "generate_audio": true,
+      "seed": true,
+      "pricing_skus": {
+        "video_tokens": "0.0000056",
+        "video_tokens_without_audio": "0.0000056",
+        "video_tokens_with_video_input": "0.0000033"
+      },
+      "allowed_passthrough_parameters": [
+        "watermark",
+        "req_key"
       ]
     }
   },
@@ -6896,7 +6408,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "bytedance/seedance-2.0",
       "canonical_slug": "bytedance/seedance-2.0-20260414",
@@ -6976,241 +6488,6 @@
         "video_tokens_with_video_input": "0.0000043",
         "video_tokens_4k_with_video_input": "0.0000024",
         "video_tokens_1080p_with_video_input": "0.0000047"
-      },
-      "allowed_passthrough_parameters": [
-        "watermark",
-        "req_key"
-      ]
-    }
-  },
-  {
-    "model_id": "bytedance/seedance-2.0-fast",
-    "canonical_slug": "bytedance/seedance-2.0-fast-20260414",
-    "model_name": "ByteDance: Seedance 2.0 Fast",
-    "provider": "bytedance",
-    "model_type": "video",
-    "description": "Seedance 2.0 Fast is a video generation model from ByteDance. It supports text-to-video, image-to-video with first and last frame control, and multimodal reference-to-video. It prioritizes generation speed and lower cost...",
-    "created": 1776211362,
-    "hugging_face_id": null,
-    "architecture": {
-      "modality": null,
-      "input_modalities": null,
-      "output_modalities": [
-        "video"
-      ],
-      "synthesized": true
-    },
-    "input_modalities": null,
-    "output_modalities": [
-      "video"
-    ],
-    "supported_parameters": null,
-    "supports_streaming": null,
-    "endpoints_url": null,
-    "supported_resolutions": [
-      "480p",
-      "720p"
-    ],
-    "supported_aspect_ratios": [
-      "1:1",
-      "3:4",
-      "9:16",
-      "4:3",
-      "16:9",
-      "21:9",
-      "9:21"
-    ],
-    "supported_sizes": [
-      "480x480",
-      "480x640",
-      "480x854",
-      "640x480",
-      "854x480",
-      "1120x480",
-      "720x720",
-      "720x960",
-      "720x1280",
-      "720x1680",
-      "960x720",
-      "1280x720",
-      "1680x720"
-    ],
-    "supported_durations": [
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-    ],
-    "supported_frame_images": [
-      "first_frame",
-      "last_frame"
-    ],
-    "generate_audio": true,
-    "seed": true,
-    "upscale_factor": null,
-    "creativity": null,
-    "allowed_passthrough_parameters": [
-      "watermark",
-      "req_key"
-    ],
-    "has_any_price": true,
-    "has_valid_pricing": false,
-    "pricing_unit": null,
-    "comparable_price": null,
-    "comparable_price_basis": null,
-    "pricing": {
-      "skus": [
-        {
-          "sku": "video_tokens",
-          "raw_value": "0.0000056",
-          "amount": 5.6e-06,
-          "currency": "usd",
-          "quantity": "video_token",
-          "unit_family": "usd_per_video_token",
-          "usd_amount": 5.6e-06,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": null,
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "video_tokens_without_audio",
-          "raw_value": "0.0000056",
-          "amount": 5.6e-06,
-          "currency": "usd",
-          "quantity": "video_token",
-          "unit_family": "usd_per_video_token",
-          "usd_amount": 5.6e-06,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": "without_audio",
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        },
-        {
-          "sku": "video_tokens_with_video_input",
-          "raw_value": "0.0000033",
-          "amount": 3.3e-06,
-          "currency": "usd",
-          "quantity": "video_token",
-          "unit_family": "usd_per_video_token",
-          "usd_amount": 3.3e-06,
-          "conversion_applied": false,
-          "currency_assumed": true,
-          "resolution_variant": null,
-          "audio_variant": null,
-          "operation": null,
-          "is_minimum": false,
-          "is_negative": false,
-          "is_parseable": true
-        }
-      ],
-      "raw_pricing_skus": {
-        "video_tokens": "0.0000056",
-        "video_tokens_without_audio": "0.0000056",
-        "video_tokens_with_video_input": "0.0000033"
-      },
-      "sku_count": 3,
-      "resolved_sku_count": 3,
-      "unresolved_sku_keys": [],
-      "has_any_price": true,
-      "comparable_price": {
-        "unit": null,
-        "usd": null,
-        "basis": null,
-        "basis_sku": null
-      },
-      "usd_per_second_by_resolution": {},
-      "usd_per_image_by_resolution": {},
-      "unit_families": [
-        "usd_per_video_token"
-      ],
-      "unit_conversions_applied": [],
-      "currency_assumptions": [
-        "video_tokens",
-        "video_tokens_with_video_input",
-        "video_tokens_without_audio"
-      ]
-    },
-    "endpoint_pricing": null,
-    "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
-    "raw": {
-      "id": "bytedance/seedance-2.0-fast",
-      "canonical_slug": "bytedance/seedance-2.0-fast-20260414",
-      "hugging_face_id": null,
-      "name": "ByteDance: Seedance 2.0 Fast",
-      "created": 1776211362,
-      "description": "Seedance 2.0 Fast is a video generation model from ByteDance. It supports text-to-video, image-to-video with first and last frame control, and multimodal reference-to-video. It prioritizes generation speed and lower cost...",
-      "supported_resolutions": [
-        "480p",
-        "720p"
-      ],
-      "supported_aspect_ratios": [
-        "1:1",
-        "3:4",
-        "9:16",
-        "4:3",
-        "16:9",
-        "21:9",
-        "9:21"
-      ],
-      "supported_sizes": [
-        "480x480",
-        "480x640",
-        "480x854",
-        "640x480",
-        "854x480",
-        "1120x480",
-        "720x720",
-        "720x960",
-        "720x1280",
-        "720x1680",
-        "960x720",
-        "1280x720",
-        "1680x720"
-      ],
-      "supported_durations": [
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "supported_frame_images": [
-        "first_frame",
-        "last_frame"
-      ],
-      "upscale_factor": null,
-      "creativity": null,
-      "generate_audio": true,
-      "seed": true,
-      "pricing_skus": {
-        "video_tokens": "0.0000056",
-        "video_tokens_without_audio": "0.0000056",
-        "video_tokens_with_video_input": "0.0000033"
       },
       "allowed_passthrough_parameters": [
         "watermark",
@@ -7386,7 +6663,7 @@
     },
     "endpoint_pricing": null,
     "raw_source": "openrouter:/api/v1/videos/models",
-    "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+    "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
     "raw": {
       "id": "google/veo-3.1",
       "canonical_slug": "google/veo-3.1-20260320",

@@ -139,46 +139,6 @@
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2/endpoints"
     },
     {
-      "id": "recraft/recraft-v4.1-flash-v2:free",
-      "name": "Recraft: Recraft V4.1 Flash V2 (free)",
-      "description": "Recraft V4.1 Flash V2 is a text-to-image model from Recraft, an updated version of [Recraft V4.1 Flash](/recraft/recraft-v4.1-flash) in the speed tier of the V4.1 family. It is suited for rapid...",
-      "created": 1794608385,
-      "architecture": {
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "image"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "2:1",
-            "1:2",
-            "3:2",
-            "2:3",
-            "4:3",
-            "3:4",
-            "5:4",
-            "4:5",
-            "16:9",
-            "9:16",
-            "auto"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 6
-        }
-      },
-      "supports_streaming": false,
-      "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2:free/endpoints"
-    },
-    {
       "id": "tencent/hy-world-2.1-panorama",
       "name": "Tencent: HY-World 2.1 Panorama",
       "description": "HY-World 2.1 Panorama is a 360-degree panorama generation model from Tencent, part of the Hunyuan World family. It turns a single text prompt into one high-resolution equirectangular panorama suitable for...",
@@ -1460,8 +1420,62 @@
           "image"
         ]
       },
-      "supported_parameters": {},
-      "supports_streaming": false,
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "1:2",
+            "1:3",
+            "1:4",
+            "1:8",
+            "2:1",
+            "2:3",
+            "3:1",
+            "2.35:1",
+            "3:2",
+            "3:4",
+            "4:1",
+            "4:3",
+            "4:5",
+            "5:2",
+            "5:4",
+            "5:7",
+            "7:5",
+            "8:1",
+            "9:16",
+            "16:9",
+            "9:19.5",
+            "19.5:9",
+            "9:20",
+            "20:9",
+            "9:21",
+            "21:9"
+          ]
+        },
+        "output_format": {
+          "type": "enum",
+          "values": [
+            "png",
+            "jpeg",
+            "webp"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 10
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 10
+        },
+        "size": {
+          "type": "boolean"
+        }
+      },
+      "supports_streaming": true,
       "endpoints": "/api/v1/images/models/meta/muse-image/endpoints"
     },
     {
@@ -1985,48 +1999,6 @@
       },
       "supports_streaming": false,
       "endpoints": "/api/v1/images/models/qwen/qwen-image-3/endpoints"
-    },
-    {
-      "id": "microsoft/mai-image-2.5-pro",
-      "name": "Microsoft AI: MAI-Image-2.5 Pro",
-      "description": "Microsoft AI's MAI-Image-2.5 is a high-quality image generation model available via Azure AI Foundry. It produces photorealistic and artistic images from text prompts with support for various aspect ratios.",
-      "created": 1784827701,
-      "architecture": {
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "image"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "4:3",
-            "3:4",
-            "16:9",
-            "9:16",
-            "3:2",
-            "2:3",
-            "auto"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 1
-        },
-        "input_references": {
-          "type": "range",
-          "min": 0,
-          "max": 1
-        }
-      },
-      "supports_streaming": false,
-      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.5-pro/endpoints"
     },
     {
       "id": "krea/krea-2-large",
@@ -2671,48 +2643,6 @@
       },
       "supports_streaming": false,
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2.5-fast/endpoints"
-    },
-    {
-      "id": "microsoft/mai-image-2.5",
-      "name": "Microsoft AI: MAI-Image-2.5",
-      "description": "Microsoft AI's MAI-Image-2.5 is a high-quality image generation model available via Azure AI Foundry. It produces photorealistic and artistic images from text prompts with support for various aspect ratios.",
-      "created": 1780424896,
-      "architecture": {
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "image"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "4:3",
-            "3:4",
-            "16:9",
-            "9:16",
-            "3:2",
-            "2:3",
-            "auto"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 1
-        },
-        "input_references": {
-          "type": "range",
-          "min": 0,
-          "max": 1
-        }
-      },
-      "supports_streaming": false,
-      "endpoints": "/api/v1/images/models/microsoft/mai-image-2.5/endpoints"
     },
     {
       "id": "recraft/recraft-v4.1-pro-vector",

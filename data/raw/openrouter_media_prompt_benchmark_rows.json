@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-23T04:57:39.201699+00:00",
+  "retrieved_at": "2026-11-30T05:25:28.102521+00:00",
   "rows": [
     {
       "raw_model_slug": "google/gemini-3.1-flash-image-preview-20260226",
@@ -23314,143 +23314,143 @@
   ],
   "page_fingerprints": {
     "/benchmarks/media/images/full-glass": {
-      "sha256": "2e5652668b8b8c5cd6b6d2ceeb66eb42a19f876873580088108118349dd2dee9",
-      "bytes": 1105255,
+      "sha256": "1769bc90d57a535fc9f6e4334f4d6d4948b05e5d263c43a96a1a3d4ac4094cad",
+      "bytes": 1339077,
       "attempts": 1
     },
     "/benchmarks/media/images/portraits": {
-      "sha256": "cc809d8b79da2691489d71b2ad6f00d3999859cd38758678d192d52d99969c0f",
-      "bytes": 2207272,
+      "sha256": "fd0cba9f40c2d8d29c8a3b5c8cb90d69f668480ff38e8fc8add25c5e6c434e0e",
+      "bytes": 2693617,
       "attempts": 1
     },
     "/benchmarks/media/images/closed-umbrellas": {
-      "sha256": "f937fb985d308b6296c42d60cb0223aee918827fb1182af2222d7ae22ea42c73",
-      "bytes": 1092359,
+      "sha256": "02d5c389920d0456f39f1c17fc9942d64e3e4cdbba7147a6526e6d9395d4a084",
+      "bytes": 1322173,
       "attempts": 1
     },
     "/benchmarks/media/images/three-fingers": {
-      "sha256": "1ae7cebc14a381b46e259ee37f95476cb4ef5c11feab02fc3157a57484be9364",
-      "bytes": 1091785,
+      "sha256": "0a1ac911b58d9cbc2a924025cd5c65f92430ce4f66717a6ac1abe499769fc136",
+      "bytes": 1321604,
       "attempts": 1
     },
     "/benchmarks/media/images/cards-dice": {
-      "sha256": "16b79f03b9c09d43261f68bd1c80e28c83795b3b6df6915116c47b92a8b535b9",
-      "bytes": 1195821,
+      "sha256": "b61daacb13fac4743e9bdc2deb734c776e11ef328923c282786eb8b191b72d74",
+      "bytes": 1433711,
       "attempts": 1
     },
     "/benchmarks/media/images/long-exact-string": {
-      "sha256": "e475393af53e707edc5464487c85b148a39e27eadf6a6e0a5e8b8016cda1ad9f",
-      "bytes": 1102224,
+      "sha256": "4eee0fb172a8236ceae6fa3ac40cf674ae9154b061768d783a4374cdfdeac639",
+      "bytes": 1336059,
       "attempts": 1
     },
     "/benchmarks/media/images/multiple-languages": {
-      "sha256": "68b5b27eecdd0c07b31533c747b1845c2f0ec539b25c917f38dcff1c2236f6ec",
-      "bytes": 1111239,
+      "sha256": "879f93b810d731970974dbfa192ccd40fd00cb22384d2aecc10ab242e09a832d",
+      "bytes": 1345081,
       "attempts": 1
     },
     "/benchmarks/media/images/occlusion": {
-      "sha256": "b5ac6bd4cd67f571c6be694d651e119f3e30895298b7324d5cdf251815968e68",
-      "bytes": 1105410,
+      "sha256": "b40c33a52db2672ecf52f50744d7a214bcbfdd4dca77007160c259de79b75ec7",
+      "bytes": 1339202,
       "attempts": 1
     },
     "/benchmarks/media/images/mirror": {
-      "sha256": "b7bbde0ab045b254b62afb820ae1981da6337f2aed046ae53ca3b02582538848",
-      "bytes": 1105963,
+      "sha256": "8f1a4848336b89ee36806e91be42c02794138d3d15c62cf0a7b0409a6be8a4f6",
+      "bytes": 1339747,
       "attempts": 1
     },
     "/benchmarks/media/images/plain-zebra": {
-      "sha256": "98d9c66f9e7b2c58353d088b569cce025667d8bd4316915fd230a45f31d929e6",
-      "bytes": 1091098,
+      "sha256": "d3e2e78a00967e559fc60107858e0e0b39bf4fa748b5a09d023d7134b49114e9",
+      "bytes": 1320903,
       "attempts": 1
     },
     "/benchmarks/media/images/times-square": {
-      "sha256": "bd06a81af2b846bcc59a54734c2548ebc9c7532c32a5fd6b0de6d70fadf98096",
-      "bytes": 1106154,
+      "sha256": "518514369278ab573b4e55fdd5da660f9c7b083197572bf5195db31ab353926b",
+      "bytes": 1339980,
       "attempts": 1
     },
     "/benchmarks/media/images/minimal-diff": {
-      "sha256": "b4bf5049b4b30430487424df381df0742fd58418ad449fe51d6135509801eaf3",
-      "bytes": 1113274,
+      "sha256": "e53541878465222bc5019e969703b22d293279068b132f55548ebc10ce2c2db4",
+      "bytes": 1346671,
       "attempts": 1
     },
     "/benchmarks/media/images/object-removal": {
-      "sha256": "4598b40fb8cf296909af38a2dc1c3e630805cf9cab34ae9b5954d2106d803d29",
-      "bytes": 1116023,
+      "sha256": "1f27161b38d1f8ffc3e7ee883c67679c52efe22e514fa85868d4afff847b87f5",
+      "bytes": 1349434,
       "attempts": 1
     },
     "/benchmarks/media/images/person-removal": {
-      "sha256": "3da27a6c3d695e964f80694c325d2b4307d7bf0556edd51f28f056bf5670497a",
-      "bytes": 1120472,
+      "sha256": "7a4070426261fd8732ffd0e11ce00f70e1aca73759b99ec3a143a255d170b9b8",
+      "bytes": 1353883,
       "attempts": 1
     },
     "/benchmarks/media/images/product-placement": {
-      "sha256": "af2cddeddad440b61a606b69d2546da78846c28fbcd867fb299e26901e830870",
-      "bytes": 1118293,
+      "sha256": "22a62b182a572fc01b90a2565677404469a981aaa1804d2c9fa6efd4ccfd10f9",
+      "bytes": 1351712,
       "attempts": 1
     },
     "/benchmarks/media/images/composite-refs": {
-      "sha256": "81b30dba998eddd420bc5e459d55fca359d13a0b382e6666cdfb7ecd2b3b3649",
-      "bytes": 1152663,
+      "sha256": "8d2e31307285cb81928d6ab0b74ca15790252ff6282a3c0af23149d73c794f4c",
+      "bytes": 1357519,
       "attempts": 1
     },
     "/benchmarks/media/videos/traffic-light": {
-      "sha256": "daf77954be22f11dfbed72fa88a3142834a8657e4dfa6b1c925015a118dfbc8b",
-      "bytes": 598552,
+      "sha256": "1de6a8e06172ee09e18a410618a626ce4276089257a619b5117b225c08af2e29",
+      "bytes": 708140,
       "attempts": 1
     },
     "/benchmarks/media/videos/five-candles": {
-      "sha256": "f209694fe1bf9b3f055efc32f53842f9d560ceed1a9602c7058e902f65046eed",
-      "bytes": 598436,
+      "sha256": "b1d7539722c4c99132217656da16c9fc1f02ad792c462219fea2e188604300a3",
+      "bytes": 708017,
       "attempts": 1
     },
     "/benchmarks/media/videos/wrong-way-escalator": {
-      "sha256": "a1048edf7d8903c0518a59654d6d9b5253b596baba96f75d15e33d4beb767ba8",
-      "bytes": 599255,
+      "sha256": "32b5003394dab59b64832b94f27f1e88109ac1eceb80ada23a4e447d9d2517df",
+      "bytes": 708872,
       "attempts": 1
     },
     "/benchmarks/media/videos/frozen-crowd": {
-      "sha256": "b76be54fbf67c8042049b9dfa0cd59aff5ea29aae2d7cb5047f4f05ed7cf0634",
-      "bytes": 596972,
+      "sha256": "b62b2c7d74c949d2b74870cb11fee1c7695724bc49ee0d00718840e374306934",
+      "bytes": 706566,
       "attempts": 1
     },
     "/benchmarks/media/videos/sign-stays-readable": {
-      "sha256": "3e5ea09c2cd5d06bca80297b67ba4a69658d30fb42ced4c38360e105741a01db",
-      "bytes": 598360,
+      "sha256": "883e072aa20ee53719000643d5191bb5149754cba24d87306abb70f5c81f6780",
+      "bytes": 707977,
       "attempts": 1
     },
     "/benchmarks/media/videos/glass-of-water": {
-      "sha256": "4ceb20e2f9ae7b1249225a1cc7c89d716ddb87b43c40b461b775d5e30569f1b6",
-      "bytes": 598321,
+      "sha256": "04a774fce38d354723ef781f2d105d266792d966d5a888ab69d89349dbb43e17",
+      "bytes": 707865,
       "attempts": 1
     },
     "/benchmarks/media/videos/domino-run": {
-      "sha256": "5df7ea524a41e22f65bb9483f06f2a24b7fe8bfb78f99dffefff353fc075c251",
-      "bytes": 598104,
+      "sha256": "d1d197164c467e279cbf3f38c972e0d35c21c39520cbcf82f1c0db2181cde3bc",
+      "bytes": 707684,
       "attempts": 1
     },
     "/benchmarks/media/videos/mirror-walk": {
-      "sha256": "5d8a62943c6e1cf3e43ea04ef0737fbbc9d364933f19f97545246bba4639daf6",
-      "bytes": 582153,
+      "sha256": "71f4c9d93e991033eb3eea449a6714106f94bbc846ba6e35175866a90abac5fa",
+      "bytes": 687922,
       "attempts": 1
     },
     "/benchmarks/media/videos/behind-the-pillar": {
-      "sha256": "d633d3002757cb42ed60de5fc187121fdd90f2a05b3e3af814e95adf44b52422",
-      "bytes": 598809,
+      "sha256": "3d09a5eb85e8ba3aa4312fe9139143f534fbf13059bf42e63c7d1a1eceb06030",
+      "bytes": 708425,
       "attempts": 1
     },
     "/benchmarks/media/videos/steaming-mug": {
-      "sha256": "f0b6c10ec09a4d3f31641cdf5e790743ba70298b0ba7e95055051c4965312e83",
-      "bytes": 605027,
+      "sha256": "8822aabc726984cd8326f94182e7a809bf6363c5bf9e6fd1a33d281512b929b7",
+      "bytes": 714394,
       "attempts": 1
     },
     "/benchmarks/media/videos/walk-out": {
-      "sha256": "0c7e19114f68dde1eb42d1e61c5917dc200226dfa4ed09f7c34cfe700ee85c54",
-      "bytes": 474352,
+      "sha256": "8304610a30eae4f39847aea49c96e5bdaf37364ddc6c8e0ead716f64871781df",
+      "bytes": 553503,
       "attempts": 1
     },
     "/benchmarks/media/videos/continuous-shot": {
-      "sha256": "43ac67ba70cb06bf8046df0e63e7c0bbac1c97103cc8d828cbb36d0e2ab15449",
-      "bytes": 584017,
+      "sha256": "adb0d0d0c0d5986121caa18dee514fe37649419a2a9a53fa4a8dab8b3f7e6e89",
+      "bytes": 689801,
       "attempts": 1
     }
   },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Manila",
-  "updated_at": "2026-11-23T04:57:38.974842+00:00",
+  "updated_at": "2026-11-30T05:25:27.925247+00:00",
   "weeks": {
     "2026-09-07_2026-09-13": {
       "week_start": "2026-09-07",
@@ -2007,6 +2007,70 @@
             "score": 27.8,
             "blended_price": 0.03425,
             "value": 811.6788
+          },
+          "current_leader_differs": false,
+          "revision_count": 0
+        }
+      }
+    },
+    "2026-11-30_2026-12-06": {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "week_label": "Mon 30 Nov - Sun 6 Dec 2026",
+      "iso_week": "2026-W49",
+      "picks": {
+        "intelligence": {
+          "metric": "intelligence",
+          "metric_label": "AA Intelligence Index",
+          "model_id": "z-ai/glm-5.3-flash:batch",
+          "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+          "provider": "z-ai",
+          "score": 27.7,
+          "blended_price": 0.03425,
+          "value": 808.7591,
+          "context_length": 1048576,
+          "recorded_at": "2026-11-30T05:25:27.925247+00:00",
+          "recorded_local": "2026-11-30T13:25:27.925247+08:00",
+          "recorded_label": "Mon 30 Nov 2026, 13:25 PHT",
+          "data_retrieved_at": "2026-11-30T05:25:27.297001+00:00",
+          "locked_by": "refresh",
+          "contenders": [
+            {
+              "rank": 1,
+              "model_id": "z-ai/glm-5.3-flash:batch",
+              "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+              "provider": "z-ai",
+              "score": 27.7,
+              "blended_price": 0.03425,
+              "value": 808.7591
+            },
+            {
+              "rank": 2,
+              "model_id": "deepseek/deepseek-v4.1-flash-1017:batch",
+              "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+              "provider": "deepseek",
+              "score": 32.4,
+              "blended_price": 0.0635,
+              "value": 510.2362
+            },
+            {
+              "rank": 3,
+              "model_id": "anthropic/claude-haiku-5.5:batch",
+              "model_name": "Anthropic: Claude Haiku 5.5 (batch)",
+              "provider": "anthropic",
+              "score": 36.5,
+              "blended_price": 0.1,
+              "value": 365.0
+            }
+          ],
+          "revisions": [],
+          "current_leader": {
+            "model_id": "z-ai/glm-5.3-flash:batch",
+            "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+            "provider": "z-ai",
+            "score": 27.7,
+            "blended_price": 0.03425,
+            "value": 808.7591
           },
           "current_leader_differs": false,
           "revision_count": 0

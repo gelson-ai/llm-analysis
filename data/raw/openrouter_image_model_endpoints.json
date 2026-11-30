@@ -191,58 +191,6 @@
       ]
     }
   },
-  "recraft/recraft-v4.1-flash-v2:free": {
-    "endpoint": "https://openrouter.ai/api/v1/images/models/recraft/recraft-v4.1-flash-v2:free/endpoints",
-    "status_code": 200,
-    "ok": true,
-    "error": null,
-    "attempts": 1,
-    "payload": {
-      "id": "recraft/recraft-v4.1-flash-v2:free",
-      "endpoints": [
-        {
-          "provider_name": "Recraft",
-          "provider_slug": "recraft",
-          "provider_tag": "recraft",
-          "supported_parameters": {
-            "aspect_ratio": {
-              "type": "enum",
-              "values": [
-                "1:1",
-                "2:1",
-                "1:2",
-                "3:2",
-                "2:3",
-                "4:3",
-                "3:4",
-                "5:4",
-                "4:5",
-                "16:9",
-                "9:16",
-                "auto"
-              ]
-            },
-            "n": {
-              "type": "range",
-              "min": 1,
-              "max": 6
-            }
-          },
-          "allowed_passthrough_parameters": [
-            "controls"
-          ],
-          "supports_streaming": false,
-          "pricing": [
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "cost_usd": 0
-            }
-          ]
-        }
-      ]
-    }
-  },
   "tencent/hy-world-2.1-panorama": {
     "endpoint": "https://openrouter.ai/api/v1/images/models/tencent/hy-world-2.1-panorama/endpoints",
     "status_code": 200,
@@ -1081,7 +1029,9 @@
           "allowed_passthrough_parameters": [
             "preserve_references",
             "skip_prompt_expansion",
-            "thinking_mode"
+            "thinking_mode",
+            "regions",
+            "regional_edit"
           ],
           "supports_streaming": false,
           "pricing": [
@@ -1996,7 +1946,77 @@
     "attempts": 1,
     "payload": {
       "id": "meta/muse-image",
-      "endpoints": []
+      "endpoints": [
+        {
+          "provider_name": "Meta",
+          "provider_slug": "meta",
+          "provider_tag": "meta",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "1:4",
+                "1:8",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "8:1",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 10
+            },
+            "size": {
+              "type": "boolean"
+            }
+          },
+          "allowed_passthrough_parameters": [],
+          "supports_streaming": true,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.01
+            }
+          ]
+        }
+      ]
     }
   },
   "recraft/recraft-v4-styles-pro": {
@@ -2700,67 +2720,6 @@
               "unit": "image",
               "cost_usd": 0.03,
               "variant": "2k"
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "microsoft/mai-image-2.5-pro": {
-    "endpoint": "https://openrouter.ai/api/v1/images/models/microsoft/mai-image-2.5-pro/endpoints",
-    "status_code": 200,
-    "ok": true,
-    "error": null,
-    "attempts": 1,
-    "payload": {
-      "id": "microsoft/mai-image-2.5-pro",
-      "endpoints": [
-        {
-          "provider_name": "Azure",
-          "provider_slug": "azure",
-          "provider_tag": "azure",
-          "supported_parameters": {
-            "aspect_ratio": {
-              "type": "enum",
-              "values": [
-                "1:1",
-                "4:3",
-                "3:4",
-                "16:9",
-                "9:16",
-                "3:2",
-                "2:3",
-                "auto"
-              ]
-            },
-            "n": {
-              "type": "range",
-              "min": 1,
-              "max": 1
-            },
-            "input_references": {
-              "type": "range",
-              "min": 0,
-              "max": 1
-            }
-          },
-          "allowed_passthrough_parameters": [],
-          "supports_streaming": false,
-          "pricing": [
-            {
-              "billable": "input_text",
-              "unit": "token",
-              "cost_usd": 5e-06
-            },
-            {
-              "billable": "input_image",
-              "unit": "token",
-              "cost_usd": 8e-06
-            },
-            {
-              "billable": "output_image",
-              "unit": "token",
-              "cost_usd": 0.000108
             }
           ]
         }
@@ -3854,67 +3813,6 @@
               "unit": "image",
               "cost_usd": 0.021,
               "variant": "2k"
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "microsoft/mai-image-2.5": {
-    "endpoint": "https://openrouter.ai/api/v1/images/models/microsoft/mai-image-2.5/endpoints",
-    "status_code": 200,
-    "ok": true,
-    "error": null,
-    "attempts": 1,
-    "payload": {
-      "id": "microsoft/mai-image-2.5",
-      "endpoints": [
-        {
-          "provider_name": "Azure",
-          "provider_slug": "azure",
-          "provider_tag": "azure",
-          "supported_parameters": {
-            "aspect_ratio": {
-              "type": "enum",
-              "values": [
-                "1:1",
-                "4:3",
-                "3:4",
-                "16:9",
-                "9:16",
-                "3:2",
-                "2:3",
-                "auto"
-              ]
-            },
-            "n": {
-              "type": "range",
-              "min": 1,
-              "max": 1
-            },
-            "input_references": {
-              "type": "range",
-              "min": 0,
-              "max": 1
-            }
-          },
-          "allowed_passthrough_parameters": [],
-          "supports_streaming": false,
-          "pricing": [
-            {
-              "billable": "input_text",
-              "unit": "token",
-              "cost_usd": 5e-06
-            },
-            {
-              "billable": "input_image",
-              "unit": "token",
-              "cost_usd": 8e-06
-            },
-            {
-              "billable": "output_image",
-              "unit": "token",
-              "cost_usd": 4.7e-05
             }
           ]
         }
