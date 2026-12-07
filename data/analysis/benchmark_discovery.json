@@ -31,9 +31,9 @@
     }
   ],
   "field_scan": {
-    "models_sampled": 474,
+    "models_sampled": 464,
     "matched_key_paths": {
-      "benchmarks": 272,
+      "benchmarks": 268,
       "benchmarks.artificial_analysis": 217,
       "benchmarks.artificial_analysis.intelligence_index": 217
     },

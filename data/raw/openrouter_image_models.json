@@ -1,6 +1,232 @@
 {
   "data": [
     {
+      "id": "recraft/recraft-v2",
+      "name": "Recraft: Recraft V2",
+      "description": "Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following `image_config` parameters: `style`...",
+      "created": 1796334893,
+      "architecture": {
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "2:1",
+            "1:2",
+            "3:2",
+            "2:3",
+            "4:3",
+            "3:4",
+            "5:4",
+            "4:5",
+            "16:9",
+            "9:16",
+            "auto"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 6
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/recraft/recraft-v2/endpoints"
+    },
+    {
+      "id": "black-forest-labs/flux-3-1-image",
+      "name": "Black Forest Labs: FLUX 3.1 Image",
+      "description": "FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K...",
+      "created": 1796323632,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "resolution": {
+          "type": "enum",
+          "values": [
+            "1K",
+            "1.5K",
+            "2K",
+            "2.5K",
+            "3.5K",
+            "4K"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "21:9",
+            "2:1",
+            "16:9",
+            "3:2",
+            "7:5",
+            "4:3",
+            "5:4",
+            "1:1",
+            "4:5",
+            "3:4",
+            "5:7",
+            "2:3",
+            "9:16",
+            "1:2",
+            "9:21",
+            "auto"
+          ]
+        },
+        "output_format": {
+          "type": "enum",
+          "values": [
+            "jpeg",
+            "png"
+          ]
+        },
+        "quality": {
+          "type": "enum",
+          "values": [
+            "low",
+            "high"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 10,
+          "min_edge": 256,
+          "max_pixels": 16777216
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "1.5K",
+                "2K",
+                "2.5K",
+                "3.5K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "21:9",
+                "2:1",
+                "16:9",
+                "3:2",
+                "7:5",
+                "4:3",
+                "5:4",
+                "1:1",
+                "4:5",
+                "3:4",
+                "5:7",
+                "2:3",
+                "9:16",
+                "1:2",
+                "9:21",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "jpeg",
+                "png"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "low",
+                "high"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/black-forest-labs/flux-3-1-image/endpoints"
+    },
+    {
       "id": "microsoft/mai-image-2.7-flash",
       "name": "Microsoft AI: MAI-Image-2.7 Flash",
       "description": "MAI-Image-2.7 Flash is the lower-latency, lower-cost member of the [MAI-Image-2.7](/microsoft/mai-image-2.7) family from Microsoft AI, built for latency-sensitive, high-throughput image generation and editing at comparable quality to the precision tier. It...",
@@ -47,6 +273,54 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 5
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "3:2",
+                "2:3",
+                "auto"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "opaque",
+                "transparent"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7-flash/endpoints"
     },
     {
@@ -96,6 +370,54 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 5
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "3:2",
+                "2:3",
+                "auto"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "opaque",
+                "transparent"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/microsoft/mai-image-2.7/endpoints"
     },
     {
@@ -136,6 +458,41 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash-v2/endpoints"
     },
     {
@@ -159,6 +516,24 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/tencent/hy-world-2.1-panorama/endpoints"
     },
     {
@@ -237,6 +612,83 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "1.5K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/bytedance-seed/seedream-5-5/endpoints"
     },
     {
@@ -314,6 +766,82 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "jpeg",
+                "png",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/minimax/minimax-h3-image-highspeed/endpoints"
     },
     {
@@ -391,6 +919,82 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "jpeg",
+                "png",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/minimax/minimax-h3-image/endpoints"
     },
     {
@@ -473,6 +1077,87 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4",
+                "2:1",
+                "1:2",
+                "3:1",
+                "1:3"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp",
+                "gif"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-image-2.6-sunburst/endpoints"
     },
     {
@@ -555,6 +1240,87 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4",
+                "2:1",
+                "1:2",
+                "3:1",
+                "1:3"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp",
+                "gif"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-image-2.6-flare/endpoints"
     },
     {
@@ -627,6 +1393,77 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2.6-pro/endpoints"
     },
     {
@@ -686,6 +1523,64 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9",
+                "9:21"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/qwen/qwen-image-2.1-turbo/endpoints"
     },
     {
@@ -745,6 +1640,64 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9",
+                "9:21"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/qwen/qwen-image-2.1-pro/endpoints"
     },
     {
@@ -791,6 +1744,51 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 8
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:2",
+                "16:9",
+                "4:5",
+                "2:3",
+                "9:16"
+              ]
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/krea/k3-edit/endpoints"
     },
     {
@@ -854,13 +1852,84 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 10
+          "max": 10,
+          "min_edge": 256,
+          "max_pixels": 16777216
         },
         "seed": {
           "type": "boolean"
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "768",
+                "1K",
+                "1.5K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "21:9",
+                "2:1",
+                "16:9",
+                "3:2",
+                "7:5",
+                "4:3",
+                "5:4",
+                "1:1",
+                "4:5",
+                "3:4",
+                "5:7",
+                "2:3",
+                "9:16",
+                "1:2",
+                "9:21",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "jpeg",
+                "png"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux-3-image-klein/endpoints"
     },
     {
@@ -918,6 +1987,61 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-nano-banana-2.1/endpoints"
     },
     {
@@ -972,14 +2096,69 @@
           "min": 0,
           "max": 20
         },
-        "seed": {
-          "type": "boolean"
-        },
         "size": {
           "type": "boolean"
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 20
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "1.5K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/tencent/hy-image-v3.5-preview/endpoints"
     },
     {
@@ -1058,6 +2237,83 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "1.5K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/bytedance-seed/seedream-5-0-flash/endpoints"
     },
     {
@@ -1114,10 +2370,71 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 10
+          "max": 10,
+          "min_edge": 256,
+          "max_pixels": 16777216
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "768",
+                "1K",
+                "1.5K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "21:9",
+                "2:1",
+                "16:9",
+                "3:2",
+                "7:5",
+                "4:3",
+                "5:4",
+                "1:1",
+                "4:5",
+                "3:4",
+                "5:7",
+                "2:3",
+                "9:16",
+                "1:2",
+                "9:21",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux-3-image/endpoints"
     },
     {
@@ -1158,6 +2475,41 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-flash/endpoints"
     },
     {
@@ -1239,6 +2591,86 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4",
+                "2:1",
+                "1:2",
+                "3:1",
+                "1:3"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-image-2.5-sunburst/endpoints"
     },
     {
@@ -1320,6 +2752,86 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4",
+                "2:1",
+                "1:2",
+                "3:1",
+                "1:3"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-image-2.5-flare/endpoints"
     },
     {
@@ -1362,6 +2874,47 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 5
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "3:2",
+                "2:3",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/microsoft/mai-image-2.6/endpoints"
     },
     {
@@ -1404,6 +2957,47 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 5
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "3:2",
+                "2:3",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/microsoft/mai-image-2.6-flash/endpoints"
     },
     {
@@ -1470,12 +3064,77 @@
           "type": "range",
           "min": 0,
           "max": 10
-        },
-        "size": {
-          "type": "boolean"
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "1:4",
+                "1:8",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "8:1",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/meta/muse-image/endpoints"
     },
     {
@@ -1518,10 +3177,56 @@
         "input_references": {
           "type": "range",
           "min": 1,
-          "max": 10
+          "max": 10,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-styles-pro/endpoints"
     },
     {
@@ -1570,10 +3275,62 @@
         "input_references": {
           "type": "range",
           "min": 1,
-          "max": 10
+          "max": 10,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-styles-vector/endpoints"
     },
     {
@@ -1622,10 +3379,62 @@
         "input_references": {
           "type": "range",
           "min": 1,
-          "max": 10
+          "max": 10,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-styles-pro-vector/endpoints"
     },
     {
@@ -1668,10 +3477,56 @@
         "input_references": {
           "type": "range",
           "min": 1,
-          "max": 10
+          "max": 10,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-styles/endpoints"
     },
     {
@@ -1741,6 +3596,74 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 4
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/bytedance-seed/seedream-5-0-lite/endpoints"
     },
     {
@@ -1819,6 +3742,83 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "1.5K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/bytedance-seed/seedream-5-0-pro/endpoints"
     },
     {
@@ -1884,6 +3884,70 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 5
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:4",
+                "4:3",
+                "9:16",
+                "16:9",
+                "2:3",
+                "3:2",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "1:2",
+                "2:1",
+                "auto",
+                "21:9",
+                "5:2"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "low",
+                "medium",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/x-ai/grok-imagine-image-2.0/endpoints"
     },
     {
@@ -1941,6 +4005,62 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 3
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/qwen/qwen-image-3-pro/endpoints"
     },
     {
@@ -1998,6 +4118,62 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 3
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/qwen/qwen-image-3/endpoints"
     },
     {
@@ -2045,6 +4221,52 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:2",
+                "16:9",
+                "2.35:1",
+                "4:5",
+                "3:4",
+                "2:3",
+                "9:16"
+              ]
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/krea/krea-2-large/endpoints"
     },
     {
@@ -2092,6 +4314,52 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:2",
+                "16:9",
+                "2.35:1",
+                "4:5",
+                "3:4",
+                "2:3",
+                "9:16"
+              ]
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/krea/krea-2-medium/endpoints"
     },
     {
@@ -2139,6 +4407,52 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:2",
+                "16:9",
+                "2.35:1",
+                "4:5",
+                "3:4",
+                "2:3",
+                "9:16"
+              ]
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/krea/krea-2-medium-turbo/endpoints"
     },
     {
@@ -2194,6 +4508,59 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-3.1-flash-lite-image/endpoints"
     },
     {
@@ -2272,135 +4639,84 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4",
+                "2:1",
+                "1:2",
+                "3:1",
+                "1:3"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-image-2/endpoints"
-    },
-    {
-      "id": "openai/gpt-image-1-mini",
-      "name": "OpenAI: GPT Image 1 Mini",
-      "description": "A cost-efficient variant of GPT Image 1 for high-quality image generation at reduced latency and cost via OpenAI's dedicated Images API.",
-      "created": 1782264713,
-      "architecture": {
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "image"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "3:2",
-            "2:3",
-            "auto"
-          ]
-        },
-        "output_format": {
-          "type": "enum",
-          "values": [
-            "png",
-            "jpeg",
-            "webp"
-          ]
-        },
-        "quality": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "low",
-            "medium",
-            "high"
-          ]
-        },
-        "background": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "transparent",
-            "opaque"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 10
-        },
-        "input_references": {
-          "type": "range",
-          "min": 0,
-          "max": 16
-        },
-        "output_compression": {
-          "type": "range",
-          "min": 0,
-          "max": 100
-        }
-      },
-      "supports_streaming": true,
-      "endpoints": "/api/v1/images/models/openai/gpt-image-1-mini/endpoints"
-    },
-    {
-      "id": "openai/gpt-image-1",
-      "name": "OpenAI: GPT Image 1",
-      "description": "OpenAI's GPT Image 1 generates and edits images via the dedicated Images API. Features accurate text rendering, transparent backgrounds, and up to 16 reference images for edits.",
-      "created": 1782264713,
-      "architecture": {
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "image"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "3:2",
-            "2:3",
-            "auto"
-          ]
-        },
-        "quality": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "low",
-            "medium",
-            "high"
-          ]
-        },
-        "background": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "transparent",
-            "opaque"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 10
-        },
-        "input_references": {
-          "type": "range",
-          "min": 0,
-          "max": 16
-        },
-        "output_compression": {
-          "type": "range",
-          "min": 0,
-          "max": 100
-        }
-      },
-      "supports_streaming": true,
-      "endpoints": "/api/v1/images/models/openai/gpt-image-1/endpoints"
     },
     {
       "id": "google/gemini-3.1-flash-image",
@@ -2458,6 +4774,62 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-3.1-flash-image/endpoints"
     },
     {
@@ -2511,6 +4883,57 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-3-pro-image/endpoints"
     },
     {
@@ -2578,6 +5001,72 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2.5-pro/endpoints"
     },
     {
@@ -2642,6 +5131,69 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 4
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "jpeg"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2.5-fast/endpoints"
     },
     {
@@ -2690,10 +5242,62 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-pro-vector/endpoints"
     },
     {
@@ -2742,10 +5346,62 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-vector/endpoints"
     },
     {
@@ -2788,10 +5444,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-utility-pro/endpoints"
     },
     {
@@ -2834,10 +5536,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-utility/endpoints"
     },
     {
@@ -2880,10 +5628,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1-pro/endpoints"
     },
     {
@@ -2926,10 +5720,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4.1/endpoints"
     },
     {
@@ -2978,10 +5818,62 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-pro-vector/endpoints"
     },
     {
@@ -3030,10 +5922,62 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "svg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-vector/endpoints"
     },
     {
@@ -3076,10 +6020,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4-pro/endpoints"
     },
     {
@@ -3122,10 +6112,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v4/endpoints"
     },
     {
@@ -3168,10 +6204,56 @@
         "input_references": {
           "type": "range",
           "min": 0,
-          "max": 1
+          "max": 1,
+          "min_edge": 256
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "2:1",
+                "1:2",
+                "3:2",
+                "2:3",
+                "5:4",
+                "4:5",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 6
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/recraft/recraft-v3/endpoints"
     },
     {
@@ -3248,6 +6330,79 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "4:3",
+                "3:4",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto",
+                "4:5",
+                "5:4"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-5.4-image-2/endpoints"
     },
     {
@@ -3306,6 +6461,62 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-3.1-flash-image-preview/endpoints"
     },
     {
@@ -3357,6 +6568,56 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2-pro/endpoints"
     },
     {
@@ -3408,6 +6669,56 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 4
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/sourceful/riverflow-v2-fast/endpoints"
     },
     {
@@ -3461,6 +6772,58 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 4
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux.2-klein-4b/endpoints"
     },
     {
@@ -3524,6 +6887,68 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "2:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9",
+                "auto"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/bytedance-seed/seedream-4.5/endpoints"
     },
     {
@@ -3577,6 +7002,58 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 8
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux.2-max/endpoints"
     },
     {
@@ -3630,6 +7107,58 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 8
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux.2-flex/endpoints"
     },
     {
@@ -3684,6 +7213,59 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 8
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "4:5",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "seed": {
+              "type": "integer"
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/black-forest-labs/flux.2-pro/endpoints"
     },
     {
@@ -3737,77 +7319,58 @@
         }
       },
       "supports_streaming": false,
-      "endpoints": "/api/v1/images/models/google/gemini-3-pro-image-preview/endpoints"
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-      "created": 1760624583,
-      "architecture": {
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ]
-      },
-      "supported_parameters": {
-        "aspect_ratio": {
-          "type": "enum",
-          "values": [
-            "1:1",
-            "3:2",
-            "2:3",
-            "auto"
-          ]
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 14
+            }
+          }
         },
-        "output_format": {
-          "type": "enum",
-          "values": [
-            "png",
-            "jpeg",
-            "webp"
-          ]
-        },
-        "quality": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "low",
-            "medium",
-            "high"
-          ]
-        },
-        "background": {
-          "type": "enum",
-          "values": [
-            "auto",
-            "transparent",
-            "opaque"
-          ]
-        },
-        "n": {
-          "type": "range",
-          "min": 1,
-          "max": 10
-        },
-        "input_references": {
-          "type": "range",
-          "min": 0,
-          "max": 16
-        },
-        "output_compression": {
-          "type": "range",
-          "min": 0,
-          "max": 100
+        {
+          "type": "text"
         }
-      },
-      "supports_streaming": true,
-      "endpoints": "/api/v1/images/models/openai/gpt-5-image-mini/endpoints"
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/google/gemini-3-pro-image-preview/endpoints"
     },
     {
       "id": "openai/gpt-5-image",
@@ -3869,6 +7432,65 @@
         }
       },
       "supports_streaming": true,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 16
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "3:2",
+                "2:3",
+                "auto"
+              ]
+            },
+            "quality": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "output_compression": {
+              "type": "integer",
+              "min": 0,
+              "max": 100
+            }
+          },
+          "streaming": true
+        }
+      ],
       "endpoints": "/api/v1/images/models/openai/gpt-5-image/endpoints"
     },
     {
@@ -3914,6 +7536,49 @@
         }
       },
       "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 3
+            }
+          }
+        },
+        {
+          "type": "text"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:3",
+                "4:5",
+                "5:4",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
       "endpoints": "/api/v1/images/models/google/gemini-2.5-flash-image/endpoints"
     }
   ]

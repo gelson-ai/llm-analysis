@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Manila",
-  "updated_at": "2026-11-30T05:25:27.925247+00:00",
+  "updated_at": "2026-12-07T05:27:47.539137+00:00",
   "weeks": {
     "2026-09-07_2026-09-13": {
       "week_start": "2026-09-07",
@@ -2071,6 +2071,70 @@
             "score": 27.7,
             "blended_price": 0.03425,
             "value": 808.7591
+          },
+          "current_leader_differs": false,
+          "revision_count": 0
+        }
+      }
+    },
+    "2026-12-07_2026-12-13": {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "week_label": "Mon 7 Dec - Sun 13 Dec 2026",
+      "iso_week": "2026-W50",
+      "picks": {
+        "intelligence": {
+          "metric": "intelligence",
+          "metric_label": "AA Intelligence Index",
+          "model_id": "z-ai/glm-5.3-flash:batch",
+          "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+          "provider": "z-ai",
+          "score": 28.0,
+          "blended_price": 0.03425,
+          "value": 817.5182,
+          "context_length": 1048576,
+          "recorded_at": "2026-12-07T05:27:47.539137+00:00",
+          "recorded_local": "2026-12-07T13:27:47.539137+08:00",
+          "recorded_label": "Mon 7 Dec 2026, 13:27 PHT",
+          "data_retrieved_at": "2026-12-07T05:27:46.570469+00:00",
+          "locked_by": "refresh",
+          "contenders": [
+            {
+              "rank": 1,
+              "model_id": "z-ai/glm-5.3-flash:batch",
+              "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+              "provider": "z-ai",
+              "score": 28.0,
+              "blended_price": 0.03425,
+              "value": 817.5182
+            },
+            {
+              "rank": 2,
+              "model_id": "z-ai/glm-5.3-flash",
+              "model_name": "Z.ai: GLM 5.3 Flash",
+              "provider": "z-ai",
+              "score": 28.0,
+              "blended_price": 0.047075,
+              "value": 594.7955
+            },
+            {
+              "rank": 3,
+              "model_id": "deepseek/deepseek-v4.1-flash-1017:batch",
+              "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+              "provider": "deepseek",
+              "score": 32.0,
+              "blended_price": 0.0635,
+              "value": 503.937
+            }
+          ],
+          "revisions": [],
+          "current_leader": {
+            "model_id": "z-ai/glm-5.3-flash:batch",
+            "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+            "provider": "z-ai",
+            "score": 28.0,
+            "blended_price": 0.03425,
+            "value": 817.5182
           },
           "current_leader_differs": false,
           "revision_count": 0
