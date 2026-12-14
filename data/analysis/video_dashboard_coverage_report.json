@@ -1,14 +1,14 @@
 {
-  "retrieved_at": "2026-12-07T05:28:19.634478+00:00",
+  "retrieved_at": "2026-12-14T11:46:45.774185+00:00",
   "model_inventory": {
-    "total_models": 30,
+    "total_models": 33,
     "provider_count": 9,
-    "models_with_resolved_price": 24,
+    "models_with_resolved_price": 27,
     "models_without_resolved_price": 6,
-    "price_resolution_rate": 80.0,
-    "models_with_any_price_data": 30,
+    "price_resolution_rate": 81.82,
+    "models_with_any_price_data": 33,
     "models_with_price_data_but_no_comparable_rate": 6,
-    "models_with_benchmark_rows": 20,
+    "models_with_benchmark_rows": 21,
     "unit_families_present": [
       "cents_per_generation",
       "cents_per_image",
@@ -30,12 +30,14 @@
     "comparable_price_range": {
       "min": 0.01,
       "max": 0.28,
-      "count": 24
+      "count": 27
     }
   },
   "unrated": {
-    "count": 10,
+    "count": 12,
     "model_ids": [
+      "alibaba/happywan",
+      "alibaba/happywan-prime",
       "black-forest-labs/flux-video-edit",
       "black-forest-labs/flux-video-upscale",
       "bytedance/seedance-2.5-flash",
@@ -64,8 +66,8 @@
   "evidence_gate": {
     "min_prompts": 8,
     "min_checks": 40,
-    "models_measured": 20,
-    "models_passing": 20,
+    "models_measured": 21,
+    "models_passing": 21,
     "models_failing": []
   },
   "prompt_benchmark_coverage": {
@@ -76,23 +78,23 @@
     "pages_skipped": [],
     "pages_skipped_count": 0,
     "prompt_page_count": 12,
-    "rows": 314,
+    "rows": 326,
     "rows_per_prompt": {
-      "traffic-light": 27,
-      "five-candles": 27,
-      "wrong-way-escalator": 27,
-      "frozen-crowd": 27,
-      "sign-stays-readable": 27,
-      "glass-of-water": 27,
-      "domino-run": 27,
-      "mirror-walk": 27,
-      "behind-the-pillar": 27,
-      "steaming-mug": 26,
-      "walk-out": 18,
-      "continuous-shot": 27
+      "traffic-light": 28,
+      "five-candles": 28,
+      "wrong-way-escalator": 28,
+      "frozen-crowd": 28,
+      "sign-stays-readable": 28,
+      "glass-of-water": 28,
+      "domino-run": 28,
+      "mirror-walk": 28,
+      "behind-the-pillar": 28,
+      "steaming-mug": 27,
+      "walk-out": 19,
+      "continuous-shot": 28
     },
-    "distinct_models_in_benchmarks": 27,
-    "models_matched_to_inventory": 20,
+    "distinct_models_in_benchmarks": 28,
+    "models_matched_to_inventory": 21,
     "models_unmatched": 7,
     "unmatched_model_slugs": [
       "alibaba/wan-2.6-20260327",
@@ -106,13 +108,29 @@
     "rows_missing_cost": 0,
     "rows_missing_generation_time": 0,
     "correctness_extraction_sources": {
-      "aria-label": 314
+      "aria-label": 326
     },
     "conflicting_row_values": 0,
     "note": "A pass rate is the share of judged checks a model passed across the prompts it was benchmarked on. Checks are POOLED (total passes over total attempts), not averaged per prompt, and OpenRouter judges a different number of checks per prompt - so a pooled rate summarises a model's whole benchmark run and is not a like-for-like comparison within any single prompt."
   },
   "pricing_unit_assumptions": {
     "cents_conversions_applied": {
+      "cents_per_second_output_low_2k": "26 -> 0.26 USD",
+      "cents_per_second_output_low_4k": "39 -> 0.39 USD",
+      "cents_per_second_output_high_2k": "28 -> 0.28 USD",
+      "cents_per_second_output_high_4k": "41 -> 0.41000000000000003 USD",
+      "cents_per_second_output_low_720p": "10 -> 0.1 USD",
+      "cents_per_second_output_high_720p": "12 -> 0.12 USD",
+      "cents_per_second_output_low_1080p": "20 -> 0.2 USD",
+      "cents_per_second_reference_low_2k": "28 -> 0.28 USD",
+      "cents_per_second_reference_low_4k": "42 -> 0.42 USD",
+      "cents_per_second_output_high_1080p": "22 -> 0.22 USD",
+      "cents_per_second_reference_high_2k": "30 -> 0.3 USD",
+      "cents_per_second_reference_high_4k": "44 -> 0.44 USD",
+      "cents_per_second_reference_low_720p": "11 -> 0.11 USD",
+      "cents_per_second_reference_high_720p": "13 -> 0.13 USD",
+      "cents_per_second_reference_low_1080p": "21 -> 0.21 USD",
+      "cents_per_second_reference_high_1080p": "23 -> 0.23 USD",
       "cents_per_video_output_second_480p": "5 -> 0.05 USD",
       "cents_per_video_output_second_720p": "7 -> 0.07 USD",
       "cents_per_image_input": "0.2 -> 0.002 USD",
@@ -131,16 +149,20 @@
       "minimum_cents_per_generation": "56 -> 0.56 USD"
     },
     "currency_assumed": {
-      "duration_seconds_2k": "0.075",
+      "duration_seconds_480p": "0.05",
+      "duration_seconds_720p": "0.0988",
       "duration_seconds_1080p": "0.1694",
-      "video_tokens": "0.000007",
-      "video_tokens_without_audio": "0.000007",
-      "video_tokens_with_video_input": "0.0000043",
+      "input_video_seconds_480p": "0.05",
+      "input_video_seconds_720p": "0.1",
+      "input_video_seconds_1080p": "0.2",
+      "duration_seconds_2k": "0.075",
+      "video_tokens": "0.0000056",
+      "video_tokens_without_audio": "0.0000056",
+      "video_tokens_with_video_input": "0.0000033",
       "duration_seconds_with_audio": "0.40",
       "duration_seconds_with_audio_4k": "0.60",
       "duration_seconds_with_audio_360p": "0.023172",
       "duration_seconds_with_audio_720p": "0.05",
-      "duration_seconds_480p": "0.05",
       "duration_seconds_768p": "0.08",
       "reference_input_images": "0.04",
       "long_duration_seconds_2k": "0.075",
@@ -156,7 +178,6 @@
       "long_reference_duration_seconds_768p": "0.05",
       "long_reference_duration_seconds_1080p": "0.08",
       "duration_seconds": "0.0817",
-      "duration_seconds_720p": "0.0988",
       "video_tokens_1080p": "0.0000077",
       "video_tokens_1080p_with_video_input": "0.0000047",
       "reference_images": "0.04",

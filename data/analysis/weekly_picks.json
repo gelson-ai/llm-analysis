@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Manila",
-  "updated_at": "2026-12-07T05:27:47.539137+00:00",
+  "updated_at": "2026-12-14T11:46:10.074808+00:00",
   "weeks": {
     "2026-09-07_2026-09-13": {
       "week_start": "2026-09-07",
@@ -2135,6 +2135,70 @@
             "score": 28.0,
             "blended_price": 0.03425,
             "value": 817.5182
+          },
+          "current_leader_differs": false,
+          "revision_count": 0
+        }
+      }
+    },
+    "2026-12-14_2026-12-20": {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "week_label": "Mon 14 Dec - Sun 20 Dec 2026",
+      "iso_week": "2026-W51",
+      "picks": {
+        "intelligence": {
+          "metric": "intelligence",
+          "metric_label": "AA Intelligence Index",
+          "model_id": "upstage/solar-mini-4-5",
+          "model_name": "Upstage: Solar Mini 4.5",
+          "provider": "upstage",
+          "score": 24.0,
+          "blended_price": 0.0175,
+          "value": 1371.4286,
+          "context_length": 524288,
+          "recorded_at": "2026-12-14T11:46:10.074808+00:00",
+          "recorded_local": "2026-12-14T19:46:10.074808+08:00",
+          "recorded_label": "Mon 14 Dec 2026, 19:46 PHT",
+          "data_retrieved_at": "2026-12-14T11:46:09.254881+00:00",
+          "locked_by": "refresh",
+          "contenders": [
+            {
+              "rank": 1,
+              "model_id": "upstage/solar-mini-4-5",
+              "model_name": "Upstage: Solar Mini 4.5",
+              "provider": "upstage",
+              "score": 24.0,
+              "blended_price": 0.0175,
+              "value": 1371.4286
+            },
+            {
+              "rank": 2,
+              "model_id": "z-ai/glm-5.3-flash:batch",
+              "model_name": "Z.ai: GLM 5.3 Flash (batch)",
+              "provider": "z-ai",
+              "score": 28.0,
+              "blended_price": 0.03425,
+              "value": 817.5182
+            },
+            {
+              "rank": 3,
+              "model_id": "deepseek/deepseek-v4.1-flash-1017:batch",
+              "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+              "provider": "deepseek",
+              "score": 32.0,
+              "blended_price": 0.0635,
+              "value": 503.937
+            }
+          ],
+          "revisions": [],
+          "current_leader": {
+            "model_id": "upstage/solar-mini-4-5",
+            "model_name": "Upstage: Solar Mini 4.5",
+            "provider": "upstage",
+            "score": 24.0,
+            "blended_price": 0.0175,
+            "value": 1371.4286
           },
           "current_leader_differs": false,
           "revision_count": 0

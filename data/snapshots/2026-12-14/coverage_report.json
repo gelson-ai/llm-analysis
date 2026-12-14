@@ -1,0 +1,225 @@
+{
+  "model_inventory": {
+    "total_models": 468,
+    "models_with_pricing": 459,
+    "models_without_pricing": 9,
+    "models_with_benchmark_data": 236,
+    "models_without_benchmark_data": 232
+  },
+  "benchmark_coverage": [
+    {
+      "benchmark_name": "Design Arena: models/website",
+      "category": "uncategorized",
+      "number_of_models": 171,
+      "percentage_of_model_inventory": 36.54
+    },
+    {
+      "benchmark_name": "Design Arena: models/gamedev",
+      "category": "uncategorized",
+      "number_of_models": 169,
+      "percentage_of_model_inventory": 36.11
+    },
+    {
+      "benchmark_name": "Design Arena: models/codecategories",
+      "category": "uncategorized",
+      "number_of_models": 166,
+      "percentage_of_model_inventory": 35.47
+    },
+    {
+      "benchmark_name": "Design Arena: models/3d",
+      "category": "uncategorized",
+      "number_of_models": 161,
+      "percentage_of_model_inventory": 34.4
+    },
+    {
+      "benchmark_name": "Design Arena: models/uicomponent",
+      "category": "uncategorized",
+      "number_of_models": 161,
+      "percentage_of_model_inventory": 34.4
+    },
+    {
+      "benchmark_name": "Design Arena: models/dataviz",
+      "category": "uncategorized",
+      "number_of_models": 159,
+      "percentage_of_model_inventory": 33.97
+    },
+    {
+      "benchmark_name": "AA Intelligence Index",
+      "category": "uncategorized",
+      "number_of_models": 129,
+      "percentage_of_model_inventory": 27.56
+    },
+    {
+      "benchmark_name": "Design Arena: models/svg",
+      "category": "uncategorized",
+      "number_of_models": 129,
+      "percentage_of_model_inventory": 27.56
+    },
+    {
+      "benchmark_name": "Design Arena: models/asciiart",
+      "category": "uncategorized",
+      "number_of_models": 108,
+      "percentage_of_model_inventory": 23.08
+    },
+    {
+      "benchmark_name": "Design Arena: agents/mobileapps",
+      "category": "uncategorized",
+      "number_of_models": 91,
+      "percentage_of_model_inventory": 19.44
+    },
+    {
+      "benchmark_name": "Design Arena: agents/pdf",
+      "category": "uncategorized",
+      "number_of_models": 82,
+      "percentage_of_model_inventory": 17.52
+    },
+    {
+      "benchmark_name": "Design Arena: agents/fullstack",
+      "category": "uncategorized",
+      "number_of_models": 82,
+      "percentage_of_model_inventory": 17.52
+    },
+    {
+      "benchmark_name": "Design Arena: agents/webapps",
+      "category": "uncategorized",
+      "number_of_models": 82,
+      "percentage_of_model_inventory": 17.52
+    },
+    {
+      "benchmark_name": "Design Arena: agents/spreadsheet",
+      "category": "uncategorized",
+      "number_of_models": 81,
+      "percentage_of_model_inventory": 17.31
+    },
+    {
+      "benchmark_name": "Design Arena: agents/androidnative",
+      "category": "uncategorized",
+      "number_of_models": 71,
+      "percentage_of_model_inventory": 15.17
+    },
+    {
+      "benchmark_name": "Design Arena: agents/codetovideo",
+      "category": "uncategorized",
+      "number_of_models": 66,
+      "percentage_of_model_inventory": 14.1
+    },
+    {
+      "benchmark_name": "Design Arena: agents/godotgamedev",
+      "category": "uncategorized",
+      "number_of_models": 52,
+      "percentage_of_model_inventory": 11.11
+    },
+    {
+      "benchmark_name": "Design Arena: agents/python-pptxslides",
+      "category": "uncategorized",
+      "number_of_models": 50,
+      "percentage_of_model_inventory": 10.68
+    },
+    {
+      "benchmark_name": "Design Arena: agents/blender3d",
+      "category": "uncategorized",
+      "number_of_models": 46,
+      "percentage_of_model_inventory": 9.83
+    },
+    {
+      "benchmark_name": "Design Arena: agents/agenticgamedev",
+      "category": "uncategorized",
+      "number_of_models": 42,
+      "percentage_of_model_inventory": 8.97
+    },
+    {
+      "benchmark_name": "Design Arena: agents/htmlslides",
+      "category": "uncategorized",
+      "number_of_models": 40,
+      "percentage_of_model_inventory": 8.55
+    },
+    {
+      "benchmark_name": "Design Arena: agents/agentichtmlslides",
+      "category": "uncategorized",
+      "number_of_models": 16,
+      "percentage_of_model_inventory": 3.42
+    },
+    {
+      "benchmark_name": "Design Arena: agents/agenticslides(html)",
+      "category": "uncategorized",
+      "number_of_models": 16,
+      "percentage_of_model_inventory": 3.42
+    },
+    {
+      "benchmark_name": "Design Arena: agents/agenticslides",
+      "category": "uncategorized",
+      "number_of_models": 16,
+      "percentage_of_model_inventory": 3.42
+    },
+    {
+      "benchmark_name": "Design Arena: agents/agenticslides(python-pptx)",
+      "category": "uncategorized",
+      "number_of_models": 16,
+      "percentage_of_model_inventory": 3.42
+    },
+    {
+      "benchmark_name": "Design Arena: agents/pptxslides",
+      "category": "uncategorized",
+      "number_of_models": 14,
+      "percentage_of_model_inventory": 2.99
+    },
+    {
+      "benchmark_name": "Design Arena: models/image",
+      "category": "uncategorized",
+      "number_of_models": 4,
+      "percentage_of_model_inventory": 0.85
+    },
+    {
+      "benchmark_name": "Design Arena: models/graphicdesign",
+      "category": "uncategorized",
+      "number_of_models": 3,
+      "percentage_of_model_inventory": 0.64
+    },
+    {
+      "benchmark_name": "Design Arena: models/logo",
+      "category": "uncategorized",
+      "number_of_models": 3,
+      "percentage_of_model_inventory": 0.64
+    },
+    {
+      "benchmark_name": "Design Arena: models/imageediting",
+      "category": "uncategorized",
+      "number_of_models": 2,
+      "percentage_of_model_inventory": 0.43
+    },
+    {
+      "benchmark_name": "Design Arena: agents/codeart",
+      "category": "uncategorized",
+      "number_of_models": 2,
+      "percentage_of_model_inventory": 0.43
+    }
+  ],
+  "priority_benchmark_coverage": {
+    "AA Intelligence Index": {
+      "benchmark_name": "AA Intelligence Index",
+      "category": "uncategorized",
+      "number_of_models": 129,
+      "percentage_of_model_inventory": 27.56
+    },
+    "AA Coding Index": {
+      "benchmark_name": "AA Coding Index",
+      "category": "coding",
+      "number_of_models": 0,
+      "percentage_of_model_inventory": 0.0,
+      "note": "not found in collected benchmark data"
+    },
+    "AA Agentic Index": {
+      "benchmark_name": "AA Agentic Index",
+      "category": "uncategorized",
+      "number_of_models": 0,
+      "percentage_of_model_inventory": 0.0,
+      "note": "not found in collected benchmark data"
+    }
+  },
+  "potential_ranking_candidates": {
+    "count": 0,
+    "model_ids": [],
+    "requires": "priced + at least one benchmark in each of: reasoning, general_knowledge, instruction_following"
+  },
+  "missing_benchmark_data_count": 232
+}

@@ -1,4 +1,272 @@
 {
+  "google/gemini-nano-banana-3": {
+    "endpoint": "https://openrouter.ai/api/v1/images/models/google/gemini-nano-banana-3/endpoints",
+    "status_code": 200,
+    "ok": true,
+    "error": null,
+    "attempts": 1,
+    "payload": {
+      "id": "google/gemini-nano-banana-3",
+      "endpoints": [
+        {
+          "provider_name": "Google Vertex",
+          "provider_slug": "google-vertex/global",
+          "provider_tag": "google-vertex/global",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K",
+                "8K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          },
+          "input_image_role": "edit",
+          "allowed_passthrough_parameters": [],
+          "supports_streaming": false,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "input_modalities": [
+            {
+              "type": "image",
+              "supported_inputs": {
+                "references": {
+                  "type": "integer",
+                  "min": 0,
+                  "max": 14
+                }
+              }
+            },
+            {
+              "type": "text"
+            }
+          ],
+          "output_modalities": [
+            {
+              "type": "image",
+              "supported_parameters": {
+                "resolution": {
+                  "type": "enum",
+                  "values": [
+                    "1K",
+                    "2K",
+                    "4K",
+                    "8K"
+                  ]
+                },
+                "aspect_ratio": {
+                  "type": "enum",
+                  "values": [
+                    "1:1",
+                    "1:4",
+                    "1:8",
+                    "2:3",
+                    "3:2",
+                    "3:4",
+                    "4:1",
+                    "4:3",
+                    "4:5",
+                    "5:4",
+                    "8:1",
+                    "9:16",
+                    "16:9",
+                    "21:9"
+                  ]
+                },
+                "background": {
+                  "type": "enum",
+                  "values": [
+                    "auto",
+                    "transparent",
+                    "opaque"
+                  ]
+                },
+                "n": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "streaming": false
+            }
+          ]
+        },
+        {
+          "provider_name": "Google AI Studio",
+          "provider_slug": "google-ai-studio",
+          "provider_tag": "google-ai-studio",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K",
+                "8K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:4",
+                "1:8",
+                "2:3",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:4",
+                "8:1",
+                "9:16",
+                "16:9",
+                "21:9"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 14
+            }
+          },
+          "input_image_role": "edit",
+          "allowed_passthrough_parameters": [
+            "cachedContent"
+          ],
+          "supports_streaming": false,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "token",
+              "cost_usd": 3e-05
+            }
+          ],
+          "input_modalities": [
+            {
+              "type": "image",
+              "supported_inputs": {
+                "references": {
+                  "type": "integer",
+                  "min": 0,
+                  "max": 14
+                }
+              }
+            },
+            {
+              "type": "text"
+            }
+          ],
+          "output_modalities": [
+            {
+              "type": "image",
+              "supported_parameters": {
+                "resolution": {
+                  "type": "enum",
+                  "values": [
+                    "1K",
+                    "2K",
+                    "4K",
+                    "8K"
+                  ]
+                },
+                "aspect_ratio": {
+                  "type": "enum",
+                  "values": [
+                    "1:1",
+                    "1:4",
+                    "1:8",
+                    "2:3",
+                    "3:2",
+                    "3:4",
+                    "4:1",
+                    "4:3",
+                    "4:5",
+                    "5:4",
+                    "8:1",
+                    "9:16",
+                    "16:9",
+                    "21:9"
+                  ]
+                },
+                "background": {
+                  "type": "enum",
+                  "values": [
+                    "auto",
+                    "transparent",
+                    "opaque"
+                  ]
+                },
+                "n": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "streaming": false
+            }
+          ]
+        }
+      ]
+    }
+  },
   "recraft/recraft-v2": {
     "endpoint": "https://openrouter.ai/api/v1/images/models/recraft/recraft-v2/endpoints",
     "status_code": 200,
@@ -766,9 +1034,6 @@
               "type": "range",
               "min": 0,
               "max": 10
-            },
-            "seed": {
-              "type": "boolean"
             }
           },
           "input_image_role": "edit",
@@ -864,9 +1129,6 @@
                   "type": "integer",
                   "min": 1,
                   "max": 1
-                },
-                "seed": {
-                  "type": "integer"
                 }
               },
               "streaming": false
@@ -2780,9 +3042,6 @@
               "type": "range",
               "min": 0,
               "max": 14
-            },
-            "seed": {
-              "type": "boolean"
             }
           },
           "input_image_role": "edit",
@@ -2869,9 +3128,6 @@
                   "type": "integer",
                   "min": 1,
                   "max": 1
-                },
-                "seed": {
-                  "type": "integer"
                 }
               },
               "streaming": false
@@ -4664,7 +4920,7 @@
       "id": "x-ai/grok-imagine-image-2.0",
       "endpoints": [
         {
-          "provider_name": "SpaceXAI",
+          "provider_name": "SpaceXSI",
           "provider_slug": "xai",
           "provider_tag": "xai",
           "supported_parameters": {
@@ -8407,6 +8663,131 @@
       "id": "black-forest-labs/flux.2-klein-4b",
       "endpoints": [
         {
+          "provider_name": "AkashML",
+          "provider_slug": "akashml",
+          "provider_tag": "akashml",
+          "supported_parameters": {
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 4
+            },
+            "output_compression": {
+              "type": "range",
+              "min": 0,
+              "max": 100
+            },
+            "seed": {
+              "type": "boolean"
+            }
+          },
+          "input_image_role": "edit",
+          "allowed_passthrough_parameters": [],
+          "supports_streaming": false,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.014
+            },
+            {
+              "billable": "output_image",
+              "unit": "megapixel",
+              "cost_usd": 0.001
+            },
+            {
+              "billable": "input_image",
+              "unit": "image",
+              "cost_usd": 0.001
+            }
+          ],
+          "input_modalities": [
+            {
+              "type": "text"
+            },
+            {
+              "type": "image",
+              "supported_inputs": {
+                "references": {
+                  "type": "integer",
+                  "min": 0,
+                  "max": 4
+                }
+              }
+            }
+          ],
+          "output_modalities": [
+            {
+              "type": "image",
+              "supported_parameters": {
+                "aspect_ratio": {
+                  "type": "enum",
+                  "values": [
+                    "1:1",
+                    "4:3",
+                    "3:4",
+                    "3:2",
+                    "2:3",
+                    "16:9",
+                    "9:16",
+                    "21:9",
+                    "auto"
+                  ]
+                },
+                "output_format": {
+                  "type": "enum",
+                  "values": [
+                    "png",
+                    "jpeg",
+                    "webp"
+                  ]
+                },
+                "n": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 10
+                },
+                "output_compression": {
+                  "type": "integer",
+                  "min": 0,
+                  "max": 100
+                },
+                "seed": {
+                  "type": "integer"
+                }
+              },
+              "streaming": false
+            }
+          ]
+        },
+        {
           "provider_name": "Black Forest Labs",
           "provider_slug": "black-forest-labs",
           "provider_tag": "black-forest-labs",
@@ -9245,142 +9626,6 @@
                 }
               },
               "streaming": false
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "openai/gpt-5-image": {
-    "endpoint": "https://openrouter.ai/api/v1/images/models/openai/gpt-5-image/endpoints",
-    "status_code": 200,
-    "ok": true,
-    "error": null,
-    "attempts": 1,
-    "payload": {
-      "id": "openai/gpt-5-image",
-      "endpoints": [
-        {
-          "provider_name": "OpenAI",
-          "provider_slug": "openai",
-          "provider_tag": "openai",
-          "supported_parameters": {
-            "aspect_ratio": {
-              "type": "enum",
-              "values": [
-                "1:1",
-                "3:2",
-                "2:3",
-                "auto"
-              ]
-            },
-            "quality": {
-              "type": "enum",
-              "values": [
-                "auto",
-                "low",
-                "medium",
-                "high"
-              ]
-            },
-            "background": {
-              "type": "enum",
-              "values": [
-                "auto",
-                "transparent",
-                "opaque"
-              ]
-            },
-            "n": {
-              "type": "range",
-              "min": 1,
-              "max": 10
-            },
-            "input_references": {
-              "type": "range",
-              "min": 0,
-              "max": 16
-            },
-            "output_compression": {
-              "type": "range",
-              "min": 0,
-              "max": 100
-            }
-          },
-          "input_image_role": "edit",
-          "allowed_passthrough_parameters": [
-            "moderation"
-          ],
-          "supports_streaming": true,
-          "pricing": [
-            {
-              "billable": "input_image",
-              "unit": "token",
-              "cost_usd": 1e-05
-            },
-            {
-              "billable": "output_image",
-              "unit": "token",
-              "cost_usd": 4e-05
-            }
-          ],
-          "input_modalities": [
-            {
-              "type": "image",
-              "supported_inputs": {
-                "references": {
-                  "type": "integer",
-                  "min": 0,
-                  "max": 16
-                }
-              }
-            },
-            {
-              "type": "text"
-            }
-          ],
-          "output_modalities": [
-            {
-              "type": "image",
-              "supported_parameters": {
-                "aspect_ratio": {
-                  "type": "enum",
-                  "values": [
-                    "1:1",
-                    "3:2",
-                    "2:3",
-                    "auto"
-                  ]
-                },
-                "quality": {
-                  "type": "enum",
-                  "values": [
-                    "auto",
-                    "low",
-                    "medium",
-                    "high"
-                  ]
-                },
-                "background": {
-                  "type": "enum",
-                  "values": [
-                    "auto",
-                    "transparent",
-                    "opaque"
-                  ]
-                },
-                "n": {
-                  "type": "integer",
-                  "min": 1,
-                  "max": 10
-                },
-                "output_compression": {
-                  "type": "integer",
-                  "min": 0,
-                  "max": 100
-                }
-              },
-              "streaming": true
             }
           ]
         }

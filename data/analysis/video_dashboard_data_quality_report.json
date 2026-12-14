@@ -8,7 +8,7 @@
       "severity": "warning",
       "issue": "video_model_without_comparable_rate",
       "count": 6,
-      "detail": "6 video model(s) publish pricing that cannot be normalised to USD per output second: ['bytedance/seedance-2.5-flash', 'black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.0-mini', 'bytedance/seedance-2.5', 'bytedance/seedance-2.0-fast', 'bytedance/seedance-2.0']. Their catalogue rate stays blank; value ranking still uses their observed benchmark cost."
+      "detail": "6 video model(s) publish pricing that cannot be normalised to USD per output second: ['bytedance/seedance-2.5-flash', 'black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.0-mini', 'bytedance/seedance-2.5', 'bytedance/seedance-2.0', 'bytedance/seedance-2.0-fast']. Their catalogue rate stays blank; value ranking still uses their observed benchmark cost."
     },
     {
       "severity": "warning",
@@ -19,8 +19,8 @@
     {
       "severity": "info",
       "issue": "video_models_without_benchmark_rows",
-      "count": 10,
-      "detail": "10 catalogue model(s) have no judged benchmark row and are listed as unrated: ['black-forest-labs/flux-video-edit', 'black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.5-flash', 'google/gemini-omni-1.2-flash', 'heygen/avatar-iv', 'heygen/heygen-avatar-6', 'heygen/heygen-avatar-6-turbo', 'minimax/hailuo-2.3', 'runway/aleph-2', 'tbc/mischief-1']"
+      "count": 12,
+      "detail": "12 catalogue model(s) have no judged benchmark row and are listed as unrated: ['alibaba/happywan', 'alibaba/happywan-prime', 'black-forest-labs/flux-video-edit', 'black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.5-flash', 'google/gemini-omni-1.2-flash', 'heygen/avatar-iv', 'heygen/heygen-avatar-6', 'heygen/heygen-avatar-6-turbo', 'minimax/hailuo-2.3', 'runway/aleph-2', 'tbc/mischief-1']"
     },
     {
       "severity": "info",

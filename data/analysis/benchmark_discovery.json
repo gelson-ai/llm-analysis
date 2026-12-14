@@ -31,11 +31,11 @@
     }
   ],
   "field_scan": {
-    "models_sampled": 464,
+    "models_sampled": 468,
     "matched_key_paths": {
-      "benchmarks": 268,
-      "benchmarks.artificial_analysis": 217,
-      "benchmarks.artificial_analysis.intelligence_index": 217
+      "benchmarks": 276,
+      "benchmarks.artificial_analysis": 228,
+      "benchmarks.artificial_analysis.intelligence_index": 228
     },
     "conclusion": "Found candidate benchmark-shaped fields - inspect matched_key_paths and the raw model objects manually before building a parser around them."
   }

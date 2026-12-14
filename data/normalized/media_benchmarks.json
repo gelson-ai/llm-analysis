@@ -1,22 +1,66 @@
 [
   {
+    "model_id": "google/gemini-nano-banana-3",
+    "raw_model_ref": "google/gemini-nano-banana-3",
+    "matched": true,
+    "benchmark_name": "Design Arena: models/image",
+    "score": 60.8,
+    "score_unit": "percentage_0_100",
+    "benchmark_source": "Design Arena",
+    "source_platform": "OpenRouter",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "benchmark_version": null,
+    "benchmark_timestamp": null,
+    "raw_data": {
+      "score": 60.8,
+      "arena": "models",
+      "category": "image",
+      "elo": 1371,
+      "win_rate": 60.8,
+      "rank": 4
+    },
+    "source_endpoint": "/api/v1/models?output_modalities=image"
+  },
+  {
+    "model_id": "google/gemini-nano-banana-3",
+    "raw_model_ref": "google/gemini-nano-banana-3",
+    "matched": true,
+    "benchmark_name": "Design Arena: models/imageediting",
+    "score": 66.9,
+    "score_unit": "percentage_0_100",
+    "benchmark_source": "Design Arena",
+    "source_platform": "OpenRouter",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "benchmark_version": null,
+    "benchmark_timestamp": null,
+    "raw_data": {
+      "score": 66.9,
+      "arena": "models",
+      "category": "imageediting",
+      "elo": 1369,
+      "win_rate": 66.9,
+      "rank": 1
+    },
+    "source_endpoint": "/api/v1/models?output_modalities=image"
+  },
+  {
     "model_id": "microsoft/mai-image-2.7-flash",
     "raw_model_ref": "microsoft/mai-image-2.7-flash",
     "matched": true,
     "benchmark_name": "Design Arena: models/image",
-    "score": 56.6,
+    "score": 56.7,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 56.6,
+      "score": 56.7,
       "arena": "models",
       "category": "image",
       "elo": 1378,
-      "win_rate": 56.6,
+      "win_rate": 56.7,
       "rank": 3
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
@@ -26,20 +70,20 @@
     "raw_model_ref": "microsoft/mai-image-2.7-flash",
     "matched": true,
     "benchmark_name": "Design Arena: models/imageediting",
-    "score": 60.9,
+    "score": 61.3,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 60.9,
+      "score": 61.3,
       "arena": "models",
       "category": "imageediting",
-      "elo": 1325,
-      "win_rate": 60.9,
-      "rank": 3
+      "elo": 1329,
+      "win_rate": 61.3,
+      "rank": 4
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -48,19 +92,19 @@
     "raw_model_ref": "microsoft/mai-image-2.7",
     "matched": true,
     "benchmark_name": "Design Arena: models/image",
-    "score": 59.9,
+    "score": 59.8,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 59.9,
+      "score": 59.8,
       "arena": "models",
       "category": "image",
-      "elo": 1403,
-      "win_rate": 59.9,
+      "elo": 1401,
+      "win_rate": 59.8,
       "rank": 2
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
@@ -70,20 +114,20 @@
     "raw_model_ref": "microsoft/mai-image-2.7",
     "matched": true,
     "benchmark_name": "Design Arena: models/imageediting",
-    "score": 63.6,
+    "score": 63.5,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 63.6,
+      "score": 63.5,
       "arena": "models",
       "category": "imageediting",
-      "elo": 1343,
-      "win_rate": 63.6,
-      "rank": 1
+      "elo": 1345,
+      "win_rate": 63.5,
+      "rank": 2
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -96,7 +140,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -114,20 +158,20 @@
     "raw_model_ref": "microsoft/mai-image-2.6",
     "matched": true,
     "benchmark_name": "Design Arena: models/image",
-    "score": 58.2,
+    "score": 58.1,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 58.2,
+      "score": 58.1,
       "arena": "models",
       "category": "image",
       "elo": 1365,
-      "win_rate": 58.2,
-      "rank": 4
+      "win_rate": 58.1,
+      "rank": 5
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -136,20 +180,20 @@
     "raw_model_ref": "microsoft/mai-image-2.6",
     "matched": true,
     "benchmark_name": "Design Arena: models/imageediting",
-    "score": 51.2,
+    "score": 51.1,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 51.2,
+      "score": 51.1,
       "arena": "models",
       "category": "imageediting",
       "elo": 1273,
-      "win_rate": 51.2,
-      "rank": 6
+      "win_rate": 51.1,
+      "rank": 7
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -162,7 +206,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -184,7 +228,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -202,20 +246,20 @@
     "raw_model_ref": "microsoft/mai-image-2.6-flash",
     "matched": true,
     "benchmark_name": "Design Arena: models/image",
-    "score": 57.2,
+    "score": 57.1,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 57.2,
+      "score": 57.1,
       "arena": "models",
       "category": "image",
-      "elo": 1350,
-      "win_rate": 57.2,
-      "rank": 5
+      "elo": 1349,
+      "win_rate": 57.1,
+      "rank": 6
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -224,20 +268,20 @@
     "raw_model_ref": "microsoft/mai-image-2.6-flash",
     "matched": true,
     "benchmark_name": "Design Arena: models/imageediting",
-    "score": 55.9,
+    "score": 55.7,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 55.9,
+      "score": 55.7,
       "arena": "models",
       "category": "imageediting",
       "elo": 1283,
-      "win_rate": 55.9,
-      "rank": 4
+      "win_rate": 55.7,
+      "rank": 5
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -250,7 +294,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -272,7 +316,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -294,14 +338,14 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
       "score": 67.9,
       "arena": "models",
       "category": "image",
-      "elo": 1404,
+      "elo": 1403,
       "win_rate": 67.9,
       "rank": 1
     },
@@ -316,7 +360,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -338,7 +382,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -347,7 +391,7 @@
       "category": "imageediting",
       "elo": 1332,
       "win_rate": 60.7,
-      "rank": 2
+      "rank": 3
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -360,7 +404,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -382,7 +426,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -391,7 +435,7 @@
       "category": "image",
       "elo": 1319,
       "win_rate": 65.1,
-      "rank": 6
+      "rank": 7
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -404,7 +448,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -426,7 +470,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -448,7 +492,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -457,7 +501,7 @@
       "category": "image",
       "elo": 1106,
       "win_rate": 38.6,
-      "rank": 14
+      "rank": 15
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -470,7 +514,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -492,16 +536,16 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
       "score": 38.1,
       "arena": "models",
       "category": "imageediting",
-      "elo": 1082,
+      "elo": 1083,
       "win_rate": 38.1,
-      "rank": 10
+      "rank": 11
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -514,7 +558,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -532,20 +576,20 @@
     "raw_model_ref": "black-forest-labs/flux.2-flex",
     "matched": true,
     "benchmark_name": "Design Arena: models/image",
-    "score": 54.7,
+    "score": 54.6,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 54.7,
+      "score": 54.6,
       "arena": "models",
       "category": "image",
-      "elo": 1243,
-      "win_rate": 54.7,
-      "rank": 9
+      "elo": 1242,
+      "win_rate": 54.6,
+      "rank": 10
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -558,7 +602,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -580,7 +624,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -602,16 +646,16 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
       "score": 49,
       "arena": "models",
       "category": "image",
-      "elo": 1239,
+      "elo": 1238,
       "win_rate": 49,
-      "rank": 10
+      "rank": 11
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -624,7 +668,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -642,20 +686,20 @@
     "raw_model_ref": "black-forest-labs/flux.2-pro",
     "matched": true,
     "benchmark_name": "Design Arena: models/imageediting",
-    "score": 46.5,
+    "score": 46.4,
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
-      "score": 46.5,
+      "score": 46.4,
       "arena": "models",
       "category": "imageediting",
       "elo": 1161,
-      "win_rate": 46.5,
-      "rank": 8
+      "win_rate": 46.4,
+      "rank": 9
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -668,7 +712,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -690,7 +734,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -699,7 +743,7 @@
       "category": "image",
       "elo": 1286,
       "win_rate": 62.1,
-      "rank": 7
+      "rank": 8
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -712,7 +756,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -734,7 +778,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -743,73 +787,7 @@
       "category": "imageediting",
       "elo": 1277,
       "win_rate": 66,
-      "rank": 5
-    },
-    "source_endpoint": "/api/v1/models?output_modalities=image"
-  },
-  {
-    "model_id": "openai/gpt-5-image",
-    "raw_model_ref": "openai/gpt-5-image",
-    "matched": true,
-    "benchmark_name": "Design Arena: models/graphicdesign",
-    "score": 48.9,
-    "score_unit": "percentage_0_100",
-    "benchmark_source": "Design Arena",
-    "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
-    "benchmark_version": null,
-    "benchmark_timestamp": null,
-    "raw_data": {
-      "score": 48.9,
-      "arena": "models",
-      "category": "graphicdesign",
-      "elo": 1230,
-      "win_rate": 48.9,
-      "rank": 9
-    },
-    "source_endpoint": "/api/v1/models?output_modalities=image"
-  },
-  {
-    "model_id": "openai/gpt-5-image",
-    "raw_model_ref": "openai/gpt-5-image",
-    "matched": true,
-    "benchmark_name": "Design Arena: models/image",
-    "score": 53.9,
-    "score_unit": "percentage_0_100",
-    "benchmark_source": "Design Arena",
-    "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
-    "benchmark_version": null,
-    "benchmark_timestamp": null,
-    "raw_data": {
-      "score": 53.9,
-      "arena": "models",
-      "category": "image",
-      "elo": 1234,
-      "win_rate": 53.9,
-      "rank": 11
-    },
-    "source_endpoint": "/api/v1/models?output_modalities=image"
-  },
-  {
-    "model_id": "openai/gpt-5-image",
-    "raw_model_ref": "openai/gpt-5-image",
-    "matched": true,
-    "benchmark_name": "Design Arena: models/logo",
-    "score": 52.7,
-    "score_unit": "percentage_0_100",
-    "benchmark_source": "Design Arena",
-    "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
-    "benchmark_version": null,
-    "benchmark_timestamp": null,
-    "raw_data": {
-      "score": 52.7,
-      "arena": "models",
-      "category": "logo",
-      "elo": 1242,
-      "win_rate": 52.7,
-      "rank": 9
+      "rank": 6
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -822,7 +800,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
@@ -844,16 +822,16 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {
       "score": 55.6,
       "arena": "models",
       "category": "image",
-      "elo": 1229,
+      "elo": 1228,
       "win_rate": 55.6,
-      "rank": 12
+      "rank": 13
     },
     "source_endpoint": "/api/v1/models?output_modalities=image"
   },
@@ -866,7 +844,7 @@
     "score_unit": "percentage_0_100",
     "benchmark_source": "Design Arena",
     "source_platform": "OpenRouter",
-    "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
     "benchmark_version": null,
     "benchmark_timestamp": null,
     "raw_data": {

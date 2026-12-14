@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-07T05:27:47.789054+00:00",
+  "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
   "rows": [
     {
       "raw_model_slug": "google/gemini-3.1-flash-image-preview-20260226",
@@ -16781,6 +16781,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/traffic-light"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 5,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 23.5,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/c4275587-4545-46cd-bf01-ee7a656d15db/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/c4275587-4545-46cd-bf01-ee7a656d15db/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 23543,
+      "media_type": "video",
+      "prompt_slug": "traffic-light",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/traffic-light"
+    },
+    {
       "raw_model_slug": "black-forest-labs/flux-3-video-20260804",
       "checks_passed": 5,
       "checks_total": 5,
@@ -17322,6 +17343,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 228912,
+      "media_type": "video",
+      "prompt_slug": "five-candles",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/five-candles"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 5,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 24.4,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/3d02b15c-6708-4587-b1e9-9db160f64be8/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/3d02b15c-6708-4587-b1e9-9db160f64be8/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 24373,
       "media_type": "video",
       "prompt_slug": "five-candles",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/five-candles"
@@ -17957,6 +17999,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/wrong-way-escalator"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 3,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 33.6,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/b330d0fc-0b95-4fc1-984b-dd73afbae9c9/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/b330d0fc-0b95-4fc1-984b-dd73afbae9c9/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 33553,
+      "media_type": "video",
+      "prompt_slug": "wrong-way-escalator",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/wrong-way-escalator"
+    },
+    {
       "raw_model_slug": "bytedance/seedance-2.0-20260414",
       "checks_passed": 3,
       "checks_total": 5,
@@ -18498,6 +18561,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 166236,
+      "media_type": "video",
+      "prompt_slug": "frozen-crowd",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/frozen-crowd"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 3,
+      "checks_total": 4,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 32.9,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/fa187ee1-bba9-4b37-8f29-e3ea8b308bd4/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/fa187ee1-bba9-4b37-8f29-e3ea8b308bd4/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 32931,
       "media_type": "video",
       "prompt_slug": "frozen-crowd",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/frozen-crowd"
@@ -19301,6 +19385,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/sign-stays-readable"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 3,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 33.0,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/5769203b-7172-484b-b7f7-0c6c5cd4e668/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/5769203b-7172-484b-b7f7-0c6c5cd4e668/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 32988,
+      "media_type": "video",
+      "prompt_slug": "sign-stays-readable",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/sign-stays-readable"
+    },
+    {
       "raw_model_slug": "black-forest-labs/flux-3-video-20260804",
       "checks_passed": 3,
       "checks_total": 5,
@@ -19674,6 +19779,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 104703,
+      "media_type": "video",
+      "prompt_slug": "glass-of-water",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/glass-of-water"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 4,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 22.6,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/4600d986-d3b1-4372-8499-57a0544ae8bb/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/4600d986-d3b1-4372-8499-57a0544ae8bb/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 22584,
       "media_type": "video",
       "prompt_slug": "glass-of-water",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/glass-of-water"
@@ -20309,6 +20435,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/domino-run"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 4,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 52.6,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/999f9e1a-5fc3-4885-a52f-bed27507c2b0/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/999f9e1a-5fc3-4885-a52f-bed27507c2b0/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 52578,
+      "media_type": "video",
+      "prompt_slug": "domino-run",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/domino-run"
+    },
+    {
       "raw_model_slug": "black-forest-labs/flux-3-video-20260804",
       "checks_passed": 4,
       "checks_total": 5,
@@ -20787,6 +20934,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 135593,
+      "media_type": "video",
+      "prompt_slug": "mirror-walk",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/mirror-walk"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 2,
+      "checks_total": 4,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 23.9,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/0ed5f0ce-8f78-472b-9d0d-fc18b764e2ae/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/0ed5f0ce-8f78-472b-9d0d-fc18b764e2ae/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 23876,
       "media_type": "video",
       "prompt_slug": "mirror-walk",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/mirror-walk"
@@ -21312,6 +21480,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 134764,
+      "media_type": "video",
+      "prompt_slug": "behind-the-pillar",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/behind-the-pillar"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 5,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 32.3,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/29b62c16-1acb-49db-96aa-d5d8830a8cad/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/29b62c16-1acb-49db-96aa-d5d8830a8cad/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 32322,
       "media_type": "video",
       "prompt_slug": "behind-the-pillar",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/behind-the-pillar"
@@ -21947,6 +22136,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/steaming-mug"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 4,
+      "checks_total": 4,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 23.0,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/534c52b0-e97f-42f7-a404-2d413bd4bc39/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/534c52b0-e97f-42f7-a404-2d413bd4bc39/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 22981,
+      "media_type": "video",
+      "prompt_slug": "steaming-mug",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/steaming-mug"
+    },
+    {
       "raw_model_slug": "black-forest-labs/flux-3-video-20260804",
       "checks_passed": 4,
       "checks_total": 4,
@@ -22430,6 +22640,27 @@
       "source_url": "https://openrouter.ai/benchmarks/media/videos/walk-out"
     },
     {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 5,
+      "checks_total": 5,
+      "checks_source": "aria-label",
+      "cost_usd": 0.52,
+      "generation_seconds": 73.5,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/d6380462-3908-4518-9217-d0660cee5575/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/d6380462-3908-4518-9217-d0660cee5575/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 73519,
+      "media_type": "video",
+      "prompt_slug": "walk-out",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/walk-out"
+    },
+    {
       "raw_model_slug": "google/gemini-omni-1.1-flash-20260911",
       "checks_passed": 5,
       "checks_total": 5,
@@ -22866,6 +23097,27 @@
       "output_width": 1280,
       "output_height": 720,
       "duration_ms": 107178,
+      "media_type": "video",
+      "prompt_slug": "continuous-shot",
+      "source_url": "https://openrouter.ai/benchmarks/media/videos/continuous-shot"
+    },
+    {
+      "raw_model_slug": "black-forest-labs/flux-3-1-video-20261209",
+      "checks_passed": 5,
+      "checks_total": 6,
+      "checks_source": "aria-label",
+      "cost_usd": 0.48,
+      "generation_seconds": 33.1,
+      "model_name": "FLUX 3.1 Video",
+      "duplicate_blocks": 2,
+      "conflicting_values": false,
+      "asset_count": 1,
+      "asset_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/233de662-cf0f-43dd-82fe-e36e45cf79bc/original-0.mp4",
+      "thumbnail_url": "https://model-assets.openrouter.ai/model-examples/black-forest-labs/flux-3-1-video-20261209/233de662-cf0f-43dd-82fe-e36e45cf79bc/thumb-0.webp",
+      "asset_media_type": "video/mp4",
+      "output_width": 1280,
+      "output_height": 704,
+      "duration_ms": 33064,
       "media_type": "video",
       "prompt_slug": "continuous-shot",
       "source_url": "https://openrouter.ai/benchmarks/media/videos/continuous-shot"
@@ -23314,143 +23566,143 @@
   ],
   "page_fingerprints": {
     "/benchmarks/media/images/full-glass": {
-      "sha256": "7b4ddd15aa44a542f02c613f39d790a5f1a9c4bb1db45f34873b7362fb0bfde1",
-      "bytes": 1371779,
+      "sha256": "120336bdc99e05e171239029932c798e50058ca765fecd4c705026159b332149",
+      "bytes": 1287311,
       "attempts": 1
     },
     "/benchmarks/media/images/portraits": {
-      "sha256": "4bbbcb519a0886fef9fd2e3fe807fa6d695a905b893d3fe2e0d529d0e1e80486",
-      "bytes": 1569254,
+      "sha256": "4a93c4037a10b391d84e55a40fe357c6095ee2c348d0f76f0cabffcd5433098c",
+      "bytes": 1481344,
       "attempts": 1
     },
     "/benchmarks/media/images/closed-umbrellas": {
-      "sha256": "5f815f77b8dd9c7a89b95ec91f96db4fb6eb83d6a5c97b49c00350329973db9b",
-      "bytes": 1355002,
+      "sha256": "d48c84d5a90c0eda37648451b488e1082513b0c79f12cf744a169d168399d02a",
+      "bytes": 1272147,
       "attempts": 1
     },
     "/benchmarks/media/images/three-fingers": {
-      "sha256": "56a68a059016abb68c493586bb043a8290826a3907e60d9bc13ae6d5e0cfd22d",
-      "bytes": 1354421,
+      "sha256": "87e53e44584fa2e5d5c38207980aee565e0dc3e4f2f28b585af40ac9594ad13f",
+      "bytes": 1271557,
       "attempts": 1
     },
     "/benchmarks/media/images/cards-dice": {
-      "sha256": "310a1580c195424c5924c67eeb15bfa336ffb9bfb359460dd03fb1f51c707319",
-      "bytes": 1468004,
+      "sha256": "15b446eaf0529f20206ca7e30db74b4bd3e7cb7e7a12c1a38aca6f0fd318755a",
+      "bytes": 1382825,
       "attempts": 1
     },
     "/benchmarks/media/images/long-exact-string": {
-      "sha256": "24d29abc3c29e331576d3e9eb72b6bcbff7033c094c85f2b4b032b93a0b85360",
-      "bytes": 1368842,
+      "sha256": "c90211671bc2f1c58303a16023a0d2589be0cf2de90989adf1ee55186ba84040",
+      "bytes": 1284303,
       "attempts": 1
     },
     "/benchmarks/media/images/multiple-languages": {
-      "sha256": "f490ca381429bba99064bdd9fa3a95d322bbbbd27cc492a9654171318610105b",
-      "bytes": 1377795,
+      "sha256": "7061064d11d22da4b86c04e3bf46ac347a9cddf6f3a627273ce8b1816622f3eb",
+      "bytes": 1293331,
       "attempts": 1
     },
     "/benchmarks/media/images/occlusion": {
-      "sha256": "e70e2974e4261ee8617a4b68ef5d025446cc2ea4efeb70a91f04bc23151f18ef",
-      "bytes": 1371880,
+      "sha256": "a085cb3bd8b5a5f6d9a184ed825f74acfa38faccadd4b585022c5cc0ff203aee",
+      "bytes": 1287401,
       "attempts": 1
     },
     "/benchmarks/media/images/mirror": {
-      "sha256": "f67a2376c52fee404e45efd8d4396ddc56d64288667e0b131bbf60a2be49831e",
-      "bytes": 1372413,
+      "sha256": "6914b930ebe8f6bef3a829899cba49ab7c3ff7102fbcfe72ba0a81b0047c2796",
+      "bytes": 1287928,
       "attempts": 1
     },
     "/benchmarks/media/images/plain-zebra": {
-      "sha256": "2af43179593d14e285e4bc96c5e7678583455cbca695c915b6236b4295f4f48a",
-      "bytes": 1353639,
+      "sha256": "5e2bbce10427f06eeb3778af18496714dd1229ff3c1f45858386f42ebf5bd998",
+      "bytes": 1270847,
       "attempts": 1
     },
     "/benchmarks/media/images/times-square": {
-      "sha256": "92f21ae7810a02f354f0007119aaeed76243276bb512645a9efef6131f735980",
-      "bytes": 1372670,
+      "sha256": "a45d9b203795aa8ece7af17e260a9a051ca4fe99fcb77e8de60d2acb18edffc5",
+      "bytes": 1288195,
       "attempts": 1
     },
     "/benchmarks/media/images/minimal-diff": {
-      "sha256": "e07b85c0924f4829d41d77d8b6b5617b57691c5416654787aa30f0c68b61c079",
-      "bytes": 1361739,
+      "sha256": "58ab8bcfc530bfd1adf49b2170aa3e5873df2b0b5fdcb07eb29da354b3457d90",
+      "bytes": 1278984,
       "attempts": 1
     },
     "/benchmarks/media/images/object-removal": {
-      "sha256": "bd5d6668b66c48c0c659f4a68fbc1c89303cb4bd4afeaedf890850b15cc1bf65",
-      "bytes": 1364579,
+      "sha256": "9fc2ee468e50f7861cf0f2cb62a9dba77ad40cb631357b37e69e4d5f5c759034",
+      "bytes": 1281755,
       "attempts": 1
     },
     "/benchmarks/media/images/person-removal": {
-      "sha256": "56315626edebde0faec6f219fda189a69add7226cc42e7b609ed71c2fef6bd09",
-      "bytes": 1368955,
+      "sha256": "d7dda25e7a3ba1afeb6924b115b747b2a86f51669ab40309d06125b961fa8c35",
+      "bytes": 1286207,
       "attempts": 1
     },
     "/benchmarks/media/images/product-placement": {
-      "sha256": "adae3b0683d3178c8001d9a0f0785200339cd1b00558a4ef1d40e0ae978fa964",
-      "bytes": 1366790,
+      "sha256": "b90dc82c1466bdd68398b1d97d410fead37fd4ab25f3595190c65e06a9bcaa62",
+      "bytes": 1284049,
       "attempts": 1
     },
     "/benchmarks/media/images/composite-refs": {
-      "sha256": "8c585e0f10d4217df4e6788820b15d82921da6623b01e60ae2dd92552f939491",
-      "bytes": 1374659,
+      "sha256": "b4b6c874a7ea8341ef266f9435cc05d6c814b6c38fcd39cef9ca5e632652cad3",
+      "bytes": 1306593,
       "attempts": 1
     },
     "/benchmarks/media/videos/traffic-light": {
-      "sha256": "c77133899385772cfc0cfcd9f37de499fe7e905a55a1cb2605018295ae240a93",
-      "bytes": 706554,
+      "sha256": "c64ab7ceda567aaedf96e5e2fbcd60aba7d0fd0181bbd48c68b77c7236142eec",
+      "bytes": 714850,
       "attempts": 1
     },
     "/benchmarks/media/videos/five-candles": {
-      "sha256": "5c5c09f8ea315b2aa2e887323f3abfbf8d0224973c5070aac1aff1d6c31d9e89",
-      "bytes": 706431,
+      "sha256": "70b4806a315dfdba268bc325e88edbd294916ea4b4a3f789329e1932172af7c7",
+      "bytes": 714734,
       "attempts": 1
     },
     "/benchmarks/media/videos/wrong-way-escalator": {
-      "sha256": "95fccfa85a6714930ac0b247d15eea4f037e1ebc3f5a6d14ca5baad10c74d550",
-      "bytes": 707286,
+      "sha256": "9ed94fc6429b60b1e30c6ac19bc179195685339f38ae5a120c39337081a9fed4",
+      "bytes": 715595,
       "attempts": 1
     },
     "/benchmarks/media/videos/frozen-crowd": {
-      "sha256": "e237e26e0441c9f268640820eb0cb3a187b64c01bcda7c96698e9cd652f58184",
-      "bytes": 705053,
+      "sha256": "036e7bd7ebbb5fcdf0b056555e6fe902abd6e72a4a970a52cfb855a2fb9d13dd",
+      "bytes": 713224,
       "attempts": 1
     },
     "/benchmarks/media/videos/sign-stays-readable": {
-      "sha256": "5a431e274324118d7ab64e12af094cdf57a1bc6195a68fa31c09e0635305a39f",
-      "bytes": 706391,
+      "sha256": "c8787be2bbe9a31314a1a9176190d28567ebe0f5276d75861d16e5fea07495c2",
+      "bytes": 714666,
       "attempts": 1
     },
     "/benchmarks/media/videos/glass-of-water": {
-      "sha256": "8be57514ba562c456226708e1b37315803b944ec648f8646960cfb77422de54e",
-      "bytes": 706352,
+      "sha256": "6a53599610358b648bf33ff6ea995f0d04bb882151ff822d976298a7b6e180ac",
+      "bytes": 714636,
       "attempts": 1
     },
     "/benchmarks/media/videos/domino-run": {
-      "sha256": "2e53c61d1cfff032ebe2b8b24f02054a4cb9a93728f4f0b3dff80303b2dba50b",
-      "bytes": 706098,
+      "sha256": "53a9ef6bba497489d4ef1348b7a6c3c1a44c2d00f8de869723fb41dfd2ce7681",
+      "bytes": 714391,
       "attempts": 1
     },
     "/benchmarks/media/videos/mirror-walk": {
-      "sha256": "1dd74bea2ad00c96772c3cda83c7ed7b9241df656e39592895a4a3989786ab4f",
-      "bytes": 686459,
+      "sha256": "abb115d2bacaa216fc88086302bf73e22e9aa58009f3d8ce0222e169ad5d084d",
+      "bytes": 696393,
       "attempts": 1
     },
     "/benchmarks/media/videos/behind-the-pillar": {
-      "sha256": "205891c42b0f1b152366d4b1a7cde83c41725155b6df19515770652c04038dac",
-      "bytes": 706839,
+      "sha256": "bbf8f45f2cdde23d44047ea4490fa683d96695f3a6f4cd2fae8bcbfccc52a93f",
+      "bytes": 715147,
       "attempts": 1
     },
     "/benchmarks/media/videos/steaming-mug": {
-      "sha256": "fee850aa8d0d70a3b9551777f614f60766ce364a3f21f60f5b95c8cf8d515745",
-      "bytes": 712861,
+      "sha256": "3e170a717d67f56f916a71bbdb37965f205e7fe18c28ad65fc13bb7cf30201ac",
+      "bytes": 721097,
       "attempts": 1
     },
     "/benchmarks/media/videos/walk-out": {
-      "sha256": "eec3ad11aaa883afa6d71ecdec20e2a8c5d0f9d706edce3f43aaf2aaea9548c1",
-      "bytes": 552297,
+      "sha256": "c34ec81e8c396652da6896cabeaa5717d80e301fd600c36f817726f595d883f5",
+      "bytes": 574542,
       "attempts": 1
     },
     "/benchmarks/media/videos/continuous-shot": {
-      "sha256": "3628e6f6a593213d1a140669a8275dcc6bced2ceaf33fa90af58f93431870a35",
-      "bytes": 688265,
+      "sha256": "18863773b04f2f0228316b01c8f39bdab8da5fd53ec4c8e0c14baddd3d1e5d27",
+      "bytes": 698336,
       "attempts": 1
     }
   },
