@@ -1,5 +1,512 @@
 [
   {
+    "model_id": "meta/muse-image-2",
+    "canonical_slug": null,
+    "model_name": "Meta: Muse Image 2",
+    "provider": "meta",
+    "model_type": "image",
+    "description": "Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language...",
+    "created": 1797460676,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ],
+      "synthesized": false
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "supported_parameters": {
+      "resolution": {
+        "type": "enum",
+        "values": [
+          "512",
+          "768",
+          "1K",
+          "1.5K",
+          "2K",
+          "2.5K",
+          "3.5K",
+          "4K"
+        ]
+      },
+      "aspect_ratio": {
+        "type": "enum",
+        "values": [
+          "1:1",
+          "1:2",
+          "1:3",
+          "1:4",
+          "2:1",
+          "2:3",
+          "3:1",
+          "2.35:1",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:2",
+          "5:4",
+          "5:7",
+          "7:5",
+          "9:16",
+          "16:9",
+          "9:19.5",
+          "19.5:9",
+          "9:20",
+          "20:9",
+          "9:21",
+          "21:9"
+        ]
+      },
+      "output_format": {
+        "type": "enum",
+        "values": [
+          "png",
+          "jpeg",
+          "webp"
+        ]
+      },
+      "n": {
+        "type": "range",
+        "min": 1,
+        "max": 10
+      },
+      "input_references": {
+        "type": "range",
+        "min": 0,
+        "max": 10
+      },
+      "size": {
+        "type": "boolean"
+      }
+    },
+    "supports_streaming": false,
+    "endpoints_url": "/api/v1/images/models/meta/muse-image-2/endpoints",
+    "supported_resolutions": null,
+    "supported_aspect_ratios": null,
+    "supported_sizes": null,
+    "supported_durations": null,
+    "supported_frame_images": null,
+    "generate_audio": null,
+    "seed": null,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": null,
+    "has_any_price": true,
+    "has_valid_pricing": true,
+    "pricing_unit": "usd_per_image",
+    "comparable_price": 0.01,
+    "comparable_price_basis": "plain_output_image_rate",
+    "pricing": {
+      "skus": [],
+      "raw_pricing_skus": null,
+      "sku_count": 0,
+      "resolved_sku_count": 0,
+      "unresolved_sku_keys": [],
+      "has_any_price": false,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [],
+      "unit_conversions_applied": [],
+      "currency_assumptions": []
+    },
+    "endpoint_pricing": {
+      "model_id": "meta/muse-image-2",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Meta",
+          "provider_slug": "meta",
+          "provider_tag": "meta",
+          "supports_streaming": false,
+          "allowed_passthrough_parameters": [],
+          "pricing_lines": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": null,
+              "raw_cost_usd": 0.01,
+              "usd_amount": 0.01,
+              "is_negative": false,
+              "is_parseable": true
+            }
+          ],
+          "has_any_price": true
+        }
+      ],
+      "pricing_line_count": 1,
+      "resolved_pricing_line_count": 1,
+      "unparseable_pricing_line_count": 0,
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": "usd_per_image",
+        "usd": 0.01,
+        "basis": "plain_output_image_rate",
+        "basis_sku": "output_image/image"
+      },
+      "usd_per_image_by_variant": {
+        "default": 0.01
+      },
+      "usd_per_megapixel_by_variant": {},
+      "usd_per_token_by_variant": {},
+      "providers_without_pricing": [],
+      "raw_endpoints_payload": {
+        "id": "meta/muse-image-2",
+        "endpoints": [
+          {
+            "provider_name": "Meta",
+            "provider_slug": "meta",
+            "provider_tag": "meta",
+            "supported_parameters": {
+              "resolution": {
+                "type": "enum",
+                "values": [
+                  "512",
+                  "768",
+                  "1K",
+                  "1.5K",
+                  "2K",
+                  "2.5K",
+                  "3.5K",
+                  "4K"
+                ]
+              },
+              "aspect_ratio": {
+                "type": "enum",
+                "values": [
+                  "1:1",
+                  "1:2",
+                  "1:3",
+                  "1:4",
+                  "2:1",
+                  "2:3",
+                  "3:1",
+                  "2.35:1",
+                  "3:2",
+                  "3:4",
+                  "4:1",
+                  "4:3",
+                  "4:5",
+                  "5:2",
+                  "5:4",
+                  "5:7",
+                  "7:5",
+                  "9:16",
+                  "16:9",
+                  "9:19.5",
+                  "19.5:9",
+                  "9:20",
+                  "20:9",
+                  "9:21",
+                  "21:9"
+                ]
+              },
+              "output_format": {
+                "type": "enum",
+                "values": [
+                  "png",
+                  "jpeg",
+                  "webp"
+                ]
+              },
+              "n": {
+                "type": "range",
+                "min": 1,
+                "max": 10
+              },
+              "input_references": {
+                "type": "range",
+                "min": 0,
+                "max": 10
+              },
+              "size": {
+                "type": "boolean"
+              }
+            },
+            "input_image_role": "edit",
+            "allowed_passthrough_parameters": [],
+            "supports_streaming": false,
+            "pricing": [
+              {
+                "billable": "output_image",
+                "unit": "image",
+                "cost_usd": 0.01
+              }
+            ],
+            "input_modalities": [
+              {
+                "type": "text"
+              },
+              {
+                "type": "image",
+                "supported_inputs": {
+                  "references": {
+                    "type": "integer",
+                    "min": 0,
+                    "max": 10
+                  }
+                }
+              }
+            ],
+            "output_modalities": [
+              {
+                "type": "image",
+                "supported_parameters": {
+                  "resolution": {
+                    "type": "enum",
+                    "values": [
+                      "512",
+                      "768",
+                      "1K",
+                      "1.5K",
+                      "2K",
+                      "2.5K",
+                      "3.5K",
+                      "4K"
+                    ]
+                  },
+                  "aspect_ratio": {
+                    "type": "enum",
+                    "values": [
+                      "1:1",
+                      "1:2",
+                      "1:3",
+                      "1:4",
+                      "2:1",
+                      "2:3",
+                      "3:1",
+                      "2.35:1",
+                      "3:2",
+                      "3:4",
+                      "4:1",
+                      "4:3",
+                      "4:5",
+                      "5:2",
+                      "5:4",
+                      "5:7",
+                      "7:5",
+                      "9:16",
+                      "16:9",
+                      "9:19.5",
+                      "19.5:9",
+                      "9:20",
+                      "20:9",
+                      "9:21",
+                      "21:9"
+                    ]
+                  },
+                  "output_format": {
+                    "type": "enum",
+                    "values": [
+                      "png",
+                      "jpeg",
+                      "webp"
+                    ]
+                  },
+                  "n": {
+                    "type": "integer",
+                    "min": 1,
+                    "max": 10
+                  },
+                  "size": {
+                    "type": "unknown"
+                  }
+                },
+                "streaming": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_source": "openrouter:/api/v1/images/models",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
+    "raw": {
+      "id": "meta/muse-image-2",
+      "name": "Meta: Muse Image 2",
+      "description": "Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language...",
+      "created": 1797460676,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "resolution": {
+          "type": "enum",
+          "values": [
+            "512",
+            "768",
+            "1K",
+            "1.5K",
+            "2K",
+            "2.5K",
+            "3.5K",
+            "4K"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "1:2",
+            "1:3",
+            "1:4",
+            "2:1",
+            "2:3",
+            "3:1",
+            "2.35:1",
+            "3:2",
+            "3:4",
+            "4:1",
+            "4:3",
+            "4:5",
+            "5:2",
+            "5:4",
+            "5:7",
+            "7:5",
+            "9:16",
+            "16:9",
+            "9:19.5",
+            "19.5:9",
+            "9:20",
+            "20:9",
+            "9:21",
+            "21:9"
+          ]
+        },
+        "output_format": {
+          "type": "enum",
+          "values": [
+            "png",
+            "jpeg",
+            "webp"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 10
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 10
+        },
+        "size": {
+          "type": "boolean"
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "768",
+                "1K",
+                "1.5K",
+                "2K",
+                "2.5K",
+                "3.5K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/meta/muse-image-2/endpoints"
+    }
+  },
+  {
     "model_id": "google/gemini-nano-banana-3",
     "canonical_slug": null,
     "model_name": "Google: Nano Banana 3",
@@ -438,7 +945,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-nano-banana-3",
       "name": "Google: Nano Banana 3",
@@ -568,6 +1075,237 @@
         }
       ],
       "endpoints": "/api/v1/images/models/google/gemini-nano-banana-3/endpoints"
+    }
+  },
+  {
+    "model_id": "recraft/remove-background",
+    "canonical_slug": null,
+    "model_name": "Recraft: Remove Background",
+    "provider": "recraft",
+    "model_type": "image",
+    "description": "Recraft Remove Background is Recraft's image tool that removes the background from a photo or illustration and returns the subject on a transparent background. It takes one input image (PNG,...",
+    "created": 1796372280,
+    "hugging_face_id": null,
+    "architecture": {
+      "modality": null,
+      "input_modalities": [
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ],
+      "synthesized": false
+    },
+    "input_modalities": [
+      "image"
+    ],
+    "output_modalities": [
+      "image"
+    ],
+    "supported_parameters": {
+      "n": {
+        "type": "range",
+        "min": 1,
+        "max": 1
+      },
+      "input_references": {
+        "type": "range",
+        "min": 1,
+        "max": 1,
+        "min_edge": 256
+      }
+    },
+    "supports_streaming": false,
+    "endpoints_url": "/api/v1/images/models/recraft/remove-background/endpoints",
+    "supported_resolutions": null,
+    "supported_aspect_ratios": null,
+    "supported_sizes": null,
+    "supported_durations": null,
+    "supported_frame_images": null,
+    "generate_audio": null,
+    "seed": null,
+    "upscale_factor": null,
+    "creativity": null,
+    "allowed_passthrough_parameters": null,
+    "has_any_price": true,
+    "has_valid_pricing": true,
+    "pricing_unit": "usd_per_image",
+    "comparable_price": 0.01,
+    "comparable_price_basis": "plain_output_image_rate",
+    "pricing": {
+      "skus": [],
+      "raw_pricing_skus": null,
+      "sku_count": 0,
+      "resolved_sku_count": 0,
+      "unresolved_sku_keys": [],
+      "has_any_price": false,
+      "comparable_price": {
+        "unit": null,
+        "usd": null,
+        "basis": null,
+        "basis_sku": null
+      },
+      "usd_per_second_by_resolution": {},
+      "usd_per_image_by_resolution": {},
+      "unit_families": [],
+      "unit_conversions_applied": [],
+      "currency_assumptions": []
+    },
+    "endpoint_pricing": {
+      "model_id": "recraft/remove-background",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Recraft",
+          "provider_slug": "recraft",
+          "provider_tag": "recraft",
+          "supports_streaming": false,
+          "allowed_passthrough_parameters": [],
+          "pricing_lines": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": null,
+              "raw_cost_usd": 0.01,
+              "usd_amount": 0.01,
+              "is_negative": false,
+              "is_parseable": true
+            }
+          ],
+          "has_any_price": true
+        }
+      ],
+      "pricing_line_count": 1,
+      "resolved_pricing_line_count": 1,
+      "unparseable_pricing_line_count": 0,
+      "has_any_price": true,
+      "comparable_price": {
+        "unit": "usd_per_image",
+        "usd": 0.01,
+        "basis": "plain_output_image_rate",
+        "basis_sku": "output_image/image"
+      },
+      "usd_per_image_by_variant": {
+        "default": 0.01
+      },
+      "usd_per_megapixel_by_variant": {},
+      "usd_per_token_by_variant": {},
+      "providers_without_pricing": [],
+      "raw_endpoints_payload": {
+        "id": "recraft/remove-background",
+        "endpoints": [
+          {
+            "provider_name": "Recraft",
+            "provider_slug": "recraft",
+            "provider_tag": "recraft",
+            "supported_parameters": {
+              "n": {
+                "type": "range",
+                "min": 1,
+                "max": 1
+              },
+              "input_references": {
+                "type": "range",
+                "min": 1,
+                "max": 1,
+                "min_edge": 256
+              }
+            },
+            "input_image_role": "edit",
+            "allowed_passthrough_parameters": [],
+            "supports_streaming": false,
+            "pricing": [
+              {
+                "billable": "output_image",
+                "unit": "image",
+                "cost_usd": 0.01
+              }
+            ],
+            "input_modalities": [
+              {
+                "type": "image",
+                "supported_inputs": {
+                  "references": {
+                    "type": "integer",
+                    "min": 1,
+                    "max": 1
+                  }
+                }
+              }
+            ],
+            "output_modalities": [
+              {
+                "type": "image",
+                "supported_parameters": {
+                  "n": {
+                    "type": "integer",
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "streaming": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "raw_source": "openrouter:/api/v1/images/models",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
+    "raw": {
+      "id": "recraft/remove-background",
+      "name": "Recraft: Remove Background",
+      "description": "Recraft Remove Background is Recraft's image tool that removes the background from a photo or illustration and returns the subject on a transparent background. It takes one input image (PNG,...",
+      "created": 1796372280,
+      "architecture": {
+        "input_modalities": [
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 1,
+          "max": 1,
+          "min_edge": 256
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/recraft/remove-background/endpoints"
     }
   },
   {
@@ -782,7 +1520,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v2",
       "name": "Recraft: Recraft V2",
@@ -961,7 +1699,7 @@
     "has_any_price": true,
     "has_valid_pricing": true,
     "pricing_unit": "usd_per_image",
-    "comparable_price": 0.0075,
+    "comparable_price": 0.01125,
     "comparable_price_basis": "cheapest_variant_tier",
     "pricing": {
       "skus": [],
@@ -1004,8 +1742,8 @@
               "unit": "image",
               "unit_family": "usd_per_image",
               "variant": "low_1k",
-              "raw_cost_usd": 0.0075,
-              "usd_amount": 0.0075,
+              "raw_cost_usd": 0.01125,
+              "usd_amount": 0.01125,
               "is_negative": false,
               "is_parseable": true
             },
@@ -1014,8 +1752,8 @@
               "unit": "image",
               "unit_family": "usd_per_image",
               "variant": "low_1.5k",
-              "raw_cost_usd": 0.012,
-              "usd_amount": 0.012,
+              "raw_cost_usd": 0.018,
+              "usd_amount": 0.018,
               "is_negative": false,
               "is_parseable": true
             },
@@ -1024,66 +1762,6 @@
               "unit": "image",
               "unit_family": "usd_per_image",
               "variant": "low_2k",
-              "raw_cost_usd": 0.02,
-              "usd_amount": 0.02,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "low_2.5k",
-              "raw_cost_usd": 0.033,
-              "usd_amount": 0.033,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "low_3.5k",
-              "raw_cost_usd": 0.0445,
-              "usd_amount": 0.0445,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "low_4k",
-              "raw_cost_usd": 0.055,
-              "usd_amount": 0.055,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "high_1k",
-              "raw_cost_usd": 0.015,
-              "usd_amount": 0.015,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "high_1.5k",
-              "raw_cost_usd": 0.021,
-              "usd_amount": 0.021,
-              "is_negative": false,
-              "is_parseable": true
-            },
-            {
-              "billable": "output_image",
-              "unit": "image",
-              "unit_family": "usd_per_image",
-              "variant": "high_2k",
               "raw_cost_usd": 0.03,
               "usd_amount": 0.03,
               "is_negative": false,
@@ -1093,9 +1771,69 @@
               "billable": "output_image",
               "unit": "image",
               "unit_family": "usd_per_image",
+              "variant": "low_2.5k",
+              "raw_cost_usd": 0.0495,
+              "usd_amount": 0.0495,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "low_3.5k",
+              "raw_cost_usd": 0.06675,
+              "usd_amount": 0.06675,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "low_4k",
+              "raw_cost_usd": 0.0825,
+              "usd_amount": 0.0825,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "high_1k",
+              "raw_cost_usd": 0.0225,
+              "usd_amount": 0.0225,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "high_1.5k",
+              "raw_cost_usd": 0.0315,
+              "usd_amount": 0.0315,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "high_2k",
+              "raw_cost_usd": 0.045,
+              "usd_amount": 0.045,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
               "variant": "high_2.5k",
-              "raw_cost_usd": 0.065,
-              "usd_amount": 0.065,
+              "raw_cost_usd": 0.0975,
+              "usd_amount": 0.0975,
               "is_negative": false,
               "is_parseable": true
             },
@@ -1104,8 +1842,8 @@
               "unit": "image",
               "unit_family": "usd_per_image",
               "variant": "high_3.5k",
-              "raw_cost_usd": 0.1015,
-              "usd_amount": 0.1015,
+              "raw_cost_usd": 0.15225,
+              "usd_amount": 0.15225,
               "is_negative": false,
               "is_parseable": true
             },
@@ -1114,8 +1852,8 @@
               "unit": "image",
               "unit_family": "usd_per_image",
               "variant": "high_4k",
-              "raw_cost_usd": 0.14,
-              "usd_amount": 0.14,
+              "raw_cost_usd": 0.21,
+              "usd_amount": 0.21,
               "is_negative": false,
               "is_parseable": true
             }
@@ -1129,23 +1867,23 @@
       "has_any_price": true,
       "comparable_price": {
         "unit": "usd_per_image",
-        "usd": 0.0075,
+        "usd": 0.01125,
         "basis": "cheapest_variant_tier",
         "basis_sku": "output_image/image@low_1k"
       },
       "usd_per_image_by_variant": {
-        "low_1k": 0.0075,
-        "low_1.5k": 0.012,
-        "low_2k": 0.02,
-        "low_2.5k": 0.033,
-        "low_3.5k": 0.0445,
-        "low_4k": 0.055,
-        "high_1k": 0.015,
-        "high_1.5k": 0.021,
-        "high_2k": 0.03,
-        "high_2.5k": 0.065,
-        "high_3.5k": 0.1015,
-        "high_4k": 0.14
+        "low_1k": 0.01125,
+        "low_1.5k": 0.018,
+        "low_2k": 0.03,
+        "low_2.5k": 0.0495,
+        "low_3.5k": 0.06675,
+        "low_4k": 0.0825,
+        "high_1k": 0.0225,
+        "high_1.5k": 0.0315,
+        "high_2k": 0.045,
+        "high_2.5k": 0.0975,
+        "high_3.5k": 0.15225,
+        "high_4k": 0.21
       },
       "usd_per_megapixel_by_variant": {},
       "usd_per_token_by_variant": {},
@@ -1230,73 +1968,73 @@
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.0075,
+                "cost_usd": 0.01125,
                 "variant": "low_1k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.012,
+                "cost_usd": 0.018,
                 "variant": "low_1.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.02,
+                "cost_usd": 0.03,
                 "variant": "low_2k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.033,
+                "cost_usd": 0.0495,
                 "variant": "low_2.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.0445,
+                "cost_usd": 0.06675,
                 "variant": "low_3.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.055,
+                "cost_usd": 0.0825,
                 "variant": "low_4k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.015,
+                "cost_usd": 0.0225,
                 "variant": "high_1k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.021,
+                "cost_usd": 0.0315,
                 "variant": "high_1.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.03,
+                "cost_usd": 0.045,
                 "variant": "high_2k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.065,
+                "cost_usd": 0.0975,
                 "variant": "high_2.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.1015,
+                "cost_usd": 0.15225,
                 "variant": "high_3.5k"
               },
               {
                 "billable": "output_image",
                 "unit": "image",
-                "cost_usd": 0.14,
+                "cost_usd": 0.21,
                 "variant": "high_4k"
               }
             ],
@@ -1379,7 +2117,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-1-image",
       "name": "Black Forest Labs: FLUX 3.1 Image",
@@ -1804,7 +2542,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.7-flash",
       "name": "Microsoft AI: MAI-Image-2.7 Flash",
@@ -2175,7 +2913,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.7",
       "name": "Microsoft AI: MAI-Image-2.7",
@@ -2484,7 +3222,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-flash-v2",
       "name": "Recraft: Recraft V4.1 Flash V2",
@@ -2716,7 +3454,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "tencent/hy-world-2.1-panorama",
       "name": "Tencent: HY-World 2.1 Panorama",
@@ -2915,6 +3653,16 @@
               "is_parseable": true
             },
             {
+              "billable": "output_image",
+              "unit": "image",
+              "unit_family": "usd_per_image",
+              "variant": "ultra_high_resolution",
+              "raw_cost_usd": 0.079,
+              "usd_amount": 0.079,
+              "is_negative": false,
+              "is_parseable": true
+            },
+            {
               "billable": "input_image",
               "unit": "image",
               "unit_family": "usd_per_image",
@@ -2928,8 +3676,8 @@
           "has_any_price": true
         }
       ],
-      "pricing_line_count": 3,
-      "resolved_pricing_line_count": 3,
+      "pricing_line_count": 4,
+      "resolved_pricing_line_count": 4,
       "unparseable_pricing_line_count": 0,
       "has_any_price": true,
       "comparable_price": {
@@ -2940,7 +3688,8 @@
       },
       "usd_per_image_by_variant": {
         "default": 0.02,
-        "high_resolution": 0.035
+        "high_resolution": 0.035,
+        "ultra_high_resolution": 0.079
       },
       "usd_per_megapixel_by_variant": {},
       "usd_per_token_by_variant": {},
@@ -3029,6 +3778,12 @@
                 "variant": "high_resolution"
               },
               {
+                "billable": "output_image",
+                "unit": "image",
+                "cost_usd": 0.079,
+                "variant": "ultra_high_resolution"
+              },
+              {
                 "billable": "input_image",
                 "unit": "image",
                 "cost_usd": 0.008
@@ -3113,7 +3868,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-5",
       "name": "ByteDance Seed: Seedream 5.5",
@@ -3620,7 +4375,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "minimax/minimax-h3-image-highspeed",
       "name": "MiniMax: MiniMax H3 Image Highspeed",
@@ -4131,7 +4886,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "minimax/minimax-h3-image",
       "name": "MiniMax: MiniMax H3 Image",
@@ -4659,7 +5414,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-image-2.6-sunburst",
       "name": "OpenAI: GPT Image 2.6 Sunburst",
@@ -5197,7 +5952,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-image-2.6-flare",
       "name": "OpenAI: GPT Image 2.6 Flare",
@@ -5707,7 +6462,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.6-pro",
       "name": "Sourceful: Riverflow V2.6 Pro",
@@ -6153,7 +6908,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "qwen/qwen-image-2.1-turbo",
       "name": "Qwen: Qwen Image 2.1 Turbo",
@@ -6573,7 +7328,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "qwen/qwen-image-2.1-pro",
       "name": "Qwen: Qwen Image 2.1 Pro",
@@ -6997,7 +7752,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "krea/k3-edit",
       "name": "Krea: K3 Edit",
@@ -7470,7 +8225,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-image-klein",
       "name": "Black Forest Labs: FLUX 3 Image Klein",
@@ -8007,7 +8762,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-nano-banana-2.1",
       "name": "Google: Nano Banana 2.1",
@@ -8389,7 +9144,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "tencent/hy-image-v3.5-preview",
       "name": "Tencent: Hy Image 3.5 Preview",
@@ -8839,7 +9594,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-flash",
       "name": "ByteDance Seed: Seedream 5.0 Flash",
@@ -9342,7 +10097,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux-3-image",
       "name": "Black Forest Labs: FLUX 3 Image",
@@ -9675,7 +10430,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-flash",
       "name": "Recraft: Recraft V4.1 Flash",
@@ -10120,7 +10875,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-image-2.5-sunburst",
       "name": "OpenAI: GPT Image 2.5 Sunburst",
@@ -10651,7 +11406,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-image-2.5-flare",
       "name": "OpenAI: GPT Image 2.5 Flare",
@@ -11065,7 +11820,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.6",
       "name": "Microsoft AI: MAI-Image-2.6",
@@ -11401,7 +12156,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "microsoft/mai-image-2.6-flash",
       "name": "Microsoft AI: MAI-Image-2.6 Flash",
@@ -11790,7 +12545,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "meta/muse-image",
       "name": "Meta: Muse Image",
@@ -12185,7 +12940,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-pro",
       "name": "Recraft: Recraft V4 Styles Pro",
@@ -12553,7 +13308,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-vector",
       "name": "Recraft: Recraft V4 Styles Vector",
@@ -12933,7 +13688,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles-pro-vector",
       "name": "Recraft: Recraft V4 Styles Pro Vector",
@@ -13295,7 +14050,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-styles",
       "name": "Recraft: Recraft V4 Styles",
@@ -13702,7 +14457,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-lite",
       "name": "ByteDance Seed: Seedream 5.0 Lite",
@@ -14198,7 +14953,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-5-0-pro",
       "name": "ByteDance Seed: Seedream 5.0 Pro",
@@ -14708,7 +15463,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "x-ai/grok-imagine-image-2.0",
       "name": "xAI: Grok Imagine Image 2.0",
@@ -15134,7 +15889,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "qwen/qwen-image-3-pro",
       "name": "Qwen: Qwen Image 3 Pro",
@@ -15544,7 +16299,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "qwen/qwen-image-3",
       "name": "Qwen: Qwen Image 3",
@@ -15943,7 +16698,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "krea/krea-2-large",
       "name": "Krea: Krea 2 Large",
@@ -16322,7 +17077,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "krea/krea-2-medium",
       "name": "Krea: Krea 2 Medium",
@@ -16701,7 +17456,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "krea/krea-2-medium-turbo",
       "name": "Krea: Krea 2 Medium Turbo",
@@ -17184,7 +17939,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-lite-image",
       "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
@@ -17653,7 +18408,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-image-2",
       "name": "OpenAI: GPT Image 2",
@@ -18213,7 +18968,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-image",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
@@ -18737,7 +19492,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-3-pro-image",
       "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
@@ -19173,7 +19928,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.5-pro",
       "name": "Sourceful: Riverflow V2.5 Pro",
@@ -19612,7 +20367,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2.5-fast",
       "name": "Sourceful: Riverflow V2.5 Fast",
@@ -19998,7 +20753,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-pro-vector",
       "name": "Recraft: Recraft V4.1 Pro Vector",
@@ -20361,7 +21116,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-vector",
       "name": "Recraft: Recraft V4.1 Vector",
@@ -20706,7 +21461,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-utility-pro",
       "name": "Recraft: Recraft V4.1 Utility Pro",
@@ -21039,7 +21794,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-utility",
       "name": "Recraft: Recraft V4.1 Utility",
@@ -21372,7 +22127,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1-pro",
       "name": "Recraft: Recraft V4.1 Pro",
@@ -21705,7 +22460,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4.1",
       "name": "Recraft: Recraft V4.1",
@@ -22056,7 +22811,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-pro-vector",
       "name": "Recraft: Recraft V4 Pro Vector",
@@ -22419,7 +23174,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-vector",
       "name": "Recraft: Recraft V4 Vector",
@@ -22764,7 +23519,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4-pro",
       "name": "Recraft: Recraft V4 Pro",
@@ -23097,7 +23852,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v4",
       "name": "Recraft: Recraft V4",
@@ -23430,7 +24185,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "recraft/recraft-v3",
       "name": "Recraft: Recraft V3",
@@ -23860,7 +24615,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "openai/gpt-5.4-image-2",
       "name": "OpenAI: GPT-5.4 Image 2",
@@ -24279,7 +25034,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-3.1-flash-image-preview",
       "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
@@ -24707,7 +25462,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2-pro",
       "name": "Sourceful: Riverflow V2 Pro",
@@ -25105,7 +25860,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "sourceful/riverflow-v2-fast",
       "name": "Sourceful: Riverflow V2 Fast",
@@ -25639,7 +26394,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-klein-4b",
       "name": "Black Forest Labs: FLUX.2 Klein 4B",
@@ -26053,7 +26808,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "bytedance-seed/seedream-4.5",
       "name": "ByteDance Seed: Seedream 4.5",
@@ -26440,7 +27195,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-max",
       "name": "Black Forest Labs: FLUX.2 Max",
@@ -26822,7 +27577,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-flex",
       "name": "Black Forest Labs: FLUX.2 Flex",
@@ -27192,7 +27947,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "black-forest-labs/flux.2-pro",
       "name": "Black Forest Labs: FLUX.2 Pro",
@@ -27709,7 +28464,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-3-pro-image-preview",
       "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
@@ -28059,7 +28814,7 @@
       }
     },
     "raw_source": "openrouter:/api/v1/images/models",
-    "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+    "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
     "raw": {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",

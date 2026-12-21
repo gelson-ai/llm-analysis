@@ -1,15 +1,15 @@
 {
-  "retrieved_at": "2026-12-14T11:46:10.239367+00:00",
+  "retrieved_at": "2026-12-21T03:21:05.030154+00:00",
   "model_inventory": {
     "image": {
-      "total_models": 67,
-      "models_with_resolved_price": 67,
+      "total_models": 69,
+      "models_with_resolved_price": 69,
       "models_without_resolved_price": 0,
       "price_resolution_rate": 100.0,
-      "models_with_any_price_data": 67,
+      "models_with_any_price_data": 69,
       "models_with_price_data_but_no_comparable_rate": 0,
       "models_with_design_arena": 12,
-      "models_without_design_arena": 55,
+      "models_without_design_arena": 57,
       "unit_families_present": [],
       "comparable_price_units_used": [
         "usd_per_image",
@@ -25,19 +25,19 @@
       "comparable_price_range": {
         "min": 1.6e-06,
         "max": 0.3,
-        "count": 67
+        "count": 69
       },
       "provider_count": 13
     },
     "video": {
-      "total_models": 33,
-      "models_with_resolved_price": 27,
-      "models_without_resolved_price": 6,
-      "price_resolution_rate": 81.82,
-      "models_with_any_price_data": 33,
-      "models_with_price_data_but_no_comparable_rate": 6,
+      "total_models": 35,
+      "models_with_resolved_price": 28,
+      "models_without_resolved_price": 7,
+      "price_resolution_rate": 80.0,
+      "models_with_any_price_data": 35,
+      "models_with_price_data_but_no_comparable_rate": 7,
       "models_with_design_arena": 0,
-      "models_without_design_arena": 33,
+      "models_without_design_arena": 35,
       "unit_families_present": [
         "cents_per_generation",
         "cents_per_image",
@@ -59,28 +59,28 @@
       "comparable_price_range": {
         "min": 0.01,
         "max": 0.28,
-        "count": 27
+        "count": 28
       },
-      "provider_count": 9
+      "provider_count": 10
     },
-    "total_models": 100,
-    "total_with_resolved_price": 94,
+    "total_models": 104,
+    "total_with_resolved_price": 97,
     "total_with_design_arena": 12
   },
   "image_endpoint_pricing": {
     "enabled": true,
-    "requested": 67,
-    "succeeded": 67,
+    "requested": 69,
+    "succeeded": 69,
     "failed": 0,
     "failed_model_ids": [],
-    "models_with_any_price_from_endpoints": 67,
+    "models_with_any_price_from_endpoints": 69,
     "models_with_no_price_from_endpoints": [],
     "delay_seconds_between_requests": 0.25
   },
   "image_inventory_cross_check": {
-    "dedicated_image_catalog": 67,
-    "filtered_generic_catalog": 77,
-    "in_both": 67,
+    "dedicated_image_catalog": 69,
+    "filtered_generic_catalog": 79,
+    "in_both": 69,
     "only_in_dedicated_catalog": [],
     "only_in_filtered_catalog": [
       "google/gemini-3.1-flash-lite-image:batch",
@@ -101,28 +101,28 @@
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 12,
-      "percentage_of_media_inventory": 12.0
+      "percentage_of_media_inventory": 11.54
     },
     {
       "benchmark_name": "Design Arena: models/graphicdesign",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 9,
-      "percentage_of_media_inventory": 9.0
+      "percentage_of_media_inventory": 8.65
     },
     {
       "benchmark_name": "Design Arena: models/imageediting",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 9,
-      "percentage_of_media_inventory": 9.0
+      "percentage_of_media_inventory": 8.65
     },
     {
       "benchmark_name": "Design Arena: models/logo",
       "benchmark_source": "Design Arena",
       "source_endpoint": "/api/v1/models?output_modalities=image",
       "number_of_models": 9,
-      "percentage_of_media_inventory": 9.0
+      "percentage_of_media_inventory": 8.65
     }
   ],
   "prompt_benchmark_coverage": {
@@ -134,43 +134,43 @@
       {
         "page": "/benchmarks/media/images/portraits",
         "reason": "no_judged_checks",
-        "row_blocks": 135
+        "row_blocks": 137
       }
     ],
     "pages_skipped_count": 1,
     "prompt_page_count": 27,
-    "rows": 1122,
+    "rows": 1159,
     "rows_per_prompt": {
-      "full-glass": 53,
-      "closed-umbrellas": 53,
-      "three-fingers": 53,
-      "cards-dice": 53,
-      "long-exact-string": 53,
-      "multiple-languages": 53,
-      "occlusion": 53,
-      "mirror": 53,
-      "plain-zebra": 53,
-      "times-square": 53,
-      "minimal-diff": 55,
-      "object-removal": 55,
-      "person-removal": 55,
-      "product-placement": 55,
-      "composite-refs": 46,
-      "traffic-light": 28,
-      "five-candles": 28,
-      "wrong-way-escalator": 28,
-      "frozen-crowd": 28,
-      "sign-stays-readable": 28,
-      "glass-of-water": 28,
-      "domino-run": 28,
-      "mirror-walk": 28,
-      "behind-the-pillar": 28,
-      "steaming-mug": 27,
-      "walk-out": 19,
-      "continuous-shot": 28
+      "full-glass": 54,
+      "closed-umbrellas": 54,
+      "three-fingers": 54,
+      "cards-dice": 54,
+      "long-exact-string": 54,
+      "multiple-languages": 54,
+      "occlusion": 54,
+      "mirror": 54,
+      "plain-zebra": 54,
+      "times-square": 54,
+      "minimal-diff": 56,
+      "object-removal": 56,
+      "person-removal": 56,
+      "product-placement": 56,
+      "composite-refs": 47,
+      "traffic-light": 30,
+      "five-candles": 30,
+      "wrong-way-escalator": 30,
+      "frozen-crowd": 30,
+      "sign-stays-readable": 30,
+      "glass-of-water": 30,
+      "domino-run": 30,
+      "mirror-walk": 30,
+      "behind-the-pillar": 30,
+      "steaming-mug": 28,
+      "walk-out": 20,
+      "continuous-shot": 30
     },
-    "distinct_models_in_benchmarks": 84,
-    "models_matched_to_inventory": 70,
+    "distinct_models_in_benchmarks": 87,
+    "models_matched_to_inventory": 73,
     "models_unmatched": 14,
     "unmatched_model_slugs": [
       "alibaba/wan-2.6-20260327",
@@ -191,7 +191,7 @@
     "rows_missing_cost": 0,
     "rows_missing_generation_time": 0,
     "correctness_extraction_sources": {
-      "aria-label": 1122
+      "aria-label": 1159
     },
     "conflicting_row_values": 0,
     "note": "Correctness is the count of judged checks passed for ONE prompt, not a global score - pass rates are only comparable within the same prompt_slug. Cost and generation_seconds are the observed values for that single generation."
@@ -240,6 +240,8 @@
       "duration_seconds_1080p",
       "duration_seconds_2k",
       "duration_seconds_480p",
+      "duration_seconds_4k",
+      "duration_seconds_4k_hdr",
       "duration_seconds_720p",
       "duration_seconds_768p",
       "duration_seconds_with_audio",
@@ -251,6 +253,7 @@
       "duration_seconds_without_audio_720p",
       "input_video_seconds_1080p",
       "input_video_seconds_480p",
+      "input_video_seconds_4k",
       "input_video_seconds_720p",
       "long_duration_seconds_1080p",
       "long_duration_seconds_2k",
@@ -266,6 +269,8 @@
       "reference_duration_seconds_768p",
       "reference_images",
       "reference_input_images",
+      "video_input_seconds",
+      "video_output_seconds_720p",
       "video_tokens",
       "video_tokens_1080p",
       "video_tokens_1080p_with_video_input",

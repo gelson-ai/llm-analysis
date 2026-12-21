@@ -1,6 +1,171 @@
 {
   "data": [
     {
+      "id": "meta/muse-image-2",
+      "name": "Meta: Muse Image 2",
+      "description": "Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language...",
+      "created": 1797460676,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "resolution": {
+          "type": "enum",
+          "values": [
+            "512",
+            "768",
+            "1K",
+            "1.5K",
+            "2K",
+            "2.5K",
+            "3.5K",
+            "4K"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "1:2",
+            "1:3",
+            "1:4",
+            "2:1",
+            "2:3",
+            "3:1",
+            "2.35:1",
+            "3:2",
+            "3:4",
+            "4:1",
+            "4:3",
+            "4:5",
+            "5:2",
+            "5:4",
+            "5:7",
+            "7:5",
+            "9:16",
+            "16:9",
+            "9:19.5",
+            "19.5:9",
+            "9:20",
+            "20:9",
+            "9:21",
+            "21:9"
+          ]
+        },
+        "output_format": {
+          "type": "enum",
+          "values": [
+            "png",
+            "jpeg",
+            "webp"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 10
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 10
+        },
+        "size": {
+          "type": "boolean"
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "768",
+                "1K",
+                "1.5K",
+                "2K",
+                "2.5K",
+                "3.5K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 10
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/meta/muse-image-2/endpoints"
+    },
+    {
       "id": "google/gemini-nano-banana-3",
       "name": "Google: Nano Banana 3",
       "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
@@ -129,6 +294,60 @@
         }
       ],
       "endpoints": "/api/v1/images/models/google/gemini-nano-banana-3/endpoints"
+    },
+    {
+      "id": "recraft/remove-background",
+      "name": "Recraft: Remove Background",
+      "description": "Recraft Remove Background is Recraft's image tool that removes the background from a photo or illustration and returns the subject on a transparent background. It takes one input image (PNG,...",
+      "created": 1796372280,
+      "architecture": {
+        "input_modalities": [
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 1,
+          "max": 1,
+          "min_edge": 256
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/recraft/remove-background/endpoints"
     },
     {
       "id": "recraft/recraft-v2",

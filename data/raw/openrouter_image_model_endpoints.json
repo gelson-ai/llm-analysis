@@ -1,4 +1,179 @@
 {
+  "meta/muse-image-2": {
+    "endpoint": "https://openrouter.ai/api/v1/images/models/meta/muse-image-2/endpoints",
+    "status_code": 200,
+    "ok": true,
+    "error": null,
+    "attempts": 1,
+    "payload": {
+      "id": "meta/muse-image-2",
+      "endpoints": [
+        {
+          "provider_name": "Meta",
+          "provider_slug": "meta",
+          "provider_tag": "meta",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "512",
+                "768",
+                "1K",
+                "1.5K",
+                "2K",
+                "2.5K",
+                "3.5K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "1:2",
+                "1:3",
+                "1:4",
+                "2:1",
+                "2:3",
+                "3:1",
+                "2.35:1",
+                "3:2",
+                "3:4",
+                "4:1",
+                "4:3",
+                "4:5",
+                "5:2",
+                "5:4",
+                "5:7",
+                "7:5",
+                "9:16",
+                "16:9",
+                "9:19.5",
+                "19.5:9",
+                "9:20",
+                "20:9",
+                "9:21",
+                "21:9"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 10
+            },
+            "input_references": {
+              "type": "range",
+              "min": 0,
+              "max": 10
+            },
+            "size": {
+              "type": "boolean"
+            }
+          },
+          "input_image_role": "edit",
+          "allowed_passthrough_parameters": [],
+          "supports_streaming": false,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.01
+            }
+          ],
+          "input_modalities": [
+            {
+              "type": "text"
+            },
+            {
+              "type": "image",
+              "supported_inputs": {
+                "references": {
+                  "type": "integer",
+                  "min": 0,
+                  "max": 10
+                }
+              }
+            }
+          ],
+          "output_modalities": [
+            {
+              "type": "image",
+              "supported_parameters": {
+                "resolution": {
+                  "type": "enum",
+                  "values": [
+                    "512",
+                    "768",
+                    "1K",
+                    "1.5K",
+                    "2K",
+                    "2.5K",
+                    "3.5K",
+                    "4K"
+                  ]
+                },
+                "aspect_ratio": {
+                  "type": "enum",
+                  "values": [
+                    "1:1",
+                    "1:2",
+                    "1:3",
+                    "1:4",
+                    "2:1",
+                    "2:3",
+                    "3:1",
+                    "2.35:1",
+                    "3:2",
+                    "3:4",
+                    "4:1",
+                    "4:3",
+                    "4:5",
+                    "5:2",
+                    "5:4",
+                    "5:7",
+                    "7:5",
+                    "9:16",
+                    "16:9",
+                    "9:19.5",
+                    "19.5:9",
+                    "9:20",
+                    "20:9",
+                    "9:21",
+                    "21:9"
+                  ]
+                },
+                "output_format": {
+                  "type": "enum",
+                  "values": [
+                    "png",
+                    "jpeg",
+                    "webp"
+                  ]
+                },
+                "n": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 10
+                },
+                "size": {
+                  "type": "unknown"
+                }
+              },
+              "streaming": false
+            }
+          ]
+        }
+      ]
+    }
+  },
   "google/gemini-nano-banana-3": {
     "endpoint": "https://openrouter.ai/api/v1/images/models/google/gemini-nano-banana-3/endpoints",
     "status_code": 200,
@@ -267,6 +442,71 @@
       ]
     }
   },
+  "recraft/remove-background": {
+    "endpoint": "https://openrouter.ai/api/v1/images/models/recraft/remove-background/endpoints",
+    "status_code": 200,
+    "ok": true,
+    "error": null,
+    "attempts": 1,
+    "payload": {
+      "id": "recraft/remove-background",
+      "endpoints": [
+        {
+          "provider_name": "Recraft",
+          "provider_slug": "recraft",
+          "provider_tag": "recraft",
+          "supported_parameters": {
+            "n": {
+              "type": "range",
+              "min": 1,
+              "max": 1
+            },
+            "input_references": {
+              "type": "range",
+              "min": 1,
+              "max": 1,
+              "min_edge": 256
+            }
+          },
+          "input_image_role": "edit",
+          "allowed_passthrough_parameters": [],
+          "supports_streaming": false,
+          "pricing": [
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.01
+            }
+          ],
+          "input_modalities": [
+            {
+              "type": "image",
+              "supported_inputs": {
+                "references": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            }
+          ],
+          "output_modalities": [
+            {
+              "type": "image",
+              "supported_parameters": {
+                "n": {
+                  "type": "integer",
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "streaming": false
+            }
+          ]
+        }
+      ]
+    }
+  },
   "recraft/recraft-v2": {
     "endpoint": "https://openrouter.ai/api/v1/images/models/recraft/recraft-v2/endpoints",
     "status_code": 200,
@@ -441,73 +681,73 @@
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.0075,
+              "cost_usd": 0.01125,
               "variant": "low_1k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.012,
+              "cost_usd": 0.018,
               "variant": "low_1.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.02,
+              "cost_usd": 0.03,
               "variant": "low_2k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.033,
+              "cost_usd": 0.0495,
               "variant": "low_2.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.0445,
+              "cost_usd": 0.06675,
               "variant": "low_3.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.055,
+              "cost_usd": 0.0825,
               "variant": "low_4k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.015,
+              "cost_usd": 0.0225,
               "variant": "high_1k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.021,
+              "cost_usd": 0.0315,
               "variant": "high_1.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.03,
+              "cost_usd": 0.045,
               "variant": "high_2k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.065,
+              "cost_usd": 0.0975,
               "variant": "high_2.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.1015,
+              "cost_usd": 0.15225,
               "variant": "high_3.5k"
             },
             {
               "billable": "output_image",
               "unit": "image",
-              "cost_usd": 0.14,
+              "cost_usd": 0.21,
               "variant": "high_4k"
             }
           ],
@@ -1053,6 +1293,12 @@
               "unit": "image",
               "cost_usd": 0.035,
               "variant": "high_resolution"
+            },
+            {
+              "billable": "output_image",
+              "unit": "image",
+              "cost_usd": 0.079,
+              "variant": "ultra_high_resolution"
             },
             {
               "billable": "input_image",
