@@ -7,26 +7,26 @@
     {
       "severity": "info",
       "issue": "no_pricing_skus",
-      "count": 69,
-      "detail": "69 media model(s) publish no pricing_skus at all (expected for every image model - image pricing lives in the per-model endpoints record instead; sample: ['meta/muse-image-2', 'google/gemini-nano-banana-3', 'recraft/remove-background', 'recraft/recraft-v2', 'black-forest-labs/flux-3-1-image', 'microsoft/mai-image-2.7-flash', 'microsoft/mai-image-2.7', 'recraft/recraft-v4.1-flash-v2', 'tencent/hy-world-2.1-panorama', 'bytedance-seed/seedream-5-5'])"
+      "count": 70,
+      "detail": "70 media model(s) publish no pricing_skus at all (expected for every image model - image pricing lives in the per-model endpoints record instead; sample: ['sourceful/riverflow-v2.7-pro', 'meta/muse-image-2', 'google/gemini-nano-banana-3', 'recraft/remove-background', 'recraft/recraft-v2', 'black-forest-labs/flux-3-1-image', 'microsoft/mai-image-2.7-flash', 'microsoft/mai-image-2.7', 'recraft/recraft-v4.1-flash-v2', 'tencent/hy-world-2.1-panorama'])"
     },
     {
       "severity": "info",
       "issue": "price_data_without_comparable_rate",
-      "count": 7,
-      "detail": "7 media model(s) publish a price but not in a unit that can be compared across models (e.g. priced only per video token, per megapixel-second, or with a per-generation minimum): ['bytedance/seedance-2.6', 'bytedance/seedance-2.5-flash', 'black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.0-mini', 'bytedance/seedance-2.5', 'bytedance/seedance-2.0-fast', 'bytedance/seedance-2.0']. They are NOT unpriced - see 'has_any_price' vs 'has_valid_pricing' on each record."
+      "count": 8,
+      "detail": "8 media model(s) publish a price but not in a unit that can be compared across models (e.g. priced only per video token, per megapixel-second, or with a per-generation minimum): ['black-forest-labs/flux-video-upscale', 'bytedance/seedance-2.6-flash', 'bytedance/seedance-2.6', 'bytedance/seedance-2.5-flash', 'bytedance/seedance-2.0-mini', 'bytedance/seedance-2.5', 'bytedance/seedance-2.0', 'bytedance/seedance-2.0-fast']. They are NOT unpriced - see 'has_any_price' vs 'has_valid_pricing' on each record."
     },
     {
       "severity": "info",
       "issue": "prompt_benchmarks_collected",
-      "count": 1159,
-      "detail": "1159 prompt-benchmark row(s) parsed from 28 page(s); 73 distinct model(s) matched to the catalog. Correctness values are per-prompt judged pass counts, not a global score."
+      "count": 1366,
+      "detail": "1366 prompt-benchmark row(s) parsed from 28 page(s); 91 distinct model(s) matched to the catalog. Correctness values are per-prompt judged pass counts, not a global score."
     },
     {
       "severity": "info",
       "issue": "prompt_benchmark_page_skipped",
       "count": 1,
-      "detail": "/benchmarks/media/images/portraits was skipped: no_judged_checks. The page publishes 137 result-row block(s) of generated assets but no judged pass count anywhere, so there is nothing to score. Its rows are excluded from both the pass-rate and the cost averages, which keeps this dataset's rule that price and performance come from the same rows."
+      "detail": "/benchmarks/media/images/portraits was skipped: no_judged_checks. The page publishes 139 result-row block(s) of generated assets but no judged pass count anywhere, so there is nothing to score. Its rows are excluded from both the pass-rate and the cost averages, which keeps this dataset's rule that price and performance come from the same rows."
     },
     {
       "severity": "warning",
@@ -37,20 +37,20 @@
     {
       "severity": "info",
       "issue": "design_arena_collected",
-      "count": 39,
-      "detail": "39 Design Arena row(s) collected for 12 media model(s), by source: {'/api/v1/models?output_modalities=image': 39}. Rows come from the generic catalog filtered by output modality, not from the dedicated image/video endpoints."
+      "count": 41,
+      "detail": "41 Design Arena row(s) collected for 13 media model(s), by source: {'/api/v1/models?output_modalities=image': 41}. Rows come from the generic catalog filtered by output modality, not from the dedicated image/video endpoints."
     },
     {
       "severity": "info",
       "issue": "architecture_synthesized",
-      "count": 35,
-      "detail": "35 media model(s) had no `architecture` block in the API response (expected for video models), so output modality was derived from the catalog they came from and `architecture.synthesized` is set on those records."
+      "count": 37,
+      "detail": "37 media model(s) had no `architecture` block in the API response (expected for video models), so output modality was derived from the catalog they came from and `architecture.synthesized` is set on those records."
     },
     {
       "severity": "info",
       "issue": "unit_conversion_applied",
-      "count": 32,
-      "detail": "32 cent-denominated SKU key(s) were converted to USD by dividing by 100: ['cents_per_image_input', 'cents_per_megapixel_second_creative', 'cents_per_megapixel_second_precise', 'cents_per_second_output', 'cents_per_second_output_1080p', 'cents_per_second_output_2k', 'cents_per_second_output_4k', 'cents_per_second_output_720p', 'cents_per_second_output_high_1080p', 'cents_per_second_output_high_2k', 'cents_per_second_output_high_4k', 'cents_per_second_output_high_720p', 'cents_per_second_output_low_1080p', 'cents_per_second_output_low_2k', 'cents_per_second_output_low_4k', 'cents_per_second_output_low_720p', 'cents_per_second_reference_high_1080p', 'cents_per_second_reference_high_2k', 'cents_per_second_reference_high_4k', 'cents_per_second_reference_high_720p', 'cents_per_second_reference_low_1080p', 'cents_per_second_reference_low_2k', 'cents_per_second_reference_low_4k', 'cents_per_second_reference_low_720p', 'cents_per_second_video_continuation_1080p', 'cents_per_second_video_continuation_2k', 'cents_per_second_video_continuation_4k', 'cents_per_second_video_continuation_720p', 'cents_per_video_output_second_1080p', 'cents_per_video_output_second_480p', 'cents_per_video_output_second_720p', 'minimum_cents_per_generation']"
+      "count": 33,
+      "detail": "33 cent-denominated SKU key(s) were converted to USD by dividing by 100: ['cents_per_image_input', 'cents_per_megapixel_second_creative', 'cents_per_megapixel_second_precise', 'cents_per_second_output', 'cents_per_second_output_1080p', 'cents_per_second_output_2k', 'cents_per_second_output_4k', 'cents_per_second_output_720p', 'cents_per_second_output_high_1080p', 'cents_per_second_output_high_2k', 'cents_per_second_output_high_4k', 'cents_per_second_output_high_720p', 'cents_per_second_output_low_1080p', 'cents_per_second_output_low_2k', 'cents_per_second_output_low_4k', 'cents_per_second_output_low_720p', 'cents_per_second_reference_high_1080p', 'cents_per_second_reference_high_2k', 'cents_per_second_reference_high_4k', 'cents_per_second_reference_high_720p', 'cents_per_second_reference_low_1080p', 'cents_per_second_reference_low_2k', 'cents_per_second_reference_low_4k', 'cents_per_second_reference_low_720p', 'cents_per_second_video_continuation_1080p', 'cents_per_second_video_continuation_2k', 'cents_per_second_video_continuation_4k', 'cents_per_second_video_continuation_720p', 'cents_per_video_output_second_1080p', 'cents_per_video_output_second_480p', 'cents_per_video_output_second_720p', 'cents_per_video_output_second_768p', 'minimum_cents_per_generation']"
     },
     {
       "severity": "info",
@@ -61,8 +61,8 @@
     {
       "severity": "warning",
       "issue": "model_id_index_collision",
-      "count": 7,
-      "detail": "Loosened identifiers collided across multiple media model IDs: {'openai/gpt-image-2.6-sunburst-20261104': ['openai/gpt-image-2.6-sunburst', 'openai/gpt-image-2.6-sunburst:batch'], 'openai/gpt-image-2.6-flare-20261104': ['openai/gpt-image-2.6-flare', 'openai/gpt-image-2.6-flare:batch'], 'google/gemini-nano-banana-2.1-20261006': ['google/gemini-nano-banana-2.1', 'google/gemini-nano-banana-2.1:batch'], 'openai/gpt-image-2.5-sunburst-20260908': ['openai/gpt-image-2.5-sunburst', 'openai/gpt-image-2.5-sunburst:batch'], 'openai/gpt-image-2.5-flare-20260908': ['openai/gpt-image-2.5-flare', 'openai/gpt-image-2.5-flare:batch'], 'x-ai/grok-imagine-image-2.0-20260811': ['x-ai/grok-imagine-image-2.0', 'x-ai/grok-imagine-image-2.0:batch'], 'google/gemini-3.1-flash-lite-image-20260630': ['google/gemini-3.1-flash-lite-image', 'google/gemini-3.1-flash-lite-image:batch']}"
+      "count": 8,
+      "detail": "Loosened identifiers collided across multiple media model IDs: {'google/gemini-nano-banana-3-20261208': ['google/gemini-nano-banana-3', 'google/gemini-nano-banana-3:batch'], 'openai/gpt-image-2.6-sunburst-20261104': ['openai/gpt-image-2.6-sunburst', 'openai/gpt-image-2.6-sunburst:batch'], 'openai/gpt-image-2.6-flare-20261104': ['openai/gpt-image-2.6-flare', 'openai/gpt-image-2.6-flare:batch'], 'google/gemini-nano-banana-2.1-20261006': ['google/gemini-nano-banana-2.1', 'google/gemini-nano-banana-2.1:batch'], 'openai/gpt-image-2.5-sunburst-20260908': ['openai/gpt-image-2.5-sunburst', 'openai/gpt-image-2.5-sunburst:batch'], 'openai/gpt-image-2.5-flare-20260908': ['openai/gpt-image-2.5-flare', 'openai/gpt-image-2.5-flare:batch'], 'x-ai/grok-imagine-image-2.0-20260811': ['x-ai/grok-imagine-image-2.0', 'x-ai/grok-imagine-image-2.0:batch'], 'google/gemini-3.1-flash-lite-image-20260630': ['google/gemini-3.1-flash-lite-image', 'google/gemini-3.1-flash-lite-image:batch']}"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Manila",
-  "updated_at": "2026-12-21T03:21:43.729403+00:00",
+  "updated_at": "2026-12-28T04:02:56.351665+00:00",
   "weeks": {
     "2026-09-21_2026-09-27": {
       "week_start": "2026-09-21",
@@ -1017,6 +1017,79 @@
             "provider": "recraft",
             "value": 96.3456,
             "pass_rate": 0.674419,
+            "avg_cost_usd": 0.007,
+            "prompts": 10
+          },
+          "current_leader_differs": false,
+          "revision_count": 0
+        }
+      }
+    },
+    "2026-12-28_2027-01-03": {
+      "week_start": "2026-12-28",
+      "week_end": "2027-01-03",
+      "week_label": "Mon 28 Dec - Sun 3 Jan 2027",
+      "iso_week": "2026-W53",
+      "picks": {
+        "value": {
+          "metric": "value",
+          "metric_label": "Value (pass rate / benchmark cost)",
+          "model_id": "recraft/recraft-v4.1-flash-v2",
+          "model_name": "Recraft: Recraft V4.1 Flash V2",
+          "provider": "recraft",
+          "value": 99.6677,
+          "pass_rate": 0.697674,
+          "avg_cost_usd": 0.007,
+          "prompts": 10,
+          "output_resolutions": [
+            "1024x1024"
+          ],
+          "duration_ms_mean": 2600.0,
+          "design_arena": false,
+          "has_catalog_rate": true,
+          "recorded_at": "2026-12-28T04:02:56.351665+00:00",
+          "recorded_label": "Mon 28 Dec 2026, 12:02 PHT",
+          "data_retrieved_at": "2026-12-28T04:02:20.017241+00:00",
+          "locked_by": "refresh_media",
+          "contenders": [
+            {
+              "rank": 1,
+              "model_id": "recraft/recraft-v4.1-flash-v2",
+              "model_name": "Recraft: Recraft V4.1 Flash V2",
+              "provider": "recraft",
+              "value": 99.6677,
+              "pass_rate": 0.697674,
+              "avg_cost_usd": 0.007,
+              "prompts": 10
+            },
+            {
+              "rank": 2,
+              "model_id": "recraft/recraft-v4.1-flash",
+              "model_name": "Recraft: Recraft V4.1 Flash",
+              "provider": "recraft",
+              "value": 93.0233,
+              "pass_rate": 0.651163,
+              "avg_cost_usd": 0.007,
+              "prompts": 10
+            },
+            {
+              "rank": 3,
+              "model_id": "meta/muse-image-2",
+              "model_name": "Meta: Muse Image 2",
+              "provider": "meta",
+              "value": 89.0625,
+              "pass_rate": 0.890625,
+              "avg_cost_usd": 0.01,
+              "prompts": 15
+            }
+          ],
+          "revisions": [],
+          "current_leader": {
+            "model_id": "recraft/recraft-v4.1-flash-v2",
+            "model_name": "Recraft: Recraft V4.1 Flash V2",
+            "provider": "recraft",
+            "value": 99.6677,
+            "pass_rate": 0.697674,
             "avg_cost_usd": 0.007,
             "prompts": 10
           },

@@ -1,14 +1,14 @@
 {
-  "retrieved_at": "2026-12-21T03:21:43.973448+00:00",
+  "retrieved_at": "2026-12-28T04:02:56.604900+00:00",
   "model_inventory": {
-    "total_models": 35,
+    "total_models": 37,
     "provider_count": 10,
-    "models_with_resolved_price": 28,
-    "models_without_resolved_price": 7,
-    "price_resolution_rate": 80.0,
-    "models_with_any_price_data": 35,
-    "models_with_price_data_but_no_comparable_rate": 7,
-    "models_with_benchmark_rows": 23,
+    "models_with_resolved_price": 29,
+    "models_without_resolved_price": 8,
+    "price_resolution_rate": 78.38,
+    "models_with_any_price_data": 37,
+    "models_with_price_data_but_no_comparable_rate": 8,
+    "models_with_benchmark_rows": 29,
     "unit_families_present": [
       "cents_per_generation",
       "cents_per_image",
@@ -30,29 +30,25 @@
     "comparable_price_range": {
       "min": 0.01,
       "max": 0.28,
-      "count": 28
+      "count": 29
     }
   },
   "unrated": {
-    "count": 12,
+    "count": 8,
     "model_ids": [
-      "alibaba/happywan",
-      "alibaba/happywan-prime",
       "black-forest-labs/flux-video-edit",
       "black-forest-labs/flux-video-upscale",
-      "bytedance/seedance-2.5-flash",
       "google/gemini-omni-1.2-flash",
       "heygen/avatar-iv",
       "heygen/heygen-avatar-6",
       "heygen/heygen-avatar-6-turbo",
       "minimax/hailuo-2.3",
-      "runway/aleph-2",
-      "tbc/mischief-1"
+      "runway/aleph-2"
     ],
     "note": "Catalogue models with no judged benchmark row. They are listed as unrated rather than scored zero: no evidence is not the same as bad evidence."
   },
   "priced_without_rate": {
-    "count": 7,
+    "count": 8,
     "model_ids": [
       "black-forest-labs/flux-video-upscale",
       "bytedance/seedance-2.0",
@@ -60,16 +56,21 @@
       "bytedance/seedance-2.0-mini",
       "bytedance/seedance-2.5",
       "bytedance/seedance-2.5-flash",
-      "bytedance/seedance-2.6"
+      "bytedance/seedance-2.6",
+      "bytedance/seedance-2.6-flash"
     ],
     "note": "Models that publish pricing but in a unit that cannot be converted to USD per output second (per-token, per-megapixel-second, or a minimum charge only). Their catalogue rate is blank; they are STILL ranked on value when their observed benchmark cost is known, because value uses the observed cost."
   },
   "evidence_gate": {
     "min_prompts": 8,
     "min_checks": 40,
-    "models_measured": 23,
-    "models_passing": 23,
-    "models_failing": []
+    "models_measured": 29,
+    "models_passing": 26,
+    "models_failing": [
+      "bytedance/seedance-2.6-flash",
+      "tbc/mischief-1",
+      "tbc/mischief-2"
+    ]
   },
   "prompt_benchmark_coverage": {
     "enabled": true,
@@ -79,23 +80,23 @@
     "pages_skipped": [],
     "pages_skipped_count": 0,
     "prompt_page_count": 12,
-    "rows": 348,
+    "rows": 397,
     "rows_per_prompt": {
-      "traffic-light": 30,
-      "five-candles": 30,
-      "wrong-way-escalator": 30,
-      "frozen-crowd": 30,
-      "sign-stays-readable": 30,
-      "glass-of-water": 30,
-      "domino-run": 30,
-      "mirror-walk": 30,
-      "behind-the-pillar": 30,
-      "steaming-mug": 28,
-      "walk-out": 20,
-      "continuous-shot": 30
+      "traffic-light": 35,
+      "five-candles": 35,
+      "wrong-way-escalator": 33,
+      "frozen-crowd": 33,
+      "sign-stays-readable": 35,
+      "glass-of-water": 35,
+      "domino-run": 34,
+      "mirror-walk": 34,
+      "behind-the-pillar": 35,
+      "steaming-mug": 34,
+      "walk-out": 22,
+      "continuous-shot": 32
     },
-    "distinct_models_in_benchmarks": 30,
-    "models_matched_to_inventory": 23,
+    "distinct_models_in_benchmarks": 36,
+    "models_matched_to_inventory": 29,
     "models_unmatched": 7,
     "unmatched_model_slugs": [
       "alibaba/wan-2.6-20260327",
@@ -109,13 +110,16 @@
     "rows_missing_cost": 0,
     "rows_missing_generation_time": 0,
     "correctness_extraction_sources": {
-      "aria-label": 348
+      "aria-label": 397
     },
     "conflicting_row_values": 0,
     "note": "A pass rate is the share of judged checks a model passed across the prompts it was benchmarked on. Checks are POOLED (total passes over total attempts), not averaged per prompt, and OpenRouter judges a different number of checks per prompt - so a pooled rate summarises a model's whole benchmark run and is not a like-for-like comparison within any single prompt."
   },
   "pricing_unit_assumptions": {
     "cents_conversions_applied": {
+      "cents_per_megapixel_second_precise": "3.5 -> 0.035 USD",
+      "cents_per_megapixel_second_creative": "5 -> 0.05 USD",
+      "cents_per_video_output_second_768p": "2 -> 0.02 USD",
       "cents_per_second_output_low_2k": "26 -> 0.26 USD",
       "cents_per_second_output_low_4k": "39 -> 0.39 USD",
       "cents_per_second_output_high_2k": "28 -> 0.28 USD",
@@ -137,8 +141,6 @@
       "cents_per_image_input": "0.2 -> 0.002 USD",
       "cents_per_video_output_second_1080p": "25 -> 0.25 USD",
       "cents_per_second_output": "12 -> 0.12 USD",
-      "cents_per_megapixel_second_precise": "3.5 -> 0.035 USD",
-      "cents_per_megapixel_second_creative": "5 -> 0.05 USD",
       "cents_per_second_output_2k": "28 -> 0.28 USD",
       "cents_per_second_output_4k": "41 -> 0.41000000000000003 USD",
       "cents_per_second_output_720p": "15 -> 0.15 USD",
@@ -150,13 +152,13 @@
       "minimum_cents_per_generation": "56 -> 0.56 USD"
     },
     "currency_assumed": {
-      "video_tokens": "0.000007",
-      "video_tokens_4k": "0.000004",
+      "video_tokens": "0.0000056",
       "video_tokens_1080p": "0.0000077",
-      "video_tokens_without_audio": "0.000007",
-      "video_tokens_with_video_input": "0.0000043",
-      "video_tokens_4k_with_video_input": "0.0000024",
+      "video_tokens_without_audio": "0.0000056",
+      "video_tokens_with_video_input": "0.0000033",
       "video_tokens_1080p_with_video_input": "0.0000047",
+      "video_tokens_4k": "0.000004",
+      "video_tokens_4k_with_video_input": "0.0000024",
       "video_input_seconds": "0.08",
       "video_output_seconds_720p": "0.08",
       "duration_seconds_4k": "0.51",

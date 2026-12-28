@@ -1,0 +1,287 @@
+{
+  "retrieved_at": "2026-12-28T04:02:20.017241+00:00",
+  "model_inventory": {
+    "image": {
+      "total_models": 70,
+      "models_with_resolved_price": 70,
+      "models_without_resolved_price": 0,
+      "price_resolution_rate": 100.0,
+      "models_with_any_price_data": 70,
+      "models_with_price_data_but_no_comparable_rate": 0,
+      "models_with_design_arena": 12,
+      "models_without_design_arena": 58,
+      "unit_families_present": [],
+      "comparable_price_units_used": [
+        "usd_per_image",
+        "usd_per_megapixel",
+        "usd_per_token"
+      ],
+      "comparable_price_basis_used": [
+        "cheapest_variant_tier",
+        "plain_output_image_rate",
+        "plain_output_megapixel_rate",
+        "plain_output_token_rate"
+      ],
+      "comparable_price_range": {
+        "min": 1.6e-06,
+        "max": 0.3,
+        "count": 70
+      },
+      "provider_count": 13
+    },
+    "video": {
+      "total_models": 37,
+      "models_with_resolved_price": 29,
+      "models_without_resolved_price": 8,
+      "price_resolution_rate": 78.38,
+      "models_with_any_price_data": 37,
+      "models_with_price_data_but_no_comparable_rate": 8,
+      "models_with_design_arena": 0,
+      "models_without_design_arena": 37,
+      "unit_families_present": [
+        "cents_per_generation",
+        "cents_per_image",
+        "cents_per_megapixel_second",
+        "cents_per_second",
+        "usd_per_image",
+        "usd_per_second",
+        "usd_per_video_token"
+      ],
+      "comparable_price_units_used": [
+        "usd_per_second"
+      ],
+      "comparable_price_basis_used": [
+        "720p_tier",
+        "audio_qualified_rate",
+        "lowest_published_tier",
+        "plain_rate"
+      ],
+      "comparable_price_range": {
+        "min": 0.01,
+        "max": 0.28,
+        "count": 29
+      },
+      "provider_count": 10
+    },
+    "total_models": 107,
+    "total_with_resolved_price": 99,
+    "total_with_design_arena": 12
+  },
+  "image_endpoint_pricing": {
+    "enabled": true,
+    "requested": 70,
+    "succeeded": 70,
+    "failed": 0,
+    "failed_model_ids": [],
+    "models_with_any_price_from_endpoints": 70,
+    "models_with_no_price_from_endpoints": [],
+    "delay_seconds_between_requests": 0.25
+  },
+  "image_inventory_cross_check": {
+    "dedicated_image_catalog": 70,
+    "filtered_generic_catalog": 81,
+    "in_both": 70,
+    "only_in_dedicated_catalog": [],
+    "only_in_filtered_catalog": [
+      "google/gemini-3.1-flash-lite-image:batch",
+      "google/gemini-nano-banana-2.1:batch",
+      "google/gemini-nano-banana-3:batch",
+      "openai/gpt-image-2.5-flare:batch",
+      "openai/gpt-image-2.5-sunburst:batch",
+      "openai/gpt-image-2.6-flare:batch",
+      "openai/gpt-image-2.6-sunburst:batch",
+      "openrouter/auto",
+      "openrouter/auto-beta",
+      "openrouter/auto-code",
+      "x-ai/grok-imagine-image-2.0:batch"
+    ]
+  },
+  "benchmark_coverage": [
+    {
+      "benchmark_name": "Design Arena: models/image",
+      "benchmark_source": "Design Arena",
+      "source_endpoint": "/api/v1/models?output_modalities=image",
+      "number_of_models": 13,
+      "percentage_of_media_inventory": 12.15
+    },
+    {
+      "benchmark_name": "Design Arena: models/imageediting",
+      "benchmark_source": "Design Arena",
+      "source_endpoint": "/api/v1/models?output_modalities=image",
+      "number_of_models": 10,
+      "percentage_of_media_inventory": 9.35
+    },
+    {
+      "benchmark_name": "Design Arena: models/graphicdesign",
+      "benchmark_source": "Design Arena",
+      "source_endpoint": "/api/v1/models?output_modalities=image",
+      "number_of_models": 9,
+      "percentage_of_media_inventory": 8.41
+    },
+    {
+      "benchmark_name": "Design Arena: models/logo",
+      "benchmark_source": "Design Arena",
+      "source_endpoint": "/api/v1/models?output_modalities=image",
+      "number_of_models": 9,
+      "percentage_of_media_inventory": 8.41
+    }
+  ],
+  "prompt_benchmark_coverage": {
+    "enabled": true,
+    "source": "https://openrouter.ai/benchmarks/media/{images,videos}",
+    "benchmark_source": "OpenRouter Media Benchmarks",
+    "pages_fetched": 28,
+    "pages_skipped": [
+      {
+        "page": "/benchmarks/media/images/portraits",
+        "reason": "no_judged_checks",
+        "row_blocks": 139
+      }
+    ],
+    "pages_skipped_count": 1,
+    "prompt_page_count": 27,
+    "rows": 1366,
+    "rows_per_prompt": {
+      "full-glass": 65,
+      "closed-umbrellas": 65,
+      "three-fingers": 65,
+      "cards-dice": 66,
+      "long-exact-string": 65,
+      "multiple-languages": 65,
+      "occlusion": 66,
+      "mirror": 66,
+      "plain-zebra": 65,
+      "times-square": 65,
+      "minimal-diff": 65,
+      "object-removal": 65,
+      "person-removal": 65,
+      "product-placement": 65,
+      "composite-refs": 56,
+      "traffic-light": 35,
+      "five-candles": 35,
+      "wrong-way-escalator": 33,
+      "frozen-crowd": 33,
+      "sign-stays-readable": 35,
+      "glass-of-water": 35,
+      "domino-run": 34,
+      "mirror-walk": 34,
+      "behind-the-pillar": 35,
+      "steaming-mug": 34,
+      "walk-out": 22,
+      "continuous-shot": 32
+    },
+    "distinct_models_in_benchmarks": 105,
+    "models_matched_to_inventory": 91,
+    "models_unmatched": 14,
+    "unmatched_model_slugs": [
+      "alibaba/wan-2.6-20260327",
+      "alibaba/wan-2.7-20260414",
+      "bytedance/seedance-1-5-pro-20260320",
+      "kwaivgi/kling-v3.0-pro-20260429",
+      "kwaivgi/kling-v3.0-std-20260429",
+      "kwaivgi/kling-video-o1-20260420",
+      "microsoft/mai-image-2.5",
+      "microsoft/mai-image-2.5-pro-20260723",
+      "openai/gpt-5-image",
+      "openai/gpt-5-image-mini",
+      "openai/gpt-image-1",
+      "openai/gpt-image-1-mini",
+      "openai/sora-2-pro-20260320",
+      "x-ai/grok-imagine-image-quality-20260512"
+    ],
+    "rows_missing_cost": 0,
+    "rows_missing_generation_time": 0,
+    "correctness_extraction_sources": {
+      "aria-label": 1366
+    },
+    "conflicting_row_values": 0,
+    "note": "Correctness is the count of judged checks passed for ONE prompt, not a global score - pass rates are only comparable within the same prompt_slug. Cost and generation_seconds are the observed values for that single generation."
+  },
+  "benchmark_records_by_source_endpoint": {
+    "/api/v1/models?output_modalities=image": 41
+  },
+  "benchmark_duplicates_suppressed": 0,
+  "pricing_unit_assumptions": {
+    "cents_converted_to_usd_sku_keys": [
+      "cents_per_image_input",
+      "cents_per_megapixel_second_creative",
+      "cents_per_megapixel_second_precise",
+      "cents_per_second_output",
+      "cents_per_second_output_1080p",
+      "cents_per_second_output_2k",
+      "cents_per_second_output_4k",
+      "cents_per_second_output_720p",
+      "cents_per_second_output_high_1080p",
+      "cents_per_second_output_high_2k",
+      "cents_per_second_output_high_4k",
+      "cents_per_second_output_high_720p",
+      "cents_per_second_output_low_1080p",
+      "cents_per_second_output_low_2k",
+      "cents_per_second_output_low_4k",
+      "cents_per_second_output_low_720p",
+      "cents_per_second_reference_high_1080p",
+      "cents_per_second_reference_high_2k",
+      "cents_per_second_reference_high_4k",
+      "cents_per_second_reference_high_720p",
+      "cents_per_second_reference_low_1080p",
+      "cents_per_second_reference_low_2k",
+      "cents_per_second_reference_low_4k",
+      "cents_per_second_reference_low_720p",
+      "cents_per_second_video_continuation_1080p",
+      "cents_per_second_video_continuation_2k",
+      "cents_per_second_video_continuation_4k",
+      "cents_per_second_video_continuation_720p",
+      "cents_per_video_output_second_1080p",
+      "cents_per_video_output_second_480p",
+      "cents_per_video_output_second_720p",
+      "cents_per_video_output_second_768p",
+      "minimum_cents_per_generation"
+    ],
+    "bare_keys_assumed_usd_sku_keys": [
+      "duration_seconds",
+      "duration_seconds_1080p",
+      "duration_seconds_2k",
+      "duration_seconds_480p",
+      "duration_seconds_4k",
+      "duration_seconds_4k_hdr",
+      "duration_seconds_720p",
+      "duration_seconds_768p",
+      "duration_seconds_with_audio",
+      "duration_seconds_with_audio_360p",
+      "duration_seconds_with_audio_4k",
+      "duration_seconds_with_audio_720p",
+      "duration_seconds_without_audio",
+      "duration_seconds_without_audio_4k",
+      "duration_seconds_without_audio_720p",
+      "input_video_seconds_1080p",
+      "input_video_seconds_480p",
+      "input_video_seconds_4k",
+      "input_video_seconds_720p",
+      "long_duration_seconds_1080p",
+      "long_duration_seconds_2k",
+      "long_duration_seconds_480p",
+      "long_duration_seconds_768p",
+      "long_reference_duration_seconds_1080p",
+      "long_reference_duration_seconds_2k",
+      "long_reference_duration_seconds_480p",
+      "long_reference_duration_seconds_768p",
+      "reference_duration_seconds_1080p",
+      "reference_duration_seconds_2k",
+      "reference_duration_seconds_480p",
+      "reference_duration_seconds_768p",
+      "reference_images",
+      "reference_input_images",
+      "video_input_seconds",
+      "video_output_seconds_720p",
+      "video_tokens",
+      "video_tokens_1080p",
+      "video_tokens_1080p_with_video_input",
+      "video_tokens_4k",
+      "video_tokens_4k_with_video_input",
+      "video_tokens_with_video_input",
+      "video_tokens_without_audio"
+    ],
+    "note": "OpenRouter mixes denominations inside a single pricing_skus object (e.g. 'cents_per_second_output': '3' next to 'duration_seconds_720p': '0.08'). Keys starting with 'cents_' are divided by 100; keys with no explicit currency marker are treated as USD. Both lists above name exactly which keys each rule was applied to, so no converted figure is ever silently mixed with a USD one."
+  },
+  "benchmark_note": "Design Arena scores are read from the generic catalog filtered by output modality (/api/v1/models?output_modalities=image), because the dedicated /api/v1/images/models endpoint publishes no `benchmarks` block at all. Video models publish no Design Arena scores on any endpoint. `source_endpoint` on each benchmark record says where its row came from."
+}

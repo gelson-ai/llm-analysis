@@ -1,6 +1,149 @@
 {
   "data": [
     {
+      "id": "sourceful/riverflow-v2.7-pro",
+      "name": "Sourceful: Riverflow V2.7 Pro",
+      "description": "Riverflow 2.7 Pro is the flagship model of Sourceful's Riverflow 2.7 lineup, a unified text-to-image and image-to-image family that treats generation as a production workflow: an integrated reasoning model plans...",
+      "created": 1797883861,
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "image"
+        ]
+      },
+      "supported_parameters": {
+        "resolution": {
+          "type": "enum",
+          "values": [
+            "1K",
+            "2K",
+            "4K"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "enum",
+          "values": [
+            "1:1",
+            "4:3",
+            "3:4",
+            "3:2",
+            "2:3",
+            "5:4",
+            "4:5",
+            "16:9",
+            "9:16",
+            "21:9",
+            "auto"
+          ]
+        },
+        "output_format": {
+          "type": "enum",
+          "values": [
+            "png",
+            "jpeg",
+            "webp"
+          ]
+        },
+        "background": {
+          "type": "enum",
+          "values": [
+            "auto",
+            "transparent",
+            "opaque"
+          ]
+        },
+        "n": {
+          "type": "range",
+          "min": 1,
+          "max": 1
+        },
+        "input_references": {
+          "type": "range",
+          "min": 0,
+          "max": 10
+        },
+        "size": {
+          "type": "boolean"
+        }
+      },
+      "supports_streaming": false,
+      "input_modalities": [
+        {
+          "type": "text"
+        },
+        {
+          "type": "image",
+          "supported_inputs": {
+            "references": {
+              "type": "integer",
+              "min": 0,
+              "max": 10
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "image",
+          "supported_parameters": {
+            "resolution": {
+              "type": "enum",
+              "values": [
+                "1K",
+                "2K",
+                "4K"
+              ]
+            },
+            "aspect_ratio": {
+              "type": "enum",
+              "values": [
+                "1:1",
+                "4:3",
+                "3:4",
+                "3:2",
+                "2:3",
+                "5:4",
+                "4:5",
+                "16:9",
+                "9:16",
+                "21:9",
+                "auto"
+              ]
+            },
+            "output_format": {
+              "type": "enum",
+              "values": [
+                "png",
+                "jpeg",
+                "webp"
+              ]
+            },
+            "background": {
+              "type": "enum",
+              "values": [
+                "auto",
+                "transparent",
+                "opaque"
+              ]
+            },
+            "n": {
+              "type": "integer",
+              "min": 1,
+              "max": 1
+            },
+            "size": {
+              "type": "unknown"
+            }
+          },
+          "streaming": false
+        }
+      ],
+      "endpoints": "/api/v1/images/models/sourceful/riverflow-v2.7-pro/endpoints"
+    },
+    {
       "id": "meta/muse-image-2",
       "name": "Meta: Muse Image 2",
       "description": "Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language...",
@@ -330,6 +473,11 @@
               "type": "integer",
               "min": 1,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -510,6 +658,15 @@
               "type": "integer",
               "min": 0,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
+            },
+            "max_pixels": {
+              "value": 16777216,
+              "unit": "pixel"
             }
           }
         }
@@ -2215,6 +2372,15 @@
               "type": "integer",
               "min": 0,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
+            },
+            "max_pixels": {
+              "value": 16777216,
+              "unit": "pixel"
             }
           }
         }
@@ -2724,6 +2890,15 @@
               "type": "integer",
               "min": 0,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
+            },
+            "max_pixels": {
+              "value": 16777216,
+              "unit": "pixel"
             }
           }
         }
@@ -3530,6 +3705,11 @@
               "type": "integer",
               "min": 1,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -3628,6 +3808,11 @@
               "type": "integer",
               "min": 1,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -3732,6 +3917,11 @@
               "type": "integer",
               "min": 1,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -3830,6 +4020,11 @@
               "type": "integer",
               "min": 1,
               "max": 10
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -5595,6 +5790,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -5699,6 +5899,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -5797,6 +6002,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -5889,6 +6099,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -5981,6 +6196,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6073,6 +6293,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6171,6 +6396,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6275,6 +6505,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6373,6 +6608,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6465,6 +6705,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
@@ -6557,6 +6802,11 @@
               "type": "integer",
               "min": 0,
               "max": 1
+            },
+            "side_length": {
+              "type": "integer",
+              "min": 256,
+              "unit": "pixel"
             }
           }
         }
